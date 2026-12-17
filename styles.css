@@ -1,13 +1,13 @@
 :root {
   color-scheme: light;
-  --paper: #f7f6f2;
-  --card: #fffefa;
-  --kraft: #efeee7;
-  --ink: #202822;
-  --muted: #505a53;
-  --accent: #256451;
-  --accent-fill: #175042;
-  --mustard: #e1e8dd;
+  --paper: #f6f2ea;
+  --card: #fffdf8;
+  --kraft: #ece5d8;
+  --ink: #1a1f1b;
+  --muted: #525952;
+  --accent: #1d5c46;
+  --accent-fill: #144937;
+  --mustard: #f0c954;
   --mint-bg: #dcf2e8;
   --mint-ink: #175943;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
@@ -1517,36 +1517,63 @@ body.lightbox-open { overflow: hidden; }
 .review-story > :first-child { margin-top: 0; }
 
 .review-figure {
-  width: min(100%, 430px);
-  margin: 1.6em auto 1.7em;
+  width: min(100%, 460px);
+  margin: 1.5em auto 1.7em;
 }
 .review-figure-trigger {
   display: block;
   width: 100%;
   max-width: 100%;
   margin-inline: auto;
-  padding: 0;
-  border: 1px solid #727a71;
-  border-radius: 4px;
+  padding: 10px;
+  border: 1px solid #d5cdc0;
+  border-radius: 8px;
   overflow: hidden;
-  background: #1f1d1a;
+  background: #23201c;
+  box-shadow: 0 8px 24px rgba(26, 31, 27, 0.08);
   line-height: 0;
   cursor: zoom-in;
+  transition: transform 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+}
+.review-figure-trigger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(26, 31, 27, 0.13);
 }
 .review-figure-image {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 520px;
   height: auto;
+  margin-inline: auto;
+  border-radius: 4px;
 }
 .review-figure figcaption {
   max-width: 100%;
   margin: 10px 0 0;
+  padding-left: 10px;
+  border-left: 2px solid #d5cdc0;
   color: var(--muted);
   font-size: 0.86rem;
   line-height: 1.55;
   text-align: left;
   text-wrap: pretty;
 }
+.review-page .review-hero,
+.review-page .review-story,
+.review-page .review-section,
+.review-page .review-back {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.review-page .review-verdict,
+.review-hero .review-lead {
+  padding: 14px 18px;
+  border-left: 3.5px solid var(--accent-fill);
+  border-radius: 0 6px 6px 0;
+  background: var(--kraft);
+}
 @media (max-width: 580px) {
   .review-figure { width: 100%; margin: 1.3em 0 1.5em; }
+  .review-figure-image { max-height: 440px; }
 }

@@ -27,7 +27,7 @@
       },
       {
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Panel komik cat air sebelum masuk kantor: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala."
+        "caption": "Panel komik cat air di awal hari kerja: pegawai baru nerima setumpuk kertas dari atasan berwajah datar, sementara manajer lain ngintip dari balik pintu."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/03-desk.png",
@@ -43,7 +43,7 @@
     "story": [
       {
         "type": "p",
-        "text": "Game ini simulasi hari kerja kantoran di Jakarta: kamu jadi pegawai baru, dan salah satu hal yang paling ditunggu cuma gajian pertama. Yang bikin ketawa sekaligus sedih, banyak detailnya relatable banget sama kehidupan pekerja WNI."
+        "text": "Game ini simulasi hari kerja kantoran di Jakarta. Kamu masuk sebagai pegawai baru yang tiap pagi ngitung sisa jam kerja dan cuma nunggu satu tanggal: gajian pertama. Suaranya enak didengar, dan banyak detail kecilnya yang langsung bikin ngerasa 'ini sih kantor gue banget'."
       },
       {
         "type": "p",
@@ -58,12 +58,12 @@
       {
         "type": "figure",
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Panel komik cat air sebelum masuk kantor: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala.",
-        "alt": "Panel komik cat air: tokoh utama duduk di tepi kasur dengan kemeja kerja tergantung di lemari."
+        "caption": "Panel komik cat air di awal hari kerja: pegawai baru nerima setumpuk kertas dari atasan berwajah datar, sementara manajer lain ngintip dari balik pintu.",
+        "alt": "Panel komik cat air: pegawai baru menerima berkas dari atasan berwajah datar di lorong kantor."
       },
       {
         "type": "p",
-        "text": "Panel komik cat airnya muncul sebagai pembuka sebelum hari kerja dimulai. Tokohnya duduk sendirian di tepi kasur, lampu meja nyala, dan kemeja kerja sudah tergantung di lemari. Setelah itu layarnya pindah ke kantor pixel art yang lebih padat dan penuh teks. Peralihan dari suasana pagi yang pelan ke daftar tugas yang langsung menumpuk rasanya pas banget buat game tentang kerja kantoran."
+        "text": "Panel komik cat airnya muncul sebagai pembuka sebelum hari kerja jalan. Begitu masuk kantor, layarnya langsung pindah ke meja kerja pixel art yang padat dan penuh teks. Peralihan dari gaya komik yang santai ke tumpukan tugas yang langsung nunggu rasanya pas banget buat game tentang kerja kantoran."
       },
       {
         "type": "h3",
