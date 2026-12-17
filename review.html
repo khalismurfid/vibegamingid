@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review game browser buatan kreator Indonesia: screenshot, cara main, kelebihan, kekurangan, dan tes di HP atau laptop.">
+  <meta name="vibegaming-goatcounter" content="">
+  <meta name="theme-color" content="#f4efe6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600..800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vibe Gaming ID">
+  <meta property="og:url" content="https://khalismurfid.github.io/vibegamingid/review.html">
+  <meta property="og:title" content="Review Game — Vibe Gaming ID">
+  <meta property="og:description" content="Baca review game browser buatan kreator Indonesia sebelum main.">
+  <meta property="og:image" content="https://khalismurfid.github.io/vibegamingid/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Review — Vibe Gaming ID</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./analytics.js" defer></script>
+  <script src="./review.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#konten-review">Langsung ke review</a>
+  <header class="site-header">
+    <nav class="shell topbar" aria-label="Navigasi utama">
+      <a class="brand" href="./" aria-label="Vibe Gaming ID beranda"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="0.9" fill="currentColor" stroke="none"/><circle cx="18" cy="13" r="0.9" fill="currentColor" stroke="none"/></svg></span><span class="brand-name">Vibe <b>Gaming</b> ID</span></a>
+      <div class="nav-links">
+        <a class="nav-link" href="./">Cari game</a>
+        <a class="nav-link" href="./kreator.html">Untuk kreator</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-review" class="shell review-main">
+    <a class="back-link" href="./">← Balik ke katalog</a>
+    <p id="review-status" class="review-status" role="status">Lagi muat review…</p>
+    <div id="review-content" hidden></div>
+    <noscript><p class="review-fallback-note">Aktifkan JavaScript buat lihat review game ini.</p></noscript>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot diperbesar" hidden>
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span class="lightbox-kicker">Screenshot</span>
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup screenshot">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" class="lightbox-image" alt="">
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <footer class="shell site-footer">
+    <span>Vibe Gaming ID</span>
+    <span class="footer-links">
+      <a href="https://www.threads.com/@vibegamingid" target="_blank" rel="noopener">@vibegamingid di Threads</a>
+      <a href="./kreator.html">Punya game? Kenalin ke pemain</a>
+      <a href="./privacy.html">Privasi</a>
+    </span>
+  </footer>
+</body>
+</html>
