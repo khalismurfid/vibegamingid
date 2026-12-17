@@ -3036,75 +3036,119 @@
   },
   "untukmu": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Untukmu ngajak main lewat tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\" di langit biru. Setelah masuk, ternyata ini arena tombak-perisai dengan HUD lengkap berbahasa Indonesia.",
-    "summary": "Layar awal Untukmu cuma langit biru dengan tiga awan pixel dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\". Nggak ada tombol, nggak ada menu. Satu tekanan, langsung masuk.\n\nDi dalam, HUD kiri atas berbahasa Indonesia: \"Darah Utama: 5/5\", \"Skor: 88\", \"Tameng: 10/10\", \"Beban Fisik: 100%\", dan \"Tameng Maksimal\". Karakter pemain berwarna kuning-merah memegang perisai biru, melawan prajurit berhelm abu-abu bersenjata tombak panjang.",
-    "gameplayLoop": "Di capture berikutnya, skornya sudah naik ke 171 sementara Darah Utama tetap 5/5. Jadi loop-nya jelas: bertahan dari tombak musuh, pakai perisai, dan kumpulin skor.",
+    "verdict": "Untukmu ternyata arena bertahan hidup: lo jadi karakter emas yang harus dilindungi, melawan prajurit bertombak yang datang makin banyak. Dalam beberapa menit main, gue sempat tiga run dan skor tertinggi baru 182.",
+    "summary": "Untukmu dimulai dari langit biru dengan tiga awan pixel dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\". Begitu masuk, layarnya berganti jadi arena tanah cokelat dengan rumput di tepi atas-bawah, HUD berbahasa Indonesia di kiri atas, dan prajurit-prajurit bertombak yang masuk dari kiri-kanan.\n\nHUD-nya lengkap: Darah Utama 5/5, Skor, Tameng 10/10, Beban Fisik 100%, dan label seperti \"Tameng Maksimal\" atau \"Regen Tameng (+1)\". Tetapi di tiga run gue, Darah Utama nggak pernah turun: yang bikin run selesai justru karakter emas (Si Emas) yang ketangkep atau kalah. Pesannya pun beda-beda tergantung penyebabnya.",
+    "gameplayLoop": "Di run pertama gue, skor naik stabil dari 15, 36, 63, sampai 182 sebelum layar gelap dan muncul pesan \"PAHLAWANNYA JADI ALMARHUM, TAMAT SUDAH!\" dengan prompt \"TEKAN SPASI UNTUK ULANG\". Run kedua berhenti di skor sekitar 85, dan run ketiga di skor 93 dengan pesan berbeda: \"PAHLAWAN TEWAS! GAME OVER!\".\n\nTiga run itu nunjukin satu hal yang bikin game ini agak membingungkan: HUD selalu menunjukkan Darah Utama 5/5 dan Tameng 10/10, bahkan di layar game over. Ancaman utamanya sebenarnya bukan nyawa tokoh, melainkan Si Emas yang mesti dijaga sambil tombak-tombak musuh berdatangan.",
     "pros": [
-      "HUD berbahasa Indonesia yang unik: Beban Fisik dan Tameng Maksimal.",
-      "Langsung masuk tanpa menu; satu tekanan langsung main.",
-      "Skor naik cepat (88 -> 171 dalam beberapa detik)."
+      "HUD lengkap dan berbahasa Indonesia: Darah Utama, Tameng, Beban Fisik, Regen Tameng.",
+      "Tiga run menunjukkan tiga pesan game over berbeda: Si Emas ketangkep, gagal melindungi, atau pahlawan tewas.",
+      "Skor naik cepat (15 sampai 182 dalam satu run pendek), terasa ada progres."
     ],
     "cons": [
-      "Belum ada penjelasan tentang cara menyerang atau menggerakkan perisai.",
-      "Latar tanah cokelat polos; karakter mudah hilang di latar.",
-      "Tidak ada layar judul atau kredit yang kelihatan."
+      "Darah Utama 5/5 nggak pernah turun di tiga run; fungsinya jadi kurang jelas.",
+      "Setelah tiga run polanya terasa mirip: prajurit masuk dari dua sisi lalu skor naik.",
+      "Kontrol dan latar tanah polos bikin karakter kadang susah dibedakan di layar kecil."
     ],
-    "bestFor": "Cocok buat sesi 5 menit yang santai, atau atlet yang latihan berhalusinasi di lapangan.",
+    "bestFor": "Cocok buat isi waktu 5 menitan di laptop, atau buat yang penasaran sama game arena ber-HUD Indonesia yang nggak biasa.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; kontrolnya kemungkinan keyboard.",
-      "desktop": "Di laptop enak kalau kontrolnya pakai keyboard.",
-      "notes": "Unity WebGL. Tekan tombol apa saja di layar judul untuk masuk."
+      "mobile": "Belum dicek langsung di HP; kontrol terlihat mengandalkan keyboard (spasi untuk ulang).",
+      "desktop": "Enak dimainkan di laptop pakai keyboard; layar lebar bikin arena kelihatan lega.",
+      "notes": "Unity WebGL. Tekan tombol apa saja untuk masuk, lalu spasi untuk ulang setelah game over."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/untukmu/01-title.png",
-        "caption": "Layar awal Untukmu: langit biru dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\"."
+        "caption": "Layar awal Untukmu: langit biru, tiga awan pixel, dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\"."
       },
       {
         "src": "./assets/reviews/untukmu/02-gameplay.png",
-        "caption": "Gameplay: HUD Darah Utama 5/5, Skor 88, Tameng 10/10, Beban Fisik 100%."
+        "caption": "Run pertama: skor 15 dan HUD Darah Utama 5/5, Tameng 10/10, Beban Fisik 100%."
       },
       {
-        "src": "./assets/reviews/untukmu/03-action.png",
-        "caption": "Skor naik ke 171; musuh tombak makin banyak."
+        "src": "./assets/reviews/untukmu/03-gameover.png",
+        "caption": "Run pertama berakhir di skor 182: \"PAHLAWANNYA JADI ALMARHUM, TAMAT SUDAH!\"."
+      },
+      {
+        "src": "./assets/reviews/untukmu/04-action.png",
+        "caption": "Run kedua tembus skor 56 sebelum prajurit bermunculan dari dua sisi."
+      },
+      {
+        "src": "./assets/reviews/untukmu/05-gameover2.png",
+        "caption": "Run ketiga: skor 93 lalu \"PAHLAWAN TEWAS! GAME OVER!\" dan prompt \"TEKAN SPASI UNTUK ULANG\"."
       }
     ],
-    "summaryTitle": "Untukmu: perisai, tombak, dan skor",
-    "gameplayTitle": "HUD berbahasa Indonesia",
+    "summaryTitle": "Untukmu: satu jiwa, tiga run, skor 182",
+    "gameplayTitle": "Tiga run, dua pesan kematian",
     "story": [
       {
         "type": "p",
-        "text": "Layar awal Untukmu cuma langit biru dengan tiga awan pixel dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\". Nggak ada tombol, nggak ada menu. Satu tekanan, langsung masuk."
-      },
-      {
-        "type": "h3",
-        "text": "Tombak, perisai, dan Beban Fisik"
+        "text": "Layar awal Untukmu cuma langit biru dengan tiga awan pixel dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\". Nggak ada tombol, nggak ada menu. Satu tekanan, langsung masuk ke menu UNTUKMU dengan pilihan MULAI dan KELUAR."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/untukmu/01-title.png",
-        "caption": "Layar awal Untukmu: langit biru dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\".",
-        "alt": "Layar awal Untukmu: langit biru dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\"."
+        "caption": "Layar awal Untukmu: langit biru, tiga awan pixel, dan tulisan \"TEKAN TOMBOL APA SAJA UNTUK MASUK...\".",
+        "alt": "Layar awal Untukmu dengan langit biru dan awan pixel."
       },
       {
         "type": "p",
-        "text": "Di dalam, HUD kiri atas berbahasa Indonesia: \"Darah Utama: 5/5\", \"Skor: 88\", \"Tameng: 10/10\", \"Beban Fisik: 100%\", dan \"Tameng Maksimal\". Karakter pemain berwarna kuning-merah memegang perisai biru, melawan prajurit berhelm abu-abu bersenjata tombak panjang."
+        "text": "Setelah MULAI, layarnya berganti jadi arena tanah cokelat dengan HUD kiri atas: Darah Utama 5/5, Skor, Tameng 10/10, Beban Fisik 100%, dan label \"Tameng Maksimal\". Pemain karakter kuning-emas, musuh prajurit bertombak masuk dari dua sisi."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/untukmu/02-gameplay.png",
-        "caption": "Gameplay: HUD Darah Utama 5/5, Skor 88, Tameng 10/10, Beban Fisik 100%.",
-        "alt": "Gameplay: HUD Darah Utama 5/5, Skor 88, Tameng 10/10, Beban Fisik 100%."
+        "caption": "Run pertama awal: skor 15 dengan HUD Darah Utama 5/5, Tameng 10/10, Beban Fisik 100%.",
+        "alt": "Gameplay Untukmu awal dengan skor 15."
+      },
+      {
+        "type": "h3",
+        "text": "Run pertama: skor 182, almarhum"
       },
       {
         "type": "p",
-        "text": "Di capture berikutnya, skornya sudah naik ke 171 sementara Darah Utama tetap 5/5. Jadi loop-nya jelas: bertahan dari tombak musuh, pakai perisai, dan kumpulin skor."
+        "text": "Run pertama gue mulai dari skor 15 lalu naik 36, 63, 83, 106, 125, sampai 153. Prajurit tombak makin banyak. Di skor 182 layar gelap dan muncul pesan \"PAHLAWANNYA JADI ALMARHUM, TAMAT SUDAH!\" dengan prompt \"TEKAN SPASI UNTUK ULANG\"."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/untukmu/03-action.png",
-        "caption": "Skor naik ke 171; musuh tombak makin banyak.",
-        "alt": "Skor naik ke 171; musuh tombak makin banyak."
+        "src": "./assets/reviews/untukmu/03-gameover.png",
+        "caption": "Run pertama berakhir di skor 182: \"PAHLAWANNYA JADI ALMARHUM, TAMAT SUDAH!\".",
+        "alt": "Layar game over Untukmu dengan skor 182."
+      },
+      {
+        "type": "p",
+        "text": "Yang anehnya, di layar game over itu HUD tetap nunjukin Darah Utama 5/5. Darah utamanya nggak pernah berkurang sepanjang tiga run."
+      },
+      {
+        "type": "h3",
+        "text": "Run kedua dan ketiga: dua pesan mati yang beda"
+      },
+      {
+        "type": "p",
+        "text": "Run kedua naik ke skor 56, lalu di sekitar 85 muncul pesan lain: \"PAHLAWAN TEWAS! GAME OVER!\". Run ketiga berhenti di skor 93 dengan pesan yang sama. Di salah satu run sempat kelihatan Tameng turun ke 9/10 dan Beban Fisik naik ke 115%, lengkap dengan hitungan mundur \"Regen Tameng (+1)\" - jadi ada sistem stamina juga di baliknya."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/untukmu/04-action.png",
+        "caption": "Run kedua tembus skor 56 sebelum prajurit bermunculan dari dua sisi.",
+        "alt": "Run kedua Untukmu dengan skor 56."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/untukmu/05-gameover2.png",
+        "caption": "Run ketiga: skor 93 lalu \"PAHLAWAN TEWAS! GAME OVER!\" dan prompt \"TEKAN SPASI UNTUK ULANG\".",
+        "alt": "Layar game over kedua Untukmu dengan skor 93."
+      },
+      {
+        "type": "p",
+        "text": "Menariknya, pesan kematiannya beda-beda: ada yang bilang \"Si Emas ketangkep\" (\"BISA-BISANYA ORANG EMAS ITU KETANGKAP?\"), ada yang bilang gagal melindungi Si Emas, dan ada yang pahlawan tewas. Jadi nyawa pahlawan bukan satu-satunya cara run berakhir."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah tiga run"
+      },
+      {
+        "type": "p",
+        "text": "Untukmu punya identitas yang kuat: HUD Indonesia yang lengkap, tiga run yang berbeda pesannya, dan skor yang naik cepat. Tapi setelah tiga run, pola mainnya mulai terasa mirip: prajurit masuk dari dua sisi, tombak bertebaran, dan yang membedakan cuma skor."
       }
     ]
   },
@@ -3260,8 +3304,8 @@
   "fission-punch": {
     "reviewedAt": "2026-12-17",
     "verdict": "Fission Punch punya tagline yang menjual: \"One punch. Chain reaction.\" Di layar, gue lihat titik cyan pemain, titik merah musuh, dan satu pukulan yang bikin reaksi berantai.",
-    "summary": "Layar judul Fission Punch sederhana: judul putih di atas, tagline \"One punch. Chain reaction.\", titik cyan pemain di tengah, area pandang abu-abu, dan \"Click to start\". HUD di kiri atas nunjukin empat kotak cyan, \"Biggest chain · 0\", \"Level 1\", plus timer 6:00 di tengah atas.\n\nBegitu mulai, timer jalan (5:57) dan panduan kontrol muncul di bawah: \"WASD: move · Hold left click: charge · Release: punch\". Dua titik musuh merah muncul di kanan atas dan bawah.",
-    "gameplayLoop": "Di capture berikutnya, timer 5:55 dan musuh sudah lima. Belum ada pukulan yang gue lihat, tapi mekanik mengisi daya lalu melepas itu jelas. Cocok buat main cepat.",
+    "summary": "Fission Punch dimulai dari layar judul sederhana: judul putih, tagline \"One punch. Chain reaction.\", dan prompt \"Click to start\". Begitu mulai, timer 6:00 berjalan mundur sementara titik-titik musuh merah masuk dari pinggir layar dan merayap ke arah pemain yang cyan.\n\nKontrolnya tertulis di bawah: \"WASD: move · Hold left click: charge · Release: punch\". Jadi pukulan itu berbayar: makin lama nahan, makin besar charge-nya.",
+    "gameplayLoop": "Gue main satu ronde penuh sampai Meltdown. Di lima detik pertama belum ada musuh. Menit 5:56 musuh mulai muncul dua-duanya, dan dalam beberapa detik jumlahnya jadi 8, lalu 12, lalu sekitar 20. Menit 5:51 gue berhasil nyatet chain 2 pertama; setelah itu bar level sedikit naik tapi sudah keburu kena.\n\nMenit 5:48 layar meredup dan panel \"Meltdown\" muncul, dengan timer yang membeku di 5:48 dan Biggest chain 2. Artinya ronde ini bisa selesai cepat kalau lo nggak cepat memanage kerumunan musuh.",
     "pros": [
       "Mekanik \"tahan, lepas, pukul\" sederhana dan langsung dimengerti.",
       "Tagline \"One punch. Chain reaction.\" menjual konsep.",
@@ -3297,37 +3341,49 @@
     "story": [
       {
         "type": "p",
-        "text": "Layar judul Fission Punch sederhana: judul putih di atas, tagline \"One punch. Chain reaction.\", titik cyan pemain di tengah, area pandang abu-abu, dan \"Click to start\". HUD di kiri atas nunjukin empat kotak cyan, \"Biggest chain · 0\", \"Level 1\", plus timer 6:00 di tengah atas."
-      },
-      {
-        "type": "h3",
-        "text": "Satu pukulan, reaksi berantai"
+        "text": "Layar judul Fission Punch sederhana: judul putih, tagline \"One punch. Chain reaction.\", pemain cyan di tengah, dan prompt \"Click to start\". Begitu diklik, timer langsung jalan dari 6:00."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/fission-punch/01-title.png",
-        "caption": "Layar judul Fission Punch dengan tagline \"One punch. Chain reaction.\".",
-        "alt": "Layar judul Fission Punch dengan tagline \"One punch. Chain reaction.\"."
+        "caption": "Layar judul Fission Punch: \"One punch. Chain reaction.\" dan prompt \"Click to start\".",
+        "alt": "Layar judul Fission Punch."
+      },
+      {
+        "type": "h3",
+        "text": "Enam detik pertama tanpa musuh"
       },
       {
         "type": "p",
-        "text": "Begitu mulai, timer jalan (5:57) dan panduan kontrol muncul di bawah: \"WASD: move · Hold left click: charge · Release: punch\". Dua titik musuh merah muncul di kanan atas dan bawah."
+        "text": "Gameplay-nya jujur: lima detik pertama lapangan kosong. Di 5:56 dua musuh merah pertama muncul dari pinggir, lalu jumlahnya naik cepat — sekitar delapan di 5:55, dua belas di 5:51, dan bisa 20-an di dua detik terakhir. Prompt kontrol di bawah: \"WASD: move · Hold left click: charge · Release: punch\"."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/fission-punch/02-gameplay.png",
-        "caption": "Gameplay jalan: timer 5:57, dua musuh merah, prompt kontrol di bawah.",
-        "alt": "Gameplay jalan: timer 5:57, dua musuh merah, prompt kontrol di bawah."
+        "caption": "Menit 5:53: sekitar sepuluh musuh merah merayap mendekati pemain cyan.",
+        "alt": "Gameplay Fission Punch dengan musuh merah mendekat."
+      },
+      {
+        "type": "h3",
+        "text": "Chain 2, lalu Meltdown"
       },
       {
         "type": "p",
-        "text": "Di capture berikutnya, timer 5:55 dan musuh sudah lima. Belum ada pukulan yang gue lihat, tapi mekanik mengisi daya lalu melepas itu jelas. Cocok buat main cepat."
+        "text": "Di 5:51 gue berhasil nyatet \"Biggest chain 2\". Bar level di bawah \"Level 1\" sedikit naik, tapi kerumunan musuh lebih cepat. Di 5:48 layar meredup dan panel \"Meltdown\" muncul: timer beku 5:48, Biggest chain 2."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/fission-punch/03-action.png",
-        "caption": "Timer 5:55 dengan lima musuh merah; pemain cyan di tengah.",
-        "alt": "Timer 5:55 dengan lima musuh merah; pemain cyan di tengah."
+        "caption": "Meltdown di timer 5:48 dengan Biggest chain 2 dan musuh yang sudah memenuhi layar.",
+        "alt": "Layar Meltdown Fission Punch."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah satu ronde"
+      },
+      {
+        "type": "p",
+        "text": "Fission Punch tuh lambat mulai tapi cepat bikin panik: empat detik pertama santai, lalu tiba-tiba layar penuh titik merah. Mekanik \"tahan, lepas, pukul\" gampang dimengerti, tapi tanpa tujuan gerak yang jelas di awal, ronde pertama sering berakhir dengan Meltdown cepat."
       }
     ]
   },
@@ -3481,75 +3537,87 @@
   },
   "pak-raden": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Pak Raden: Street Food Tycoon langsung masuk gameplay: tokoh berkumis dengan spatula, gerobak gorengan, koin 0, dan daftar upgrade. Simpel dan gampang dimengerti.",
-    "summary": "Nggak ada layar judul: begitu masuk, lo langsung di tampilan portrait dengan latar pasar warna-warni. Di tengah ada gerobak bertuliskan \"Gorengan\" dengan gelembung \"TAP GORENGAN!\", di kanan kelihatan Pak Raden berkumis memegang spatula.\n\nHUD atas: koin 0, Goal 0/7.5K, dan \"Expand Warung\" 0/100.0K. Di bawah ada daftar upgrade: Crispy Fried Snacks (Lv 1, 50), Fresh Cooking Oil (butuh Lv 5), Frying Assistant (butuh Oil Lv 3), dan Crispy Technique (butuh Crispy Lv 10).",
-    "gameplayLoop": "Tiga capture berturut-turut nunjukin koin 0 -> 1 -> 2. Jadi loop-nya: tap gerobak buat dapat koin, belanja upgrade, lalu perluas warung. Ini clicker klasik yang gampang dimainkan sambil santai.",
+    "verdict": "Pak Raden: Street Food Tycoon nggak pakai layar judul: langsung gerobak \"GORENGAN SULTAN\", gelembung \"TAP GORENGAN!\", dan koin 0. Setelah beberapa menit nge-tap, koin gue baru 10 dari target Goal 1.0K - tapi daftar upgrade-nya bikin penasaran.",
+    "summary": "Begitu dibuka, Pak Raden langsung masuk gameplay tanpa menu. Latar pasar warna-warni, gerobak bertuliskan \"GORENGAN SULTAN\" dengan wajan berisi gorengan keemasan, dan Pak Raden berkumis memegang spatula. Di atas gerobak ada gelembung \"TAP GORENGAN!\".\n\nHUD-nya ada di kiri atas: koin (mulai 0), \"Goal\" dengan target 1.0K dan reward \"+1 click\", lalu panel \"Expand Warung\" yang targetnya 100.0K. Di bawah ada daftar upgrade yang bisa di-scroll.",
+    "gameplayLoop": "Karena Pak Raden nggak punya menu, gue tinggal klik-tarik gelembung \"TAP GORENGAN!\" berulang kali sambil nunggu. Koin naik pelan: 0, 1, 2, sampai akhirnya 10. Tiap tap bikin piring gorengan muncul di sekitar gerobak. Setelah koin terkumpul cukup, upgrade pertama \"Crispy Fried Snacks\" sudah terbuka di Lv.1 dengan harga 50.\n\nDaftar upgrade-nya lucu dan kebaca: Crispy Fried Snacks (tambah gold per click, Lv.1, 50), Fresh Cooking Oil (tambah gold per detik, butuh Crispy Lv.5), Frying Assistant (auto-click gerobak, butuh Oil Lv.3), dan Crispy Technique (tambah critical chance, butuh Crispy Lv.10).",
     "pros": [
-      "Tokoh Pak Raden dan pasar Indonesia-nya bikin hangat.",
-      "Upgrade jelas dengan syarat yang kebaca (butuh Lv sekian).",
-      "Loop clicker gampang dimainkan satu jempol."
+      "Karakter Pak Raden dan gerobak gorengan Indonesia-nya bikin hangat.",
+      "Syarat upgrade jelas dan kebaca: butuh Lv. sekian, harga kelihatan.",
+      "Konsep clicker simpel, bisa dimainkan satu tangan."
     ],
     "cons": [
-      "Belum sempat lihat apa yang terjadi setelah Expand Warung 100K.",
-      "Teks upgrade kecil-kecil.",
+      "beberapa menit nge-tap baru dapat 10 koin, sementara target Goal 1.0K; grindnya panjang.",
+      "Nggak ada layar judul atau tutorial; langsung dilempar ke gerobak.",
       "Tampilan portrait mentok di tengah layar lebar."
     ],
-    "bestFor": "Cocok buat main santai sambil ngobrol, terutama penggemar clicker.",
+    "bestFor": "Cocok buat main santai sambil ngobrol atau buat yang suka clicker dengan tema kuliner Indonesia.",
     "deviceVerdict": {
-      "mobile": "Tata letak portrait, jelas buat HP.",
-      "desktop": "Di laptop tampil sebagai bingkai tinggi di tengah.",
+      "mobile": "Tata letak portrait, jelas dibuat untuk HP.",
+      "desktop": "Di laptop tampil sebagai bingkai tinggi di tengah layar.",
       "notes": "Unity WebGL. Langsung masuk gameplay tanpa menu."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/pak-raden/01-title.png",
-        "caption": "Gameplay awal Pak Raden: gerobak Gorengan, \"TAP GORENGAN!\", koin 0."
+        "caption": "Gameplay awal Pak Raden: gerobak GORENGAN SULTAN, \"TAP GORENGAN!\", dan koin 0."
       },
       {
         "src": "./assets/reviews/pak-raden/02-gameplay.png",
-        "caption": "Setelah beberapa tap: koin 1, Goal 1/7.5K."
+        "caption": "Setelah beberapa tap: piring gorengan mulai menumpuk dan koin bertambah."
       },
       {
         "src": "./assets/reviews/pak-raden/03-action.png",
-        "caption": "Koin 2; bar Expand Warung ikut naik."
+        "caption": "Koin 10/1.0K, Expand Warung 10/100.0K, dan upgrade Crispy Fried Snacks di Lv.1 (50)."
       }
     ],
-    "summaryTitle": "Pak Raden: Street Food Tycoon, gorengan dan koin",
-    "gameplayTitle": "Upgrade dari Crispy sampai Assistant",
+    "summaryTitle": "Pak Raden: gerobak gorengan dan jalan panjang ke 1.0K",
+    "gameplayTitle": "Dari koin 0 sampai upgrade Crispy",
     "story": [
       {
         "type": "p",
-        "text": "Nggak ada layar judul: begitu masuk, lo langsung di tampilan portrait dengan latar pasar warna-warni. Di tengah ada gerobak bertuliskan \"Gorengan\" dengan gelembung \"TAP GORENGAN!\", di kanan kelihatan Pak Raden berkumis memegang spatula."
-      },
-      {
-        "type": "h3",
-        "text": "Toko gorengan Pak Raden"
+        "text": "Pak Raden: Street Food Tycoon langsung masuk gameplay: tokoh berkumis dengan spatula, gerobak gorengan, koin 0, dan daftar upgrade. Nggak ada layar judul atau menu sama sekali."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/pak-raden/01-title.png",
-        "caption": "Gameplay awal Pak Raden: gerobak Gorengan, \"TAP GORENGAN!\", koin 0.",
-        "alt": "Gameplay awal Pak Raden: gerobak Gorengan, \"TAP GORENGAN!\", koin 0."
+        "caption": "Gameplay awal Pak Raden: gerobak GORENGAN SULTAN, \"TAP GORENGAN!\", dan koin 0.",
+        "alt": "Gameplay awal Pak Raden dengan gerobak gorengan."
+      },
+      {
+        "type": "h3",
+        "text": "Tap, tap, tap"
       },
       {
         "type": "p",
-        "text": "HUD atas: koin 0, Goal 0/7.5K, dan \"Expand Warung\" 0/100.0K. Di bawah ada daftar upgrade: Crispy Fried Snacks (Lv 1, 50), Fresh Cooking Oil (butuh Lv 5), Frying Assistant (butuh Oil Lv 3), dan Crispy Technique (butuh Crispy Lv 10)."
+        "text": "Loop utamanya cuma satu: klik gelembung \"TAP GORENGAN!\" untuk dapat koin. Tiap tap bikin piring gorengan muncul di sekitar gerobak, dan koin naik pelan dari 0 ke 1, 2, sampai 10 setelah beberapa menit nge-tap. Nggak ada tombol skip atau auto-click di awal."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/pak-raden/02-gameplay.png",
-        "caption": "Setelah beberapa tap: koin 1, Goal 1/7.5K.",
-        "alt": "Setelah beberapa tap: koin 1, Goal 1/7.5K."
+        "caption": "Setelah beberapa tap: piring gorengan mulai menumpuk dan koin bertambah.",
+        "alt": "Piring gorengan menumpuk di Pak Raden."
+      },
+      {
+        "type": "h3",
+        "text": "Goal 1.0K dan Expand Warung 100.0K"
       },
       {
         "type": "p",
-        "text": "Tiga capture berturut-turut nunjukin koin 0 -> 1 -> 2. Jadi loop-nya: tap gerobak buat dapat koin, belanja upgrade, lalu perluas warung. Ini clicker klasik yang gampang dimainkan sambil santai."
+        "text": "HUD kiri atas nunjukin dua target: \"Goal\" 1.0K dengan reward \"+1 click\", dan \"Expand Warung\" 100.0K. Daftar upgrade di bawah: Crispy Fried Snacks (tambah gold per click, Lv.1, harga 50), Fresh Cooking Oil (butuh Crispy Lv.5), Frying Assistant (butuh Oil Lv.3), dan Crispy Technique (butuh Crispy Lv.10)."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/pak-raden/03-action.png",
-        "caption": "Koin 2; bar Expand Warung ikut naik.",
-        "alt": "Koin 2; bar Expand Warung ikut naik."
+        "caption": "Koin 10/1.0K, Expand Warung 10/100.0K, dan upgrade Crispy Fried Snacks di Lv.1 (50).",
+        "alt": "HUD Pak Raden dengan koin 10 dan daftar upgrade."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah satu sesi"
+      },
+      {
+        "type": "p",
+        "text": "Pak Raden punya karakter dan latar yang hangat, dan syarat upgrade-nya ditulis jelas. Tapi beberapa menit nge-tap baru dapat 10 koin, sementara target pertama 1.0K — jadi ini murni clicker sabar, bukan game yang bisa diselesaikan cepat. Cocok kalau lo memang mau main santai sambil ngobrol."
       }
     ]
   },
