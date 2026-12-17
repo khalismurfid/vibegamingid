@@ -1491,3 +1491,62 @@ body.lightbox-open { overflow: hidden; }
     border-left: 1px solid #b7bfb5;
   }
 }
+.review-layout:has(.review-story) {
+  width: min(100%, 760px);
+  margin-inline: 0;
+}
+.review-layout:has(.review-story) > .review-notes { margin-top: clamp(8px, 2vw, 18px); }
+
+/* Inline story with screenshots woven into the article */
+.review-story { min-width: 0; }
+.review-story p {
+  max-width: 68ch;
+  margin: 0 0 1.05em;
+  color: #2f2b26;
+  font-size: clamp(0.98rem, 1.4vw, 1.05rem);
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+.review-story h3 {
+  margin: 1.9em 0 0.55em;
+  color: var(--ink);
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+.review-story > :first-child { margin-top: 0; }
+
+.review-figure {
+  width: min(100%, 430px);
+  margin: 1.6em auto 1.7em;
+}
+.review-figure-trigger {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0;
+  border: 1px solid #727a71;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #1f1d1a;
+  line-height: 0;
+  cursor: zoom-in;
+}
+.review-figure-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.review-figure figcaption {
+  max-width: 100%;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  text-align: left;
+  text-wrap: pretty;
+}
+@media (max-width: 580px) {
+  .review-figure { width: 100%; margin: 1.3em 0 1.5em; }
+}

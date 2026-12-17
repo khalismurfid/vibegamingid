@@ -567,16 +567,65 @@ function renderError() {
   }
 }
 
+function renderStory(game, review, slug) {
+  const blocks = Array.isArray(review.story) ? review.story : [];
+  if (!blocks.length) return null;
+  const section = make("section", "review-story");
+  section.setAttribute("aria-label", `Ulasan ${game.title}`);
+  for (const block of blocks) {
+    if (block && typeof block === "object" && (block.type === "figure" || block.src)) {
+      const shot = normalizeScreenshots({ screenshots: [{ src: block.src, caption: block.caption }] }, slug)[0];
+      if (!shot) continue;
+      const figure = make("figure", "review-figure");
+      const trigger = make("button", "review-figure-trigger");
+      trigger.type = "button";
+      trigger.setAttribute("aria-label", `Perbesar screenshot: ${shot.caption}`);
+      trigger.setAttribute("aria-haspopup", "dialog");
+      const image = make("img", "review-figure-image");
+      image.src = shot.resolved;
+      image.alt = textOf(block.alt) || shot.caption;
+      image.width = 780;
+      image.height = 1688;
+      image.loading = "lazy";
+      image.decoding = "async";
+      image.addEventListener("error", () => { figure.hidden = true; }, { once: true });
+      trigger.append(image);
+      trigger.addEventListener("click", () => {
+        openLightbox({ src: shot.resolved, caption: shot.caption }, trigger);
+      });
+      figure.append(trigger, make("figcaption", "", shot.caption));
+      section.append(figure);
+      continue;
+    }
+    const type = block && typeof block === "object" ? (block.type || (block.heading ? "h3" : "p")) : "p";
+    const text = typeof block === "string" ? block.trim() : textOf(block?.text ?? block?.p ?? block?.heading);
+    if (!text) continue;
+    if (type === "h3" || type === "heading") {
+      section.append(make("h3", "", text));
+      continue;
+    }
+    for (const para of text.split(/\n{2,}/).map((part) => part.trim()).filter(Boolean)) {
+      section.append(make("p", "", para));
+    }
+  }
+  return section.childElementCount ? section : null;
+}
+
 function renderArticle(game, review) {
   const article = make("article", "review-article");
   article.append(renderHero(game, review));
 
   const layout = make("div", "review-layout");
-  const story = renderVibe(review);
-  if (story) layout.append(story);
+  const inlineStory = renderStory(game, review, game.slug);
+  if (inlineStory) {
+    layout.append(inlineStory);
+  } else {
+    const story = renderVibe(review);
+    if (story) layout.append(story);
 
-  const gallery = renderGallery(game, review, game.slug);
-  if (gallery) layout.append(gallery);
+    const gallery = renderGallery(game, review, game.slug);
+    if (gallery) layout.append(gallery);
+  }
 
   const notes = make("div", "review-notes");
   for (const section of [renderDevice(review), renderProsCons(review), renderBestFor(review)]) {

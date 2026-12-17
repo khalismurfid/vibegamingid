@@ -2,11 +2,19 @@
   "life-of-salaryman": {
     "reviewedAt": "2026-12-17",
     "verdict": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja WNI.",
-    "summary": "Senin jam sepuluh, laptop kantor baru tersedia jam sebelas. Sambil nunggu, game nyuruh baca SOP. Di Inbox sudah ada rekap penjualan dari bos dan formulir dari HR yang ditunggu besok. Gue suka detail ini karena langsung kebayang canggungnya jadi anak baru. Peralatan kerja aja belum siap, tapi tenggat orang lain sudah jalan.\n\nDi pojok layar ada saldo Rp700.000 dan keterangan bahwa gajian masih di minggu keempat. Buat gue, rasa jadi sandwich generation paling kena di situ. Kalau ada keluarga yang ikut bergantung sama penghasilan lo, tanggal gajian ikut menentukan keputusan yang kelihatannya sepele. Perjalanan sejam jadi bagian dari hitung-hitungan yang sama. Berapa banyak waktu dan tenaga yang masih bisa lo kasih ke kantor hari ini?\n\nGame ini juga ngasih ruang buat hal kecil yang menyenangkan. Pas tim nyapa hari Senin, angka Meaning naik dua poin. Kamis pagi, muncul pesan bahwa rasanya nggak ada yang bisa dibanggakan. Gue suka dua momen itu. Di tengah layar yang isinya jam dan duit, disapa rekan kerja ternyata cukup penting buat dicatat. Suaranya juga enak didengar selama gue bolak-balik buka Inbox.",
+    "summary": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja WNI.\n\nGame ini simulasi hari kerja kantoran di Jakarta: kamu jadi pegawai baru di kantor, dan salah satu hal yang paling ditunggu cuma gajian pertama. Yang bikin ketawa sekaligus sedih, banyak detailnya relatable banget sama kehidupan pekerja WNI.\n\nBegitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Di menu itu juga tertulis default bahasanya Inggris, dengan tombol buat ganti ke Bahasa Indonesia, dan game menyimpan progres otomatis setiap pagi.",
     "gameplayLoop": "Kamis pagi ada tiga tugas yang sama-sama jatuh tempo hari itu. Presentasi makan dua jam, revisi untuk Finance dua jam, dan masukin 200 baris data titipan divisi lain empat jam. Pas delapan jam. Cuma presentasi yang dikasih label biru BOSS SEES. Mata gue langsung ke situ, padahal titipan data makan separuh hari. Itu sindiran kantor yang paling kena buat gue. Ada kerjaan yang menyita waktu, dan ada kerjaan yang bikin atasan tahu lo lagi kerja.\n\nPas daftar makin panjang, gue mesti baca deskripsi, durasi, dan tenggat di tiap kartu. Di HP, mencari tugas yang penting di antara tumpukan teks lama-lama bikin capek. Rutinitas yang berulang awalnya membantu membangun suasana kantor. Begitu beberapa tugas mulai terasa sama, capeknya pindah ke kegiatan gulir dan baca daftar. Di situ rasa penasaran gue mulai turun.\n\nGue masih pengin lanjut karena pilihan seperti di Kamis itu punya potensi. Gue penasaran apakah mendahulukan presentasi hari ini bakal mengubah cara bos memperlakukan lo besok, atau apakah menunda titipan bikin divisi lain datang nagih. Kalau keputusan kecil bisa kebawa ke hari berikutnya, buka Inbox lagi bakal terasa punya alasan.",
-    "pros": [],
-    "cons": [],
-    "bestFor": "",
+    "pros": [
+      "Suasana kantor Indonesia-nya kerasa: jam kerja yang dihitung, saldo yang belum ketemu gajian, rekap penjualan bos, formulir HR, dan titipan data divisi lain.",
+      "Label BOSS SEES bikin konflik prioritas kebaca tanpa perlu dijelasin panjang: presentasi dua jam dapat label, titipan empat jam tidak.",
+      "Ada pilihan Bahasa Indonesia di menu awal, progres tersimpan otomatis tiap pagi, dan suaranya enak didengar."
+    ],
+    "cons": [
+      "Teks di layar banyak. Begitu daftar tugas panjang, nyari tugas penting sambil gulir bikin capek.",
+      "Beberapa tugas terasa mirip, jadi rutinitasnya mulai kerasa berulang.",
+      "Bahasa default-nya Inggris, harus diganti manual dulu lewat menu awal."
+    ],
+    "bestFor": "Cocok buat yang mau ngerasain simulasi kerja kantoran dalam dosis pendek, atau buat yang pengin ketawa sambil ngerasa \"ini gue banget\" pas lihat gajian masih jauh.",
     "deviceVerdict": {
       "mobile": "Tampilan vertikal enak dipakai di HP. Inbox, Done, Phone, dan Go home bisa dijangkau dari bawah layar.",
       "desktop": "Di laptop, tampilan tetap vertikal dengan ruang kosong di kiri dan kanan.",
@@ -15,22 +23,104 @@
     "screenshots": [
       {
         "src": "./assets/reviews/life-of-salaryman/01-start.png",
-        "caption": "Di menu awal, kamu bisa mulai dari cari kerja atau langsung masuk ke kantor."
+        "caption": "Menu awal Life of Salaryman. Selain mulai dari job hunt, kamu bisa langsung masuk ke meja kerja lewat dua tawaran: Offer A dari Pak Bayu (gaji lebih tinggi, peran kurang jelas) atau Offer B dari Bu Sinta (gaji lebih rendah, kerjaan jelas)."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Di panel pembuka, kemeja kerja sudah tergantung di lemari."
+        "caption": "Panel komik cat air sebelum masuk kantor: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/03-desk.png",
-        "caption": "Senin, jam 10.00. Sambil menunggu laptop tersedia, game menyarankan baca SOP dulu."
+        "caption": "Senin jam 10.00. Sisa waktu kerja 7 jam, saldo Rp700.000, dan gajian baru di minggu keempat. Di Inbox sudah antre rekap penjualan mingguan dari bos dan formulir HR, padahal laptop kantor baru tersedia jam 11.00."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/04-midweek.png",
-        "caption": "Kamis pagi. Ketiga tugas jatuh tempo hari itu, tapi hanya presentasi yang ditandai BOSS SEES."
+        "caption": "Kamis jam 09.00 dengan 8 jam tersisa. Presentasi untuk bos, revisi data Finance, dan 200 baris entri data dari divisi lain jatuh tempo hari yang sama. Cuma presentasi yang dapat label BOSS SEES."
       }
     ],
     "summaryTitle": "Sejam di jalan, gajian masih jauh",
-    "gameplayTitle": "Kerjaan siapa yang didahulukan?"
+    "gameplayTitle": "Kerjaan siapa yang didahulukan?",
+    "story": [
+      {
+        "type": "p",
+        "text": "Game ini simulasi hari kerja kantoran di Jakarta: kamu jadi pegawai baru, dan salah satu hal yang paling ditunggu cuma gajian pertama. Yang bikin ketawa sekaligus sedih, banyak detailnya relatable banget sama kehidupan pekerja WNI."
+      },
+      {
+        "type": "p",
+        "text": "Begitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Di menu itu juga tertulis default bahasanya Inggris, dengan tombol buat ganti ke Bahasa Indonesia, dan game menyimpan progres otomatis setiap pagi."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/life-of-salaryman/01-start.png",
+        "caption": "Menu awal Life of Salaryman. Selain mulai dari job hunt, kamu bisa langsung masuk ke meja kerja lewat dua tawaran: Offer A dari Pak Bayu (gaji lebih tinggi, peran kurang jelas) atau Offer B dari Bu Sinta (gaji lebih rendah, kerjaan jelas).",
+        "alt": "Menu awal Life of Salaryman dengan pilihan mulai dari job hunt atau langsung ke meja kerja lewat dua tawaran kerja."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/life-of-salaryman/02-comic.png",
+        "caption": "Panel komik cat air sebelum masuk kantor: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala.",
+        "alt": "Panel komik cat air: tokoh utama duduk di tepi kasur dengan kemeja kerja tergantung di lemari."
+      },
+      {
+        "type": "p",
+        "text": "Panel komik cat airnya muncul sebagai pembuka sebelum hari kerja dimulai. Tokohnya duduk sendirian di tepi kasur, lampu meja nyala, dan kemeja kerja sudah tergantung di lemari. Setelah itu layarnya pindah ke kantor pixel art yang lebih padat dan penuh teks. Peralihan dari suasana pagi yang pelan ke daftar tugas yang langsung menumpuk rasanya pas banget buat game tentang kerja kantoran."
+      },
+      {
+        "type": "h3",
+        "text": "Senin pagi, laptop belum siap"
+      },
+      {
+        "type": "p",
+        "text": "Di layar Senin jam 10.00, sisa waktu kerja tertulis 7H LEFT, saldo Rp700.000, dan keterangan gajian masih di minggu keempat. Di Inbox sudah ada tiga hal: baca SOP tim selama satu jam, rekap penjualan mingguan dari bos tiga jam, dan formulir karyawan dari HR empat jam. Semua itu sambil nunggu laptop kantor yang baru tersedia jam 11.00. Detail kecil ini yang bikin gue senyum sendiri: peralatan kerja aja belum siap, tapi tenggat orang lain sudah jalan."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/life-of-salaryman/03-desk.png",
+        "caption": "Senin jam 10.00. Sisa waktu kerja 7 jam, saldo Rp700.000, dan gajian baru di minggu keempat. Di Inbox sudah antre rekap penjualan mingguan dari bos dan formulir HR, padahal laptop kantor baru tersedia jam 11.00.",
+        "alt": "Layar Senin jam 10.00 dengan saldo Rp700.000, gajian di minggu keempat, tiga tugas di Inbox, dan pesan Meaning +2 karena tim menyapa."
+      },
+      {
+        "type": "p",
+        "text": "Di pojok kanan juga ada pesan kecil: Meaning +2 karena tim menyapa. Bar energi sama bar hati kelihatan di panel tengah, dan di bawah ada tombol Inbox, Done, Phone, sama Go home. Phone sendiri punya badge merah berisi tiga notifikasi yang belum dibuka. Buat gue, ini bagian yang paling kena. Di antara layar yang isinya jam dan duit, disapa rekan kerja ternyata cukup penting buat dicatat sampe angkanya naik dua poin."
+      },
+      {
+        "type": "p",
+        "text": "Saldo Rp700.000 dengan gajian yang masih di minggu keempat juga langsung bikin rasa jadi sandwich generation ngena. Kalau ada keluarga yang ikut bergantung sama penghasilan lo, tanggal gajian ikut menentukan keputusan yang kelihatan sepele, termasuk berapa banyak waktu dan tenaga yang masih bisa lo kasih ke kantor hari ini. Ditambah perjalanan ke kantornya yang sejam, semuanya masuk hitung-hitungan yang sama."
+      },
+      {
+        "type": "h3",
+        "text": "Kamis pagi, kerjaan siapa yang didahulukan?"
+      },
+      {
+        "type": "p",
+        "text": "Kamis pagi jam 09.00, sisa waktu kerja delapan jam. Di Inbox ada tiga tugas yang semuanya jatuh tempo hari itu: presentasi untuk bos selama dua jam, revisi data untuk Finance selama dua jam, dan masukin 200 baris data titipan divisi lain selama empat jam. Pas delapan jam. Yang bikin beda cuma satu label biru kecil: BOSS SEES, nempel di presentasi."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/life-of-salaryman/04-midweek.png",
+        "caption": "Kamis jam 09.00 dengan 8 jam tersisa. Presentasi untuk bos, revisi data Finance, dan 200 baris entri data dari divisi lain jatuh tempo hari yang sama. Cuma presentasi yang dapat label BOSS SEES.",
+        "alt": "Layar Kamis jam 09.00 dengan tiga tugas jatuh tempo hari yang sama; hanya presentasi yang punya label BOSS SEES."
+      },
+      {
+        "type": "p",
+        "text": "Di situ juga keluar pesan Meaning -1: there was nothing to be proud of today. Kontras banget sama Meaning +2 di hari Senin. Ada kerjaan yang menyita waktu, dan ada kerjaan yang bikin atasan tahu lo lagi kerja. Pas daftar tugasnya mulai penuh, gue mulai mikir apa prioritas yang bener cuma bisa ditebak dari siapa yang bakal lihat hasilnya. Gue penasaran apakah mendahulukan presentasi hari ini bakal ngubah cara bos memperlakukan lo besok, atau apakah menunda titipan bikin divisi lain datang nagih."
+      },
+      {
+        "type": "h3",
+        "text": "Yang enak dan yang bikin capek"
+      },
+      {
+        "type": "p",
+        "text": "Yang gue nikmatin, suaranya enak didengar selama bolak-balik buka Inbox. Rasanya juga dekat: rekap penjualan bos, formulir HR, sama titipan data dari divisi lain memang bentuk asli kerjaan kantor di sini. Suka sedih, bercandanya kena."
+      },
+      {
+        "type": "p",
+        "text": "Masalahnya ada di jumlah teksnya. Pas daftar makin panjang, gue harus baca deskripsi, durasi, dan tenggat di tiap kartu. Di HP, mencari tugas yang penting di antara tumpukan teks lama-lama bikin capek, dan begitu beberapa tugas mulai terasa sama, capeknya pindah ke kegiatan gulir dan baca daftar. Pilihan Bahasa Indonesia juga harus diganti manual di menu awal karena default-nya Inggris."
+      },
+      {
+        "type": "p",
+        "text": "Sesi main gue sendiri sampai Kamis di minggu pertama, jadi gue belum bisa nilai ritme sebulan penuh atau apakah gajian minggu keempat kerasa terlalu jauh. Yang jelas dari empat hari pertama, pilihan kayak Kamis pagi punya potensi. Kalau keputusan kecil bisa kebawa ke hari berikutnya, buka Inbox lagi bakal terasa punya alasan."
+      }
+    ]
   }
 }
