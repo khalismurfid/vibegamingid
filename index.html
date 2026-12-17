@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Cari game buatan orang Indonesia yang bisa langsung kamu mainin di browser.">
   <meta name="vibegaming-goatcounter" content="">
-  <meta name="theme-color" content="#f4efe6">
+  <meta name="theme-color" content="#f7f6f2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600..800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vibe Gaming ID">
   <meta property="og:url" content="https://khalismurfid.github.io/vibegamingid/">
-  <meta property="og:title" content="Vibe Gaming ID — Game lokal. Yuk, main.">
-  <meta property="og:description" content="Game browser buatan kreator Indonesia. Pilih, tap, langsung main.">
+  <meta property="og:title" content="Vibe Gaming ID — Game browser Indonesia">
+  <meta property="og:description" content="Temukan game browser karya kreator Indonesia dan baca ulasannya sebelum main.">
   <meta property="og:image" content="https://khalismurfid.github.io/vibegamingid/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,57 +30,38 @@
     <nav class="shell topbar" aria-label="Navigasi utama">
       <a class="brand" href="./" aria-label="Vibe Gaming ID beranda"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="0.9" fill="currentColor" stroke="none"/><circle cx="18" cy="13" r="0.9" fill="currentColor" stroke="none"/></svg></span><span class="brand-name">Vibe <b>Gaming</b> ID</span></a>
       <div class="nav-links">
-        <a class="nav-link" href="./" aria-current="page">Cari game</a>
+        <a class="nav-link" href="#katalog">Katalog</a>
         <a class="nav-link" href="./kreator.html">Untuk kreator</a>
       </div>
     </nav>
   </header>
 
   <main class="shell">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Edisi #01 · Pilihan Weekend</p>
-        <h1 id="hero-title">Game lokal.<br><em>Yuk, main.</em></h1>
-        <p class="hero-description">Game browser buatan kreator Indonesia. Langsung main dari HP atau laptop.</p>
-        <div class="hero-actions">
-          <a id="hero-browse" class="button button-primary" href="#katalog"><span>Cari game</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
-          <button id="random-play" class="button button-outline" type="button" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg> Acak aja</button>
+    <header class="catalog-intro">
+      <h1>Game browser Indonesia</h1>
+      <a href="#katalog">Lihat katalog <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <section id="featured" class="feature" aria-labelledby="featured-title" hidden>
+      <div class="feature-art" hidden>
+        <img id="featured-image" alt="" width="1200" height="630" referrerpolicy="no-referrer" fetchpriority="high">
+      </div>
+      <div class="feature-copy">
+        <p class="feature-label">Pilihan redaksi</p>
+        <h2 id="featured-title"></h2>
+        <p id="featured-note"></p>
+        <p class="feature-meta"><span id="featured-creator"></span><span id="featured-device"></span></p>
+        <div class="feature-actions">
+          <a id="featured-play" class="button button-primary" target="_blank" rel="noopener" data-track-source="featured">Main di browser <span aria-hidden="true">↗</span></a>
+          <a id="featured-review" class="feature-review" hidden>Baca ulasan</a>
         </div>
       </div>
-      <aside id="featured" class="featured" aria-label="Game pilihan" hidden>
-        <div class="featured-top">
-          <span class="featured-label">Pilihan Weekend</span>
-          <span class="featured-folio">Edisi #01</span>
-        </div>
-        <p class="featured-kicker">Game pilihan</p>
-        <strong id="featured-title"></strong>
-        <p class="featured-note">Tiga tugas jatuh tempo hari ini. Waktu kerja delapan jam.</p>
-        <a id="featured-play" class="featured-play" target="_blank" rel="noopener" data-track-source="featured" aria-label="Mainkan game pilihan di tab baru"><span>Main sekarang</span> <span aria-hidden="true">↗</span></a>
-      </aside>
     </section>
 
     <section id="spotlight" class="spotlight" aria-labelledby="spotlight-title" tabindex="-1" hidden>
-      <p class="eyebrow">Ada yang ngajak kamu main</p>
-      <h2 id="spotlight-title" class="visually-hidden">Game yang dibagikan</h2>
+      <h2 id="spotlight-title">Game yang dibagikan</h2>
       <div id="spotlight-card"></div>
-      <a class="button button-outline" href="#katalog">Lihat game lain <span aria-hidden="true">↓</span></a>
-    </section>
-
-    <section id="drop-01" class="edition" aria-labelledby="edition-title" hidden>
-      <div class="edition-heading">
-        <div>
-          <p class="eyebrow">Pilihan Weekend · Edisi #01</p>
-          <h2 id="edition-title">Kerja, Gajian, Bertahan</h2>
-        </div>
-        <a class="button button-outline" href="#katalog">Lihat semua game <span aria-hidden="true">↓</span></a>
-      </div>
-      <ol class="edition-games">
-        <li data-edition-game="life-of-salaryman" hidden>
-          <a target="_blank" rel="noopener" data-track-source="edition">
-            <strong></strong><span>Dari cari kerja sampai gajian pertama di Jakarta.</span><small></small>
-          </a>
-        </li>
-      </ol>
+      <a class="button button-outline" href="#katalog">Lihat katalog <span aria-hidden="true">↓</span></a>
     </section>
 
     <section id="katalog" class="catalog" aria-labelledby="catalog-title">
@@ -93,14 +74,20 @@
           <span class="icon-search" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
           <input id="search" type="search" maxlength="100" aria-label="Cari game atau kreator" placeholder="Cari judul atau nama kreator">
         </label>
-        <label class="mobile-filter"><input id="mobile-only" type="checkbox"> Bisa di HP</label>
-        <label class="sort">
-          <select id="sort" aria-label="Urutkan game">
-            <option value="recommended">Rekomendasi</option>
-            <option value="favorites">Favoritku dulu</option>
-            <option value="random">Acak</option>
-          </select>
-        </label>
+        <details class="catalog-options">
+          <summary>Filter dan urutan</summary>
+          <div class="catalog-option-fields">
+            <label class="mobile-filter"><input id="mobile-only" type="checkbox"> Main langsung di HP</label>
+            <label class="sort"><span>Urutkan</span>
+              <select id="sort">
+                <option value="recommended">Rekomendasi</option>
+                <option value="favorites">Favorit dulu</option>
+                <option value="random">Acak</option>
+              </select>
+            </label>
+            <button id="random-play" class="button button-outline" type="button" disabled>Main acak</button>
+          </div>
+        </details>
       </div>
       <div id="genres" class="genres" role="group" aria-label="Filter genre"></div>
 
@@ -109,15 +96,30 @@
         <p id="empty-message"></p>
         <button id="empty-action" type="button" class="button button-outline"></button>
       </div>
-      <noscript><p>Aktifkan JavaScript buat lihat daftar game.</p></noscript>
+      <noscript><p>Aktifkan JavaScript untuk membuka katalog.</p></noscript>
     </section>
+    <section id="drop-01" class="edition" aria-labelledby="edition-title" hidden>
+      <div class="edition-heading">
+        <div>
+          <h2 id="edition-title">Kerja, Gajian, Bertahan</h2>
+        </div>
+      </div>
+      <ol class="edition-games">
+        <li data-edition-game="life-of-salaryman" hidden>
+          <a target="_blank" rel="noopener" data-track-source="edition">
+            <strong></strong><span>Dari cari kerja sampai gajian pertama di Jakarta.</span><small></small>
+          </a>
+        </li>
+      </ol>
+    </section>
+
   </main>
 
   <footer class="shell site-footer">
     <span>Vibe Gaming ID</span>
     <span class="footer-links">
       <a href="https://www.threads.com/@vibegamingid" target="_blank" rel="noopener">@vibegamingid di Threads</a>
-      <a href="./kreator.html">Punya game? Kenalin ke pemain</a>
+      <a href="./kreator.html">Kirim game</a>
       <a href="./privacy.html">Privasi</a>
     </span>
   </footer>
@@ -130,8 +132,8 @@
         <button class="favorite" type="button" aria-pressed="false">♡</button>
       </div>
       <div class="card-body">
-        <div class="card-tags"></div>
         <h3></h3>
+        <div class="card-tags"></div>
         <p class="tagline"></p>
         <div class="card-footer">
           <span class="creator"></span>

@@ -6,7 +6,7 @@
   <meta name="description" content="Punya game browser? Kirim link gamemu ke Vibe Gaming ID supaya bisa ditemukan pemain baru.">
   <meta name="vibegaming-contact" content="khalismurfid@gmail.com">
   <meta name="vibegaming-goatcounter" content="">
-  <meta name="theme-color" content="#f4efe6">
+  <meta name="theme-color" content="#f7f6f2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600..800;1,9..144,600..800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@
     <nav class="shell topbar" aria-label="Navigasi utama">
       <a class="brand" href="./" aria-label="Vibe Gaming ID beranda"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="0.9" fill="currentColor" stroke="none"/><circle cx="18" cy="13" r="0.9" fill="currentColor" stroke="none"/></svg></span><span class="brand-name">Vibe <b>Gaming</b> ID</span></a>
       <div class="nav-links">
-        <a class="nav-link" href="./">Cari game</a>
+        <a class="nav-link" href="./">Katalog</a>
         <a class="nav-link" href="./kreator.html" aria-current="page">Untuk kreator</a>
       </div>
     </nav>
@@ -39,26 +39,24 @@
 
   <main class="shell creator-layout">
     <div class="creator-intro">
-      <p class="eyebrow">Untuk kreator game</p>
-      <h1>Punya game?<br><em>Kenalin ke pemain.</em></h1>
-      <p>Kirim link game yang bisa dibuka di browser. Kalau masuk Vibe Gaming ID, nama kamu tampil di kartu game dan pemain langsung main di situsmu.</p>
-      <p>Tiap game juga punya link sendiri di Vibe Gaming ID yang bisa kamu bagikan. Kami nggak pernah nyalin atau nge-host ulang file gamemu.</p>
+      <h1>Untuk kreator</h1>
+      <p>Isi formulir untuk menyiapkan draf email. Jika game masuk katalog, pemain akan langsung membuka halaman gamemu.</p>
 
-      <section class="creator-listing" aria-labelledby="listing-title">
-        <h2 id="listing-title">Game kamu sudah ada di sini?</h2>
-        <p>Klaim game buat benerin kredit, ganti link, atau kirim gambar sampul. Kamu juga bisa minta game kamu dihapus dari daftar. Cukup sebut judul gamenya.</p>
+      <details class="creator-listing">
+        <summary>Game kamu sudah terdaftar?</summary>
+        <p>Klaim game untuk memperbarui kredit, tautan, atau gambar sampul. Untuk meminta penghapusan, cukup sebutkan judul gamenya.</p>
         <div class="creator-actions">
           <button class="button button-outline" type="button" data-request="claim">Klaim game</button>
           <button class="button button-outline" type="button" data-request="remove">Minta hapus game</button>
         </div>
-      </section>
+      </details>
     </div>
 
     <section class="creator-panel" aria-labelledby="request-title">
       <h2 id="request-title">Kirim game</h2>
-      <p id="contact-status">Untuk sekarang, kamu bisa bikin dan salin draf di sini. Kami belum buka pengiriman.</p>
-      <form id="form-kreator" class="creator-form">
-        <label>Kamu mau apa?
+      <p id="contact-status">Salin draf dari formulir ini dan kirim melalui email.</p>
+      <form id="form-kreator" class="creator-form" method="get" action="./kreator.html">
+        <label>Jenis permintaan
           <select name="kind">
             <option value="submit">Kirim game baru</option>
             <option value="claim">Klaim game</option>
@@ -66,18 +64,18 @@
           </select>
         </label>
         <label>Judul game<input name="title" type="text" maxlength="100" required></label>
-        <label id="url-field"><span>Link buat main</span><input name="url" type="url" placeholder="https://…" pattern="https?://.+" maxlength="240" required></label>
+        <label id="url-field"><span>Tautan untuk main</span><input name="url" type="url" placeholder="https://…" pattern="https?://.+" maxlength="240" required></label>
         <label id="creator-field"><span>Nama kamu atau tim</span><input name="creator" type="text" maxlength="100" autocomplete="name" required></label>
-        <label>Threads, itch.io, atau link profil lain (opsional)<input name="profile" type="text" placeholder="@namakamu atau https://…" maxlength="240"></label>
+        <label>Profil kreator (opsional)<input name="profile" type="text" placeholder="@namakamu atau https://…" maxlength="240"></label>
         <div id="metadata-fields" class="form-grid">
           <label>Genre<input name="genres" type="text" placeholder="Puzzle, simulasi" maxlength="120"></label>
-          <label>Link dukung kreator (opsional)<input name="tip" type="url" placeholder="https://…" pattern="https?://.+" maxlength="240"></label>
+          <label>Tautan dukungan (opsional)<input name="tip" type="url" placeholder="https://…" pattern="https?://.+" maxlength="240"></label>
         </div>
-        <label id="notes-field"><span>Ada yang mau ditambahin? (opsional)</span><textarea name="notes" rows="3" maxlength="280"></textarea></label>
-        <button class="button button-primary" type="submit">Bikin draf</button>
+        <label id="notes-field"><span>Catatan (opsional)</span><textarea name="notes" rows="3" maxlength="280"></textarea></label>
+        <button class="button button-primary" type="submit">Siapkan draf email</button>
         <div id="draft" class="draft" hidden>
           <p id="draft-info"></p>
-          <label>Draf kamu<textarea id="draft-text" rows="5" readonly></textarea></label>
+          <label>Draf email kamu<textarea id="draft-text" rows="5" readonly></textarea></label>
           <div class="draft-actions">
             <button id="copy-draft" class="button button-outline" type="button">Salin draf</button>
             <a id="email-draft" class="button button-primary" hidden>Buka email</a>
@@ -85,6 +83,9 @@
           <p id="copy-status" role="status"></p>
         </div>
       </form>
+      <noscript>
+        <p class="creator-noscript">Kalau JavaScript nonaktif, kirim detail game langsung ke <a href="mailto:khalismurfid@gmail.com?subject=Kirim%20game%20baru%20%E2%80%94%20Vibe%20Gaming%20ID">khalismurfid@gmail.com</a>.</p>
+      </noscript>
     </section>
   </main>
 
@@ -92,7 +93,7 @@
     <span>Vibe Gaming ID</span>
     <span class="footer-links">
       <a href="https://www.threads.com/@vibegamingid" target="_blank" rel="noopener">@vibegamingid di Threads</a>
-      <a href="./">Balik ke daftar game</a>
+      <a href="./">Kembali ke katalog</a>
       <a href="./privacy.html">Privasi</a>
     </span>
   </footer>
