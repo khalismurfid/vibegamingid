@@ -538,9 +538,68 @@ function renderError() {
   }
 }
 
+function renderSalarymanReview(game, review) {
+  const article = make("article", "salaryman-review");
+  const hero = renderHero(game, review);
+  for (const selector of [".eyebrow", ".review-tagline", ".review-tags"]) {
+    hero.querySelector(selector)?.remove();
+  }
+  const verdict = textOf(review.verdict);
+  if (verdict) {
+    hero.querySelector(".review-title").after(make("p", "salaryman-lead", verdict));
+  }
+  article.append(hero);
+
+  const layout = make("div", "salaryman-layout");
+  const story = make("div", "salaryman-story");
+  const sections = [
+    [renderVibe(review), "Empat hari pertama"],
+    [renderProsCons(review), "Yang berhasil dan yang bikin seret"],
+    [renderDevice(review), "Main di HP atau laptop"],
+    [renderBestFor(review), "Cocok buat siapa"]
+  ];
+  for (const [section, heading] of sections) {
+    if (!section) continue;
+    section.querySelector(".eyebrow")?.remove();
+    section.querySelector("h2").textContent = heading;
+    section.querySelector(".review-verdict")?.remove();
+    section.querySelector(".bestfor-mark")?.remove();
+    story.append(section);
+  }
+  layout.append(story);
+
+  const shots = normalizeScreenshots(review, game.slug);
+  if (shots.length) {
+    const gallery = make("section", "salaryman-gallery");
+    gallery.append(make("h2", "", "Cuplikan dari kantor"));
+    const grid = make("div", "salaryman-shots");
+    for (const shot of shots) {
+      const figure = make("figure");
+      const link = make("a");
+      link.href = shot.resolved;
+      link.setAttribute("aria-label", `Lihat ukuran penuh. ${shot.caption}`);
+      const image = make("img");
+      image.src = shot.resolved;
+      image.alt = "";
+      image.loading = "lazy";
+      image.width = 780;
+      image.height = 1688;
+      link.append(image);
+      figure.append(link, make("figcaption", "", shot.caption));
+      grid.append(figure);
+    }
+    gallery.append(grid);
+    layout.append(gallery);
+  }
+  article.append(layout);
+  return article;
+}
+
 function render(page) {
   const fragment = document.createDocumentFragment();
-  if (page.review && page.game) {
+  if (page.review && page.game?.slug === "life-of-salaryman") {
+    fragment.append(renderSalarymanReview(page.game, page.review));
+  } else if (page.review && page.game) {
     fragment.append(renderHero(page.game, page.review));
     for (const section of [
       renderGallery(page.game, page.review, page.game.slug),

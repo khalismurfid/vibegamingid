@@ -43,43 +43,44 @@
   },
   "life-of-salaryman": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Drama anak baru di kantor Jakarta yang bikin gue inget deg-degan hari Senin, tapi versi komik lucu.",
-    "summary": "Layar judulnya meja kerja dari atas: buku catatan, sticky notes kuning-pink, kalender, dan karakter pixel art berbaju putih di tengah. Begitu mulai, ada panel komik cat air: tokoh utama nerima kertas dari atasan berwajah datar, sementara bayangan bos ngintip dari pintu. Jujur, campuran komik cat air sama adegan kantor pixel art-nya punya mood aneh tapi akrab, kayak hari pertama kerja yang bikin keringet dingin.\n\nYang bikin klik rasanya relatable: lo dikasih dua tawaran kerja, Pak Bayu yang gajinya lebih gede tapi perannya samar, atau Bu Sinta yang bayarannya lebih kecil tapi kerjaannya jelas. Mana ada HRD beneran kayak gitu? Humornya datar tapi ngena, dan pas muncul tugas 'Weekly Sales Recap' sebelum Selasa jam 5, gue reflek ngerasa dikerjain bos sendiri. Ditambah ada opsi Bahasa Indonesia, jadi gampang dinikmatin sambil ngopi.",
-    "gameplayLoop": "Gameplay-nya jalan kayak jadwal kantor mini: tiap pagi lo dikasih target dan slot waktu, lalu milih mau ngerjain apa. Ada tugas kayak 'Weekly Sales Recap' yang harus beres sebelum Selasa jam 5, dengan petunjuk kayak 'Laptop at 11:00. Say hi first.' yang bikin lo mikir urutan aktivitas. Pilihan kecil itu ngaruh ke duit, mood kerja, dan cara atasan serta rekan kantor nyapa lo di panel komik berikutnya.\n\nSerunya justru di friksi deadline dan drama kantor: ngaret dikit bisa bikin atasan manyun, tapi terlalu rajin juga bikin capek (dan gaji tetep segitu juga). Gamenya autosave tiap pagi di browser, jadi bisa dicicil, cuman kalau ulang pakai Offer B rasanya bakal mirip aja. Tetep, buat ngisi jeda siang, pacing-nya pas dan bikin pengen tau gajian lo cukup buat apa nggak.",
+    "verdict": "Simulasi budak korporat Jakarta yang lucu di luar, tapi pas Kamis Week 1 muncul notif 'Meaning -1: There was nothing to be proud of today', rasanya agak nusuk juga. Catatan ini baru kesan empat hari pertama, gue belum sampai Payday Week 4.",
+    "summary": "Layar judul Life of Salaryman udah ngasih sinyal kalau ini bukan game kantoran yang asal tempel pixel art. Meja kerja dilihat dari atas lengkap sama sticky notes dan kalender, terus begitu mulai gue disambut panel comic cat air pas anak baru nerima berkas dari atasan berwajah datar. Habis itu layarnya berubah jadi kantor pixel art portrait yang rame tapi rapi. Campuran comic cat air buat cutscene dan pixel art buat meja kerja bikin mood-nya unik parah.\n\nYang bikin relate bukan cuma visualnya, tapi sistem stat-nya yang agak nyelekit. Selain jam kerja (8 jam per hari) dan duit kas (awal mulai cuma pegang Rp700.000 sambil nunggu gajian di Week 4), lo punya bar energi, kesehatan, sama 'Meaning'. Pas Senin disapa tim, muncul 'Meaning +2: the team said hello'. Tapi pas Kamis dateng dan kerjaan cuma numpuk tanpa hal yang dibanggain, keluar tulisan merah 'Meaning -1: There was nothing to be proud of today'. Jujur, itu kayak ditampar realita korporat versi pixel art. Bahasa default-nya Inggris, tapi di menu utama ada opsi Bahasa Indonesia yang bisa diganti manual.\n\nPerlu ditegasin, ini baru kesan Week 1. Gue mainin sampai Kamis siang, belum sampai Jumat apalagi Payday Week 4, jadi soal apakah tempo sebulan penuh bakal kerasa kepanjangan belum bisa gue jawab. Yang jelas dari empat hari pertama, ini bukan game 5 menit tamat: kerjaan revisi dan titipan divisi lain udah numpuk duluan. Ada autosave tiap pagi di browser, jadi emang cocok dicicil beberapa hari ketimbang dikebut sekali duduk.",
+    "gameplayLoop": "Loop hariannya berasa kayak ngatur to-do list kantor beneran. Tiap pagi lo mulai jam 09:00 dengan 8 slot jam kerja, lalu milih tugas dari tab Inbox buat dikerjain: mulai dari hal kecil kayak 'Read the team SOP (1 hr)' sampai 'Weekly sales recap (3 hr)' dari Boss atau 'Employee forms, all of them' dari HR. Tiap tugas jelas banget nunjukin durasi jam, deadline (TODAY / TOMORROW / FRI), dan siapa yang ngasih.\n\nMakin masuk tengah minggu, friksinya kerasa nyata. Di hari Kamis aja tiba-tiba tiga tugas jatuh tempo barengan di hari yang sama: 'Present the deck on Thursday (2 hr)' yang ditandain label biru 'BOSS SEES', 'Revision: Data for Finance (2 hr)' dari Boss juga, plus lemparan 'Enter 200 rows into the system (4 hr)' dari divisi lain. Totalnya udah 8 jam pas, belum lagi notif masuk di tombol Phone (ada badge merah angka 3) yang bikin lo harus milih mana yang diprioritasin dan mana yang rela di-skip sebelum klik 'Go home'.\n\nKarena baru sampai Kamis Week 1, gue belum bisa komentar gimana tempo minggu 3 dan 4 atau seberapa berat target gajian di akhir bulan. Tapi dari empat hari pertama aja udah kebaca kalau tantangan utamanya bukan cuma kelar semua tugas, melainkan jaga kewarasan dan bar Meaning biar gak burnout duluan sebelum gajian.",
     "pros": [
-      "Panel komik cat airnya beneran digambar serius, dan kontrasnya sama sprite pixel art di meja kantor bikin tiap kejadian kerasa kayak cutscene mini.",
-      "Pilihan tawaran kerja Pak Bayu vs Bu Sinta langsung ngasih kepribadian ke tiap run, plus ada opsi skip job hunt buat yang gak mau ngulang dari awal.",
-      "Bisa ganti ke Bahasa Indonesia lewat menu utama, dan terjemahannya kebaca natural (walaupun default-nya Inggris).",
-      "Detail meja kerjanya lucu: sticky notes, kalender dengan tanggal ditandai merah, dan buku catatan besar di sisi kanan layar kayak meja beneran.",
-      "Autosave tiap pagi di browser, jadi aman ditinggal di tengah run tanpa takut progress ilang."
+      "Kombinasi panel comic cat air buat momen cerita dan pixel art kantor buat layar harian kelihatan punya identitas kuat, bukan template generik.",
+      "Sistem tugasnya kerasa realistis banget: ada label 'BOSS SEES' buat kerjaan yang kelihatan bos, sementara tugas titipan divisi lain makan 4 jam sendiri.",
+      "Notif kecil kayak 'Meaning +2' dan 'Meaning -1: There was nothing to be proud of today' sukses bikin game kantoran ini kerasa punya jiwa dan humor gelap yang ngena.",
+      "Layout portrait-nya emang lahir buat HP: tombol Inbox, Done, Phone, sama Go home gede di bawah dan gampang dijangkau satu jempol.",
+      "Autosave jalan otomatis tiap pagi di browser dan ada opsi ganti bahasa ke Bahasa Indonesia di menu utama."
     ],
     "cons": [
-      "Default bahasanya Inggris, jadi buat yang gak nyaman baca teks panjang harus ganti ke Bahasa Indonesia dulu lewat menu.",
-      "Tampilannya selalu berupa kanvas vertikal sempit, jadi di laptop ada area cokelat kosong lebar di kiri-kanan; di HP baru kerasa pas.",
-      "Variasi kejadiannya lumayan cepat keulang kalau udah beberapa kali main, dan gak ada cabang cerita sebesar yang lo kira dari intro-nya."
+      "Default bahasanya masih Inggris pas pertama dibuka, jadi kalau mau Bahasa Indonesia harus ganti manual dulu di menu.",
+      "Dari kesan Week 1 aja tiap hari udah penuh, jadi buat yang nyari arcade instan 3 menit format 8 jam per hari ini jelas bukan pilihan. Apakah satu bulan penuh bakal kerasa kepanjangan, gue belum bisa mastiin karena belum tembus Payday Week 4.",
+      "Kalau dimainin di laptop, kanvas portrait-nya kelihatan sempit di tengah dengan ruang kosong lebar di kiri-kanan.",
+      "Banyak tugas berupa daftar teks yang harus di-scroll, jadi pas lagi malas baca bisa kerasa agak kayak kerja beneran (ironis, tapi emang begitu)."
     ],
-    "bestFor": "Main ini buat lo yang kerja kantoran atau lagi cari kerja dan pengen ketawa tipis-tipis lihat drama hari Senin yang dibikin komik. Kalau lo bukan tipe yang sabar baca dialog dan lebih suka langsung aksi, mending skip dulu karena di sini banyak teks dan menunya scroll panjang.",
+    "bestFor": "Buat lo yang lagi jadi budak korporat atau baru masuk kerja dan pengen ngetawain drama deadline kantor lewat HP sambil naik KRL, ini pas banget. Tapi kalau pulang kerja lo udah capek lihat to-do list dan pengen game aksi tanpa baca teks, mending tunda dulu.",
     "deviceVerdict": {
-      "mobile": "Enak di HP, layout portrait, menu di-scroll",
-      "desktop": "Jalan di laptop, tapi kanvasnya sempit di tengah",
-      "notes": "Di HP tampilannya langsung penuh dari atas ke bawah, menu utamanya berupa daftar panjang yang tinggal di-scroll (ada scroll bar oranye di kanan). Pas muncul panel komik, gambarnya cukup besar buat dinikmatin. Loading sekitar 10 detik pas gue buka, abis itu smooth. Di laptop tetep jalan mulus cuman ada ruang cokelat kosong di kiri-kanan karena kanvasnya portrait."
+      "mobile": "Paling nyaman di HP portrait pakai satu jempol.",
+      "desktop": "Jalan lancar, cuma kanvasnya sempit di tengah.",
+      "notes": "Ini salah satu game yang beneran lebih enak dimainin di HP ketimbang laptop. Layar portrait-nya pas banget, tombol Inbox, Done, Phone, dan Go home nyaman dipencet jempol, dan daftar tugasnya tinggal di-scroll. Loading awalnya sekitar 10 detikan, habis itu klik-kliknya responsif. Di laptop juga aman, cuman kanan-kirinya kosong lebar karena formatnya vertikal."
     },
     "screenshots": [
       {
-        "src": "./assets/reviews/life-of-salaryman/01-title.png",
-        "caption": "Layar judul Life of Salaryman berbentuk meja kerja dari atas, lengkap sama sticky notes dan kalender."
+        "src": "./assets/reviews/life-of-salaryman/01-start.png",
+        "caption": "Menu awal di HP: bisa mulai dari job hunt, langsung skip ke meja kerja, atau pilih Offer A vs Offer B."
       },
       {
-        "src": "./assets/reviews/life-of-salaryman/02-gameplay.png",
-        "caption": "Panel komik pembuka: tokoh utama nerima setumpuk kertas dari atasan yang muka datar."
+        "src": "./assets/reviews/life-of-salaryman/02-comic.png",
+        "caption": "Cutscene comic cat air pas hari pertama masuk kantor dan langsung disambut tatapan datar atasan."
       },
       {
-        "src": "./assets/reviews/life-of-salaryman/03-action.png",
-        "caption": "Di meja kantor, ada tugas mingguan 'Weekly Sales Recap' dengan deadline Selasa jam 5."
+        "src": "./assets/reviews/life-of-salaryman/03-desk.png",
+        "caption": "Hari Senin jam 10:00, kas masih Rp700.000 sambil nunggu gajian Week 4, dan muncul notif 'Meaning +2' pas tim nyapa."
       },
       {
-        "src": "./assets/reviews/life-of-salaryman/04-mobile.png",
-        "caption": "Di HP, menu utama jadi daftar scroll panjang dengan tombol Continue di paling atas."
+        "src": "./assets/reviews/life-of-salaryman/04-midweek.png",
+        "caption": "Masuk Kamis mulai chaos: presentasi 'BOSS SEES', revisi Finance, lemparan 200 rows divisi lain, plus notif nyelekit 'Meaning -1'."
       }
     ]
   },

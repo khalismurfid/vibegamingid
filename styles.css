@@ -1453,3 +1453,135 @@ body.lightbox-open { overflow: hidden; }
 @media (forced-colors: active) {
   .tag, .button, .genre, .card { border: 1px solid CanvasText; }
 }
+
+/* Life of Salaryman editorial layout */
+.salaryman-review {
+  width: min(100%, 1060px);
+  margin-inline: auto;
+  --salaryman-ink: #263a43;
+  --salaryman-rule: #9da49d;
+}
+.salaryman-review .review-hero {
+  padding-block: 12px clamp(24px, 4vw, 42px);
+  border-bottom: 1px solid var(--salaryman-rule);
+}
+.salaryman-review .review-title {
+  margin-bottom: 14px;
+  color: var(--salaryman-ink);
+  font-size: clamp(2.75rem, 7.3vw, 6.1rem);
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.salaryman-lead {
+  max-width: 52ch;
+  margin: 0 0 20px;
+  color: var(--salaryman-ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.3vw, 1.55rem);
+  line-height: 1.47;
+}
+.salaryman-review .review-credit {
+  width: fit-content;
+  margin-bottom: 18px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-body);
+}
+.salaryman-review .review-credit-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+}
+.salaryman-review .review-actions .button {
+  border-radius: 2px;
+  box-shadow: none;
+}
+.salaryman-review .review-play {
+  border-color: var(--salaryman-ink);
+  background: var(--salaryman-ink);
+  color: #fffdf8;
+}
+.salaryman-layout {
+  display: grid;
+  align-items: start;
+  gap: 36px;
+  padding-top: clamp(24px, 4vw, 42px);
+}
+.salaryman-story, .salaryman-gallery { min-width: 0; }
+.salaryman-story {
+  display: grid;
+  gap: 28px;
+}
+.salaryman-story > section + section {
+  padding-top: 22px;
+  border-top: 1px solid var(--salaryman-rule);
+}
+.salaryman-review .section-heading {
+  margin-bottom: 12px;
+  padding: 0;
+  border: 0;
+}
+.salaryman-review h2 {
+  color: var(--salaryman-ink);
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  line-height: 1.17;
+}
+.salaryman-review .review-loop,
+.salaryman-review .tradeoff-card,
+.salaryman-review .device-panel,
+.salaryman-review .device-card,
+.salaryman-review .bestfor-callout {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.salaryman-review .review-loop p {
+  color: #2f2b26;
+  font-size: clamp(0.98rem, 1.4vw, 1.05rem);
+  line-height: 1.72;
+}
+.salaryman-review .review-loop p + p { margin-top: 0.85em; }
+.salaryman-review .tradeoff-mark { display: none; }
+.salaryman-review .tradeoff-list {
+  padding-inline-start: 1.2em;
+  list-style: disc;
+}
+.salaryman-review .tradeoff-list li { display: list-item; }
+.salaryman-gallery {
+  padding-top: 22px;
+  border-top: 1px solid var(--salaryman-rule);
+}
+.salaryman-gallery h2 { margin-bottom: 14px; }
+.salaryman-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 12px;
+}
+.salaryman-shots figure { min-width: 0; margin: 0; }
+.salaryman-shots a { display: block; }
+.salaryman-shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--salaryman-rule);
+}
+.salaryman-shots figcaption {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+@media (min-width: 820px) {
+  .salaryman-layout {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 64px);
+  }
+  .salaryman-gallery {
+    padding: 0 0 0 20px;
+    border: 0;
+    border-left: 1px solid var(--salaryman-rule);
+  }
+}
