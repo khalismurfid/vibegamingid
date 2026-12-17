@@ -3303,7 +3303,7 @@
   },
   "fission-punch": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Fission Punch punya tagline yang menjual: \"One punch. Chain reaction.\" Di layar, gue lihat titik cyan pemain, titik merah musuh, dan satu pukulan yang bikin reaksi berantai.",
+    "verdict": "Fission Punch menjanjikan \"One punch. Chain reaction.\" — dan setelah gue main satu ronde penuh, gue berhasil dapat chain 2 sebelum akhirnya kena Meltdown di timer 5:48. Menjanjikan, tapi belum adil buat pemain baru.",
     "summary": "Fission Punch dimulai dari layar judul sederhana: judul putih, tagline \"One punch. Chain reaction.\", dan prompt \"Click to start\". Begitu mulai, timer 6:00 berjalan mundur sementara titik-titik musuh merah masuk dari pinggir layar dan merayap ke arah pemain yang cyan.\n\nKontrolnya tertulis di bawah: \"WASD: move · Hold left click: charge · Release: punch\". Jadi pukulan itu berbayar: makin lama nahan, makin besar charge-nya.",
     "gameplayLoop": "Gue main satu ronde penuh sampai Meltdown. Di lima detik pertama belum ada musuh. Menit 5:56 musuh mulai muncul dua-duanya, dan dalam beberapa detik jumlahnya jadi 8, lalu 12, lalu sekitar 20. Menit 5:51 gue berhasil nyatet chain 2 pertama; setelah itu bar level sedikit naik tapi sudah keburu kena.\n\nMenit 5:48 layar meredup dan panel \"Meltdown\" muncul, dengan timer yang membeku di 5:48 dan Biggest chain 2. Artinya ronde ini bisa selesai cepat kalau lo nggak cepat memanage kerumunan musuh.",
     "pros": [
