@@ -814,223 +814,315 @@
   },
   "finger-beat": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Finger Beat bawa rhythm-arcade satu tombol ke gang Jakarta: satu tombol Play, satu karakter jari pink, dan latar yang terus geser ke kanan.",
-    "summary": "Layar pembuka Finger Beat langsung nampilin jalan Jakarta warna oranye senja: kabel listrik nyilang di langit, toko-toko dengan papan nama pixel kayak OKOBAROKAH, KICAU BANG JONO, sampai APRIL MART. Judulnya terpampang merah-oranye di atas atap, dengan satu tombol hijau Play di bawahnya.\n\nBegitu Play dipencet, layarnya pindah ke mode jalan. Di kiri atas ada ikon hati plus tanda X yang mirip nyawa atau miss, di tengah ada koin, dan di kanan atas tulisan SCORE. Karakter jarinya bergerak di antara toko-toko, dan kamera ikut geser ke kanan.",
-    "gameplayLoop": "Yang belum kebaca dari sesi singkat ini: kapan serangan atau kartu upgrade keluar dan bagaimana ritme tekanannya. Di dua tangkapan layar yang gue ambil, kameranya baru maju beberapa meter dan skor belum sempat nambah. Semua UI-nya masih tulisan tangan developer bernuansa pixel, jadi wajar kalau beberapa bagian terasa mentah.",
+    "verdict": "Finger Beat adalah game ritme pixel-art di jalanan Indonesia: Play, lalu karakter jari menari di atas toko-toko sambil lo tekan tombol pas waktunya. Di run gue, skornya masih 0 dan Miss Hit 5 sebelum layar hasil muncul.",
+    "summary": "Finger Beat dibuka dengan layar judul pixel-art: logo FINGER BEAT kuning-merah menyala, tombol Play hijau besar di tengah, dan latar jalanan sore dengan toko-toko seperti TOKO BAROKAH dan ELANG CELL.\n\nBegitu Play ditekan, langsung masuk gameplay ritme. Karakter jari berjalan dari atas layar ke toko-toko di bawah; SCORE di kanan atas, ikon-ikon silang di kiri atas, dan sebuah cincin kuning di tengah atas. Lo perlu menekan pas waktunya; kalau meleset, muncul tulisan MISS merah besar.",
+    "gameplayLoop": "Gue main satu ronde. Setelah Play, jari turun ke deretan toko: ELANG CELL, WARTEG, TOKO BAROKAH. Gue coba tekan tombol panah kiri-kanan beberapa kali, tapi nggak ada hit yang tercatat - di layar malah muncul \"MISS\" besar berwarna merah, dan skor tetap 0.\n\nRonde berakhir cepat: layar meredup, muncul tengkorak dan tombol END GAME, lalu panel hasil dengan Score 0, Perfect Hit 0, Good Hit 0, Early Hit 0, dan Miss Hit 5. Jadi ritmenya jelas: makin banyak hit tepat waktu, makin tinggi skor; meleset lima kali langsung tamat.",
     "pros": [
-      "Latar gang Jakarta-nya detail: papan nama toko, kabel listrik, sampai atap senja.",
-      "Satu tombol Play dan satu karakter; nggak ada menu berlapis yang bikin bingung di awal.",
-      "Nuansa pixel-art-nya konsisten dari judul sampai area dolanan."
+      "Visual pixel-art jalanan Indonesia (ELANG CELL, WARTEG, TOKO BAROKAH) punya karakter.",
+      "Konsep ritme dengan karakter jari setelah Play langsung jelas.",
+      "Feedback MISS terlihat besar dan jelas; hasil akhir menampilkan rincian hit."
     ],
     "cons": [
-      "HUD-nya perlu pembiasaan: ikon hati, X, dan koin belum ada label jelas.",
-      "Sesi awal terasa senyap; belum kelihatan umpan balik serangan atau skor di layar.",
-      "Teks bantu di kanan atas kepotong (SCORE) dan beberapa papan nama kecil susah dibaca."
+      "Run pertama berakhir dengan Miss Hit 5 dan Score 0.",
+      "Nggak ada tutorial atau petunjuk tombol sebelum Play.",
+      "Panel hasil memotong layar dengan cepat setelah miss kelima."
     ],
-    "bestFor": "Cocok buat yang suka rhythm-arcade satu tombol dan penasaran sama hasil developer lokal di GAMESEED 2026. Coba 2-3 menit dulu.",
+    "bestFor": "Cocok buat penggemar game ritme kasual yang pengin sensasi cepat dan visual lokal.",
     "deviceVerdict": {
-      "mobile": "Belum dicoba pegang langsung di HP; tombol Play-nya cukup besar buat disentuh.",
-      "desktop": "Nuansa 16:9 enak di laptop; tombol Play ada di tengah bawah kanvas.",
-      "notes": "Halaman itch.io memuat Unity WebGL. Loading sekitar 10-15 detik di koneksi rumah."
+      "mobile": "Tampilan landscape, kemungkinan besar dibuat buat HP.",
+      "desktop": "Di laptop nyaman dimainkan dengan keyboard atau klik.",
+      "notes": "Unity WebGL. Tekan Play di layar judul untuk mulai."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/finger-beat/01-title.png",
-        "caption": "Layar judul Finger Beat: gang Jakarta senja dengan tombol Play hijau di tengah."
+        "caption": "Layar judul Finger Beat: logo pixel-art dan tombol Play hijau."
       },
       {
         "src": "./assets/reviews/finger-beat/02-gameplay.png",
-        "caption": "Begitu masuk, karakter jari pink mulai jalan; HUD SCORE dan ikon nyawa muncul di atas."
+        "caption": "Gameplay ritme: karakter jari di atas toko ELANG CELL dan WARTEG, SCORE di kanan atas."
       },
       {
         "src": "./assets/reviews/finger-beat/03-action.png",
-        "caption": "Setelah beberapa langkah, kamera bergeser ke arah APRIL MART; koin dan skor belum bergerak."
+        "caption": "Umpan balik \"MISS\" merah saat tekanannya tidak pas."
+      },
+      {
+        "src": "./assets/reviews/finger-beat/04-results.png",
+        "caption": "Panel hasil: Score 0, Perfect 0, Good 0, Early 0, Miss Hit 5, tombol END GAME."
       }
     ],
-    "summaryTitle": "Finger Beat: satu tombol, satu gang",
-    "gameplayTitle": "Yang kelihatan setelah Play ditekan",
+    "summaryTitle": "Finger Beat: ritme jalanan, hasil Score 0 / Miss 5",
+    "gameplayTitle": "Play, MISS, lalu layar hasil",
     "story": [
       {
         "type": "p",
-        "text": "Layar pembuka Finger Beat langsung nampilin jalan Jakarta warna oranye senja: kabel listrik nyilang di langit, toko-toko dengan papan nama pixel kayak OKOBAROKAH, KICAU BANG JONO, sampai APRIL MART. Judulnya terpampang merah-oranye di atas atap, dengan satu tombol hijau Play di bawahnya."
-      },
-      {
-        "type": "h3",
-        "text": "Gang Jakarta di jam sorean"
+        "text": "Finger Beat dimulai dari layar judul pixel-art: logo \"FINGER BEAT\" kuning-merah, tombol \"Play\" hijau besar di tengah, dan latar jalanan sore dengan toko-toko berlabel TOKO BAROKAH dan ELANG CELL."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/finger-beat/01-title.png",
-        "caption": "Layar judul Finger Beat: gang Jakarta senja dengan tombol Play hijau di tengah.",
-        "alt": "Layar judul Finger Beat: gang Jakarta senja dengan tombol Play hijau di tengah."
+        "caption": "Layar judul Finger Beat: logo pixel-art dan tombol Play hijau.",
+        "alt": "Layar judul Finger Beat."
+      },
+      {
+        "type": "h3",
+        "text": "Play dan tambalan jari"
       },
       {
         "type": "p",
-        "text": "Begitu Play dipencet, layarnya pindah ke mode jalan. Di kiri atas ada ikon hati plus tanda X yang mirip nyawa atau miss, di tengah ada koin, dan di kanan atas tulisan SCORE. Karakter jarinya bergerak di antara toko-toko, dan kamera ikut geser ke kanan."
+        "text": "Begitu Play ditekan, permainan mulai. Karakter jari naik-turun di sekitar toko, SCORE muncul di kanan atas, dan ikon-ikon silang ada di kiri atas. Pemandangannya bergulir melewati ELANG CELL, WARTEG, dan TOKO BAROKAH."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/finger-beat/02-gameplay.png",
-        "caption": "Begitu masuk, karakter jari pink mulai jalan; HUD SCORE dan ikon nyawa muncul di atas.",
-        "alt": "Begitu masuk, karakter jari pink mulai jalan; HUD SCORE dan ikon nyawa muncul di atas."
+        "caption": "Gameplay ritme: karakter jari di atas toko ELANG CELL dan WARTEG, SCORE di kanan atas.",
+        "alt": "Gameplay Finger Beat dengan jari di atas toko."
+      },
+      {
+        "type": "h3",
+        "text": "MISS"
       },
       {
         "type": "p",
-        "text": "Yang belum kebaca dari sesi singkat ini: kapan serangan atau kartu upgrade keluar dan bagaimana ritme tekanannya. Di dua tangkapan layar yang gue ambil, kameranya baru maju beberapa meter dan skor belum sempat nambah. Semua UI-nya masih tulisan tangan developer bernuansa pixel, jadi wajar kalau beberapa bagian terasa mentah."
+        "text": "Gue coba tekan panah kiri-kanan buat ngikutin ritmenya, tapi tebakan gue meleset. Muncul tulisan \"MISS\" merah besar di tengah layar, sementara skor tetap 0."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/finger-beat/03-action.png",
-        "caption": "Setelah beberapa langkah, kamera bergeser ke arah APRIL MART; koin dan skor belum bergerak.",
-        "alt": "Setelah beberapa langkah, kamera bergeser ke arah APRIL MART; koin dan skor belum bergerak."
+        "caption": "Umpan balik \"MISS\" merah saat tekanannya tidak pas.",
+        "alt": "Tampilan MISS merah di Finger Beat."
+      },
+      {
+        "type": "h3",
+        "text": "Hasil akhir ronde"
+      },
+      {
+        "type": "p",
+        "text": "Ronde selesai dengan layar gelap bertombol END GAME dan panel hasil: Score 0, Perfect Hit 0, Good Hit 0, Early Hit 0, Miss Hit 5. Tidak ada satu pun hit yang masuk; semua lima percobaan meleset."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/finger-beat/04-results.png",
+        "caption": "Panel hasil: Score 0, Perfect 0, Good 0, Early 0, Miss Hit 5, tombol END GAME.",
+        "alt": "Panel hasil Finger Beat."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Finger Beat punya gaya visual yang kuat - pixel art jalanan Indonesia dengan nama toko yang lucu dan karakter jari yang absurd. Tapi ronde gue berakhir cepat dengan 5 miss: game ini jelas butuh timing yang pas, dan belum ada penjelasan cara main di layar sebelum mulai."
       }
     ]
   },
   "otok-otok-survivor": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Otok-Otok Survivor bermain di bak mandi: naik perahu otok-otok mainan sambil bertahan dari bebek karet, botol sabun, dan tembakan. Konsepnya absurd dan itu yang bikin menarik.",
-    "summary": "Layar pertama langsung nampilin bak mandi putih berisi air biru, lengkap dengan bebek karet kuning, botol-botol sabun, keran, dan ember. Perahunya mungil, warna merah, dan ada antena kecil di buritannya. Belum ada menu; pemain langsung ditaruh di adegan itu.\n\nBegitu klik pertama, muncul dialog CONTROLLER: mulai dari Analog, Tap Left/Right, sampai Steer Wheel. Tulisan di dialognya persis: \"CHOSE YOUR CONTROL STYLE, YOU CAN CHANGE THIS LATER IN SETTINGS.\" Ada tombol APPLY di bawahnya. Di belakang dialog kelihatan HUD level 1-2-3-4 plus ikon bos, koin 100, dan health bar di bawah.",
-    "gameplayLoop": "Karena dialognya belum ditutup, gue belum lihat satu ronde penuh. Tapi dari HUD-nya kebaca ini survival arcade dengan level berurutan, health bar, dan koin. Buat game jam, tampilan 3D bak mandinya rapi.",
+    "verdict": "Otok-Otok Survivor menaruh perahu mainan di bak mandi, lalu melepas musuh perahu juga. Gue main sampai 2 dari 4 kill, koin naik 100 -> 140, dan baru sadar kalau level 1 pun belum kelar.",
+    "summary": "Otok-Otok Survivor nggak punya layar judul yang lama: setelah beberapa detik loading, lo disambut pemandangan 3D bak mandi dengan bebek karet kuning, botol sabun biru, dan perahu otok-otok merah di tengah air. Sebelum mulai, muncul modal CONTROLLER dengan tiga pilihan: Analog, Tap Left/Right (terpilih), dan Steer Wheel, lalu tombol APPLY.\n\nSetelah kontrol dipilih, popup tutorial muncul: \"STEER YOUR OTOK-OTOK BOAT! YOUR CANNONS FIRE AUTOMATICALLY. DESTROY ALL ENEMY BOATS AND SURVIVE!\" dengan tombol OKE. Baru setelah itu permainan benar-benar mulai.",
+    "gameplayLoop": "Gue main satu sesi di Level 1. HUD-nya: \"Level: 1\", skull kill counter \"0/4\", koin 100, bar health merah di bawah, dan trek 5 node (1-4 plus ikon setan merah sebagai bos). Kontrolnya cuma tap kiri atau kanan layar buat belok; meriam nembak otomatis. Tiap musuh kapal punya health bar merah kecil.\n\nProgres gue: dari 0/4 kill, dalam beberapa kali belok kiri-kanan gue dapat 2/4 kill, koin naik dari 100 ke 140, dan muncul penanda tengkorak merah di kiri bawah sebagai indikator musuh di luar layar. Di frame lain kelihatan dua musuh sekaligus di kejauhan dan koin-koin kuning di atas air. Sampai sesi berakhir, Level 1 belum selesai: baru 2 dari 4 kill, dan bar progress belum melewati node 1.",
     "pros": [
-      "Arena bak mandi dengan bebek, botol sabun, dan ember segar, bukan aset generik.",
-      "Ada tiga skema kontrol (analog, tap kiri/kanan, kemudi) yang bisa diganti di pengaturan.",
-      "HUD level dan health bar langsung kelihatan sejak dialog kontrol."
+      "Konsep bak mandi dengan bebek karet dan botol sabun segar dan nggak biasa.",
+      "Kontrol cuma tap kiri/kanan; meriam nembak otomatis, ramah buat HP.",
+      "HUD jelas: Level, kill x/4, koin, health, dan trek node sampai bos setan."
     ],
     "cons": [
-      "Dialog kontrol pertama muncul di atas layar utama dan tulisannya ada typo (\"CHOSE\").",
-      "Belum ada judul atau branding di layar awal; pemain mungkin bingung ini game apa.",
-      "Kontrol default (Tap Left/Right) belum tentu cocok buat semua orang."
+      "Dua modal (CONTROLLER lalu tutorial) harus dilewati sebelum mulai.",
+      "Level 1 butuh 4 kill; sesi gue berhenti di 2/4.",
+      "Ada typo kecil di modal: \"CHOSE YOUR CONTROL STYLE\"."
     ],
-    "bestFor": "Cocok buat yang cari survival arcade ringan dan nggak serius, terutama penggemar setelan absurd. Coba 1-2 level dulu.",
+    "bestFor": "Cocok buat main santai 5-10 menit di HP atau laptop, terutama kalau suka arcade lucu dengan kontrol satu jari.",
     "deviceVerdict": {
-      "mobile": "Skema Tap Left/Right dibuat buat layar sentuh; panduan kiri dan kanan ada di bawah.",
-      "desktop": "Bisa dimainkan di laptop dengan mouse, tapi dialog memilih kontrol lebih pas di HP.",
-      "notes": "Unity WebGL di itch.io. Dialog kontrol harus dipilih dulu sebelum masuk permainan."
+      "mobile": "Kontrol tap kiri/kanan memang dirancang buat layar sentuh.",
+      "desktop": "Di laptop bisa dipakai dengan tap layar atau sentuhan; HUD-nya pas di tengah.",
+      "notes": "Unity WebGL. Lewati modal CONTROLLER (APPLY) lalu popup tutorial (OKE) sebelum main."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/otok-otok-survivor/01-title.png",
-        "caption": "Layar pertama Otok-Otok Survivor: bak mandi, bebek karet, dan perahu merah di tengah."
+        "caption": "Pembukaan 3D Otok-Otok Survivor: bak mandi, bebek karet, botol sabun, dan perahu otok-otok merah."
       },
       {
-        "src": "./assets/reviews/otok-otok-survivor/02-gameplay.png",
-        "caption": "Dialog CONTROLLER dengan tiga opsi: Analog, Tap Left/Right, dan Steer Wheel."
+        "src": "./assets/reviews/otok-otok-survivor/02-controller.png",
+        "caption": "Modal CONTROLLER dengan pilihan Analog, Tap Left/Right (terpilih), dan Steer Wheel."
       },
       {
-        "src": "./assets/reviews/otok-otok-survivor/03-action.png",
-        "caption": "Setelah memilih Tap Left/Right, HUD level 1-4 dan health bar kelihatan di balik dialog."
+        "src": "./assets/reviews/otok-otok-survivor/03-tutorial.png",
+        "caption": "Popup tutorial \"STEER YOUR OTOK-OTOK BOAT!\" dengan tombol OKE dan HUD Level 1 0/4."
+      },
+      {
+        "src": "./assets/reviews/otok-otok-survivor/04-gameplay.png",
+        "caption": "Gameplay mulai: HUD Level 1, kill 0/4, koin 100, health penuh."
+      },
+      {
+        "src": "./assets/reviews/otok-otok-survivor/05-action.png",
+        "caption": "Setelah beberapa kali tap kiri/kanan: kill naik ke 2/4 dan koin muncul di atas air."
+      },
+      {
+        "src": "./assets/reviews/otok-otok-survivor/06-action2.png",
+        "caption": "Kill 2/4, koin 140, dan penanda tengkorak merah di kiri bawah buat musuh di luar layar."
       }
     ],
-    "summaryTitle": "Otok-otok Survivor: bertahan di bak mandi",
-    "gameplayTitle": "Pilih kontrol dulu sebelum mulai",
+    "summaryTitle": "Otok-Otok Survivor: perang perahu di bak mandi",
+    "gameplayTitle": "Pilih kontrol, lewati tutorial, kejar 4 kill",
     "story": [
       {
         "type": "p",
-        "text": "Layar pertama langsung nampilin bak mandi putih berisi air biru, lengkap dengan bebek karet kuning, botol-botol sabun, keran, dan ember. Perahunya mungil, warna merah, dan ada antena kecil di buritannya. Belum ada menu; pemain langsung ditaruh di adegan itu."
-      },
-      {
-        "type": "h3",
-        "text": "Bak mandi sebagai arena"
+        "text": "Setelah loading, Otok-Otok Survivor menampilkan pemandangan 3D bak mandi: air biru, bebek karet kuning di kiri, botol sabun biru di kanan, dan perahu otok-otok merah di tengah. Nggak ada layar judul berisi menu; yang muncul langsung modal CONTROLLER."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/otok-otok-survivor/01-title.png",
-        "caption": "Layar pertama Otok-Otok Survivor: bak mandi, bebek karet, dan perahu merah di tengah.",
-        "alt": "Layar pertama Otok-Otok Survivor: bak mandi, bebek karet, dan perahu merah di tengah."
+        "caption": "Pembukaan 3D Otok-Otok Survivor: bak mandi, bebek karet, botol sabun, dan perahu otok-otok merah.",
+        "alt": "Pembukaan 3D Otok-Otok Survivor di bak mandi."
+      },
+      {
+        "type": "h3",
+        "text": "Kontrol dulu, baru main"
       },
       {
         "type": "p",
-        "text": "Begitu klik pertama, muncul dialog CONTROLLER: mulai dari Analog, Tap Left/Right, sampai Steer Wheel. Tulisan di dialognya persis: \"CHOSE YOUR CONTROL STYLE, YOU CAN CHANGE THIS LATER IN SETTINGS.\" Ada tombol APPLY di bawahnya. Di belakang dialog kelihatan HUD level 1-2-3-4 plus ikon bos, koin 100, dan health bar di bawah."
+        "text": "Modal CONTROLLER nanya gaya kontrol: ANALOG, TAP LEFT/RIGHT (sudah terpilih dengan titik hijau), atau STEER WHEEL. Ada tombol APPLY di bawah. Tulisan di modalnya ada typo kecil: \"CHOSE YOUR CONTROL STYLE\"."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/otok-otok-survivor/02-gameplay.png",
-        "caption": "Dialog CONTROLLER dengan tiga opsi: Analog, Tap Left/Right, dan Steer Wheel.",
-        "alt": "Dialog CONTROLLER dengan tiga opsi: Analog, Tap Left/Right, dan Steer Wheel."
+        "src": "./assets/reviews/otok-otok-survivor/02-controller.png",
+        "caption": "Modal CONTROLLER dengan pilihan Analog, Tap Left/Right (terpilih), dan Steer Wheel.",
+        "alt": "Modal CONTROLLER Otok-Otok Survivor."
       },
       {
         "type": "p",
-        "text": "Karena dialognya belum ditutup, gue belum lihat satu ronde penuh. Tapi dari HUD-nya kebaca ini survival arcade dengan level berurutan, health bar, dan koin. Buat game jam, tampilan 3D bak mandinya rapi."
+        "text": "Setelah APPLY, muncul popup tutorial: \"STEER YOUR OTOK-OTOK BOAT! YOUR CANNONS FIRE AUTOMATICALLY. DESTROY ALL ENEMY BOATS AND SURVIVE!\" dengan tombol OKE. HUD di belakangnya sudah kelihatan: Level 1, kill 0/4, koin 100."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/otok-otok-survivor/03-action.png",
-        "caption": "Setelah memilih Tap Left/Right, HUD level 1-4 dan health bar kelihatan di balik dialog.",
-        "alt": "Setelah memilih Tap Left/Right, HUD level 1-4 dan health bar kelihatan di balik dialog."
+        "src": "./assets/reviews/otok-otok-survivor/03-tutorial.png",
+        "caption": "Popup tutorial \"STEER YOUR OTOK-OTOK BOAT!\" dengan tombol OKE dan HUD Level 1 0/4.",
+        "alt": "Popup tutorial Otok-Otok Survivor."
+      },
+      {
+        "type": "h3",
+        "text": "Level 1: 0/4 lalu 2/4"
+      },
+      {
+        "type": "p",
+        "text": "Gameplay-nya: tap sisi kiri atau kanan buat belok, meriam nembak otomatis. Di Level 1 ada empat musuh kapal yang harus dihancurkan. Gue sempat melihat dua musuh sekaligus di kejauhan, masing-masing dengan bar merah di atasnya, dan koin kuning mengapung di air."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/otok-otok-survivor/04-gameplay.png",
+        "caption": "Gameplay mulai: HUD Level 1, kill 0/4, koin 100, health penuh.",
+        "alt": "Gameplay awal Otok-Otok Survivor Level 1."
+      },
+      {
+        "type": "p",
+        "text": "Setelah beberapa kali tap kiri-kanan, kill counter naik ke 2/4 dan koin 100 bertambah jadi 140. Muncul juga penanda tengkorak merah di kiri bawah - indikator musuh yang lagi di luar layar."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/otok-otok-survivor/05-action.png",
+        "caption": "Setelah beberapa kali tap kiri/kanan: kill naik ke 2/4 dan koin muncul di atas air.",
+        "alt": "Otok-Otok Survivor kill 2/4 dengan koin di air."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/otok-otok-survivor/06-action2.png",
+        "caption": "Kill 2/4, koin 140, dan penanda tengkorak merah di kiri bawah buat musuh di luar layar.",
+        "alt": "Otok-Otok Survivor kill 2/4 koin 140."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah 2/4 kill"
+      },
+      {
+        "type": "p",
+        "text": "Otok-Otok Survivor punya konsep yang lucu dan langsung kebaca: perang kapal mainan di bak mandi, bebek karet jadi penghalang, dan kombinasi tap kiri-kanan plus meriam otomatis bikin gampang dimainkan. Tapi di awal tadi, modal CONTROLLER dan tutorial dobel terasa agak memaksa sebelum benar-benar main. HUD-nya jujur: kalau baru 2/4 kill, lo tahu level belum selesai."
       }
     ]
   },
   "supermarket-sweepout": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Supermarket Sweep Out punya ladang main yang jelas: ngebut pakai troli di lorong supermarket. Sayangnya menu awalnya lebih dulu nahan pemain sebelum satu lorong pun sempat dimasuki.",
-    "summary": "Layar awal Supermarket Sweep Out dibikin kayak kertas sobek: panel putih di kiri berisi logo dan menu, panel kanan nampilin preview 3D lorong supermarket dengan karakter chibi berambut tosca di dalam troli biru-putih. Empat tombolnya: Single Player, Multiplayer, Settings, Credits.\n\nBegitu Single Player dipilih, muncul pop-up konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL dan CONFIRM. Di capture gue, layarnya masih di pop-up itu, jadi gameplay-nya belum sempat kelihatan.",
-    "gameplayLoop": "Dari preview 3D-nya, arah game-nya kerasa: supermarket sebagai arena, troli sebagai kendaraan. Tinggal lihat apakah jalur Single Player-nya langsung mulai atau ada tutorial dulu.",
+    "verdict": "Supermarket Sweepout tuh balap lorong supermarket: lo jadi karakter chibi berambut teal, start di Rank 08 dengan 00 km/h, lalu balapan lawan 7 NPC lewat lorong rak-rak toko. Menu -> dialog konfirmasi -> langsung balapan.",
+    "summary": "Supermarket Sweepout punya menu utama khas kertas sobek: logo \"SUPERMARKET SWEPOUT\" di kiri atas, empat tombol di kolom kiri (Single Player, Multiplayer, Settings, Credits), dan di kanan jendela 3D berisi supermarket dengan lantai kotak-kotak, lampu langit-langit, dan karakter chibi berambut teal dengan kereta belanja. Footer: Unity + ChibiMarket.\n\nKlik Single Player memunculkan dialog konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL dan CONFIRM. Setelah CONFIRM ditekan (yang baru berhasil setelah beberapa kali klik di area tombol), langsung masuk ke balapan.",
+    "gameplayLoop": "Di gameplay, lo berdiri di lorong supermarket bercahaya dengan lampu neon di langit-langit, rak-rak barang di kiri-kanan, dan garis teal di dinding. HUD: kiri atas \"08 Rank\", kanan atas \"00 Km/h\", tombol pause bulat di tengah atas, tombol Exit di kanan, papan peringkat di kiri, tombol panah kiri-kanan di kiri bawah, dua tombol aksi kotak di kanan bawah, dan penghitung FPS 21 di kiri bawah.\n\nPapan peringkatnya lengkap berisi 8 peserta: NPC 3, NPC 2, NPC 4, NPC 8, NPC 5, NPC 7, NPC 6, lalu \"You\" di posisi 8 (disorot kuning). Beberapa figur NPC kelihatan jauh di ujung lorong dekat gerbang biru.",
     "pros": [
-      "Menu-nya rapi dan ramah: ada Single Player, Multiplayer, Settings, Credits.",
-      "Preview 3D lorong supermarket langsung menunjukkan konsep mainnya.",
-      "Ada mode Multiplayer, jarang buat game jam mobile."
+      "Konsep balapan di lorong supermarket dengan karakter chibi lucu.",
+      "Dialog konfirmasi dan papan peringkat 8 peserta langsung membuat balapannya terasa kompetitif.",
+      "Gaya kertas sobek pada menu konsisten dan enak dilihat."
     ],
     "cons": [
-      "Perlu selesaikan pop-up \"Single Player Challenge\" dulu sebelum masuk gameplay.",
-      "Belum ada indikator durasi atau seberapa panjang satu sesi.",
-      "Tombol kecil \"Single Player\" gampang kepencet di layar sempit."
+      "Tombol CONFIRM baru bereaksi setelah beberapa klik; area kliknya kecil.",
+      "HUD di layar cukup ramai (skor, FPS, tombol aksi).",
+      "Sesi gue berhenti di awal balapan: baru 00 km/h di Rank 08."
     ],
-    "bestFor": "Cocok buat yang suka arcade supermarket ala ChibiMarket dan pengen coba mode multiplayer lokal. Mulai dari Single Player dulu.",
+    "bestFor": "Cocok buat yang suka game balap kocak atau obrolan santai sambil main.",
     "deviceVerdict": {
-      "mobile": "Belum dicoba langsung di HP; tampilan 16:9 di itch.io kelihatan lebih pas di laptop.",
-      "desktop": "Pas di laptop: menu di kiri, preview 3D di kanan, tombol gede.",
-      "notes": "Unity WebGL. Setelah memilih Single Player ada dialog konfirmasi (CANCEL / CONFIRM)."
+      "mobile": "Tombol panah kiri-kanan besar, jelas dibuat untuk layar sentuh.",
+      "desktop": "Di laptop bisa pakai klik; FPS 21 terhitung di rendering software saya, di GPU asli semoga lebih lancar.",
+      "notes": "Unity WebGL. Alur: Single Player -> CONFIRM."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/supermarket-sweepout/01-title.png",
-        "caption": "Menu utama Supermarket Sweep Out: logo, empat tombol, preview 3D supermarket."
+        "caption": "Menu utama Supermarket Sweepout: Single Player, Multiplayer, Settings, Credits di kolom kiri."
       },
       {
-        "src": "./assets/reviews/supermarket-sweepout/02-gameplay.png",
-        "caption": "Pop-up konfirmasi \"Are you ready for the Single Player Challenge?\" dengan tombol CANCEL dan CONFIRM."
+        "src": "./assets/reviews/supermarket-sweepout/02-dialog.png",
+        "caption": "Dialog konfirmasi: \"Are you ready for the Single Player Challenge?\" dengan tombol CANCEL dan CONFIRM."
       },
       {
-        "src": "./assets/reviews/supermarket-sweepout/03-action.png",
-        "caption": "Tampilan yang sama setelah konfirmasi; gameplay belum sempat terekam di sesi ini."
+        "src": "./assets/reviews/supermarket-sweepout/03-gameplay.png",
+        "caption": "Balapan di lorong supermarket: Rank 08, 00 km/h, papan peringkat 8 NPC, kontrol panah kiri-kanan."
       }
     ],
-    "summaryTitle": "Supermarket Sweep Out: ngebut pakai troli",
-    "gameplayTitle": "Pop-up sebelum masuk lorong",
+    "summaryTitle": "Supermarket Sweepout: balap lorong supermarket di Rank 08",
+    "gameplayTitle": "Dari lakban menu ke lorong rak",
     "story": [
       {
         "type": "p",
-        "text": "Layar awal Supermarket Sweep Out dibikin kayak kertas sobek: panel putih di kiri berisi logo dan menu, panel kanan nampilin preview 3D lorong supermarket dengan karakter chibi berambut tosca di dalam troli biru-putih. Empat tombolnya: Single Player, Multiplayer, Settings, Credits."
-      },
-      {
-        "type": "h3",
-        "text": "Menu di atas kertas sobek"
+        "text": "Menu utama Supermarket Sweepout dibuat seperti kertas sobek: logo \"SUPERMARKET SWEEP OUT\" di kiri atas, empat tombol bertumpuk di kolom kiri (Single Player, Multiplayer, Settings, Credits), dan jendela 3D di kanan yang memperlihatkan supermarket dengan karakter chibi berambut teal dan kereta belanja di lantai kotak-kotak."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/supermarket-sweepout/01-title.png",
-        "caption": "Menu utama Supermarket Sweep Out: logo, empat tombol, preview 3D supermarket.",
-        "alt": "Menu utama Supermarket Sweep Out: logo, empat tombol, preview 3D supermarket."
+        "caption": "Menu utama Supermarket Sweepout: Single Player, Multiplayer, Settings, Credits di kolom kiri.",
+        "alt": "Menu utama Supermarket Sweepout."
+      },
+      {
+        "type": "h3",
+        "text": "Dialog konfirmasi"
       },
       {
         "type": "p",
-        "text": "Begitu Single Player dipilih, muncul pop-up konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL dan CONFIRM. Di capture gue, layarnya masih di pop-up itu, jadi gameplay-nya belum sempat kelihatan."
+        "text": "Begitu Single Player diklik, muncul panel putih bertuliskan \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL (kiri) dan CONFIRM (kanan). Setelah CONFIRM ditekan, dialog hilang dan layar berganti ke balapan."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/supermarket-sweepout/02-gameplay.png",
-        "caption": "Pop-up konfirmasi \"Are you ready for the Single Player Challenge?\" dengan tombol CANCEL dan CONFIRM.",
-        "alt": "Pop-up konfirmasi \"Are you ready for the Single Player Challenge?\" dengan tombol CANCEL dan CONFIRM."
+        "src": "./assets/reviews/supermarket-sweepout/02-dialog.png",
+        "caption": "Dialog konfirmasi: \"Are you ready for the Single Player Challenge?\" dengan tombol CANCEL dan CONFIRM.",
+        "alt": "Dialog konfirmasi Supermarket Sweepout."
+      },
+      {
+        "type": "h3",
+        "text": "Lorong supermarket dan papan peringkat"
       },
       {
         "type": "p",
-        "text": "Dari preview 3D-nya, arah game-nya kerasa: supermarket sebagai arena, troli sebagai kendaraan. Tinggal lihat apakah jalur Single Player-nya langsung mulai atau ada tutorial dulu."
+        "text": "Gameplay-nya: lo di lorong supermarket terang dengan lampu neon, rak di kiri-kanan, dan gerbang biru di kejauhan. HUD kiri atas menunjukkan \"08 Rank\" dan kanan atas \"00 Km/h\". Papan peringkat di kiri berisi delapan peserta: NPC 3, NPC 2, NPC 4, NPC 8, NPC 5, NPC 7, NPC 6, dan \"You\" di posisi 8. Kontrol panah kiri-kanan di kiri bawah, dua tombol aksi di kanan bawah, tombol pause di atas, dan FPS 21 di kiri bawah."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/supermarket-sweepout/03-action.png",
-        "caption": "Tampilan yang sama setelah konfirmasi; gameplay belum sempat terekam di sesi ini.",
-        "alt": "Tampilan yang sama setelah konfirmasi; gameplay belum sempat terekam di sesi ini."
+        "src": "./assets/reviews/supermarket-sweepout/03-gameplay.png",
+        "caption": "Balapan di lorong supermarket: Rank 08, 00 km/h, papan peringkat 8 NPC, kontrol panah kiri-kanan.",
+        "alt": "Gameplay Supermarket Sweepout di lorong supermarket."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Supermarket Sweepout bergaya kartun yang ceria dan konsep balapan di supermarket lucu. Tapi sesi gue berhenti tepat setelah balapan dimulai: baru terdengar \"00 km/h\" dan \"08 Rank\", jadi belum kelihatan bagaimana rasanya menyalip atau ambil barang."
       }
     ]
   },
@@ -1110,75 +1202,101 @@
   },
   "midnight-offering": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Midnight Offering memasang suasana dulu: bulan purnama, tebing gelap, dan kolam kecil di bawahnya. Tombol \"Mulai\"-nya sudah ada, tapi gue belum sempat lihat apa yang terjadi setelah itu.",
-    "summary": "Layar judulnya tenang dan gelap: langit biru tua dengan bulan purnama di kiri atas, tebing gelap menjulang di kanan, dan cahaya oranye hangat di balik batu kiri bawah. Judul \"Midnight offering\" ditulis dengan huruf krem, dengan subjudul bahasa Inggris \"Place where the ghost enjoy their world\".\n\nSatu-satunya tombol yang kelihatan adalah \"Mulai\" di tengah bawah. Di capture gue, setelah klik tetap di layar yang sama, jadi belum ada cutscene atau gameplay yang terekam.",
-    "gameplayLoop": "Tapi dari judul dan subjudulnya, arahnya jelas: ritual atau sesajen tengah malam buat para hantu. Kalau suka horor santai yang mengandalkan suasana, layar awal ini sudah menjual mood-nya.",
+    "verdict": "Midnight Offering adalah game kartu rakyat malam hari: lo layani tuyul di \"Malam Rabu Pon\" dengan meracik Nasi dan Gasing Kayu sebelum timer 2:30 habis. Artistiknya bagus banget; sesi gue baru sampai layout kartu setelah Mulai Malam.",
+    "summary": "Layar judul Midnight Offering menampilkan bulan purnama besar di langit biru gelap, gubuk beratap jerami bercahaya oranye di kiri, siluet hutan, dan langit malam. Tulisan \"Midnight offering\" muncul besar di kanan atas dengan tagline \"Place where the ghost enjoy their world\", lalu tombol \"Mulai\" di tengah.\n\nSetelah Mulai, muncul briefing \"Malam Rabu Pon\": pesanan malam itu Nasi dan Gasing Kayu, panjang malam 2:30, catatan \"Malam pertama, latihan dulu\", instruksi drag kartu ke kartu, pembantu di Sawah/Sumur/Hutan, racik di Tungku/Meja Ukir, lalu antar ke hantu atau klik dua kali. Ada tombol \"Mulai Malam\".",
+    "gameplayLoop": "Begitu Mulai Malam diklik, masuk gameplay. HUD: lima lilin menyala di atas tengah, \"Malam Rabu Pon\" + timer 2:30 di kanan atas, tombol pause di kiri atas, papan belanja di kanan berisi Besek Bahan 3 koin, Lesung 5, Tungku Kedua 7, Meja Ukir Kedua 7, Pembantu Baru 8, dan Celengan 10. Di bawah ada kartu: Sawah, Sumur, Hutan, Tungku, Meja Ukir, kartu ungu Pembantu, dan bahan Beras, Air, Kayu, Kayu, plus Tempat Sampah.\n\nDi layar mulai muncul tuyul hijau bertanduk merah dengan bubble permintaan \"Tuyul ingin Gasing Kayu\" dan koin x3. Timer jalan turun (2:30 -> 2:22) saat gue coba drag kartu bahan ke papan; tapi gue belum berhasil menggabungkan kartu yang benar sebelum sesi berhenti.",
     "pros": [
-      "Seni latar bulan purnama dan tebing gelap berhasil membangun suasana.",
-      "Tombol \"Mulai\" berbahasa Indonesia, gampang dimengerti.",
-      "Judulnya puitis dan nggak pasaran: \"Place where the ghost enjoy their world\"."
+      "Artwork hand-drawn bernuansa folk Indonesia yang sangat atmosferik.",
+      "Konsep merge card bertema tuyul unik dan gampang dipahami.",
+      "HUD lengkap: lilin, timer, papan belanja, RECIPE, dan bubble permintaan."
     ],
     "cons": [
-      "Belum ada menu selain \"Mulai\" di layar awal; belum ada pengaturan atau kredit.",
-      "Capture sesi ini belum menunjukkan gameplay setelah tombol \"Mulai\" ditekan.",
-      "Subjudul bahasa Inggrisnya ada typo kecil (\"ghost enjoy\" -> \"ghosts enjoy\")."
+      "Belum sempat menyelesaikan satu pesanan; drag kartu belum berhasil gue lakukan.",
+      "Teks instruksi di panel cukup kecil dan banyak.",
+      "Nama game di tab masih \"My project (5)\"."
     ],
-    "bestFor": "Cocok buat yang lebih suka horor bernuansa daripada jumpscare. Coba 5 menit buat lihat mekanik ritualnya.",
+    "bestFor": "Cocok buat yang suka game kartu santai dengan tema horor rakyat Indonesia dan visual artistik.",
     "deviceVerdict": {
-      "mobile": "Disarankan landscape karena tata letaknya 16:9.",
-      "desktop": "Layar lebar bikin suasana malam dan bulan purnama lebih kelihatan.",
-      "notes": "Unity WebGL. Tombol \"Mulai\" tampil setelah layar loading selesai."
+      "mobile": "Tampilan landscape; kontrol drag cocok untuk layar sentuh.",
+      "desktop": "Di laptop bisa dimainkan dengan mouse.",
+      "notes": "Unity WebGL. Alur: Mulai -> briefing -> Mulai Malam."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/midnight-offering/01-title.png",
-        "caption": "Layar judul Midnight Offering: bulan purnama di kiri atas, tebing gelap di kanan."
+        "caption": "Layar judul Midnight Offering: bulan purnama, gubuk jerami, dan tombol Mulai."
       },
       {
-        "src": "./assets/reviews/midnight-offering/02-gameplay.png",
-        "caption": "Subjudul \"Place where the ghost enjoy their world\" dan tombol \"Mulai\"."
+        "src": "./assets/reviews/midnight-offering/02-briefing.png",
+        "caption": "Briefing Malam Rabu Pon: pesanan Nasi dan Gasing Kayu, timer 2:30, aturan drag kartu."
       },
       {
-        "src": "./assets/reviews/midnight-offering/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; gameplay belum terekam di sesi ini."
+        "src": "./assets/reviews/midnight-offering/03-gameplay.png",
+        "caption": "Gameplay mulai: lima lilin, timer 2:30, tuyul, dan kartu bahan Beras/Air/Kayu."
+      },
+      {
+        "src": "./assets/reviews/midnight-offering/04-gameplay2.png",
+        "caption": "Timer berjalan ke 2:22, bubble permintaan tuyul: koin x3."
       }
     ],
-    "summaryTitle": "Midnight Offering: suasana sebelum ritual",
-    "gameplayTitle": "Belum sampai ke meja ritualnya",
+    "summaryTitle": "Midnight Offering: melayani tuyul di Malam Rabu Pon",
+    "gameplayTitle": "Mulai Malam, kartu, dan timer 2:30",
     "story": [
       {
         "type": "p",
-        "text": "Layar judulnya tenang dan gelap: langit biru tua dengan bulan purnama di kiri atas, tebing gelap menjulang di kanan, dan cahaya oranye hangat di balik batu kiri bawah. Judul \"Midnight offering\" ditulis dengan huruf krem, dengan subjudul bahasa Inggris \"Place where the ghost enjoy their world\"."
-      },
-      {
-        "type": "h3",
-        "text": "Suasana malam sebelum apa-apa"
+        "text": "Layar judul Midnight Offering langsung menangkap suasana: bulan purnama di langit biru gelap, gubuk beratap jerami dengan cahaya oranye hangat, siluet hutan, dan tulisan \"Midnight offering\" dengan tagline \"Place where the ghost enjoy their world\". Tombol \"Mulai\" duduk di tengah bawah layar."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/midnight-offering/01-title.png",
-        "caption": "Layar judul Midnight Offering: bulan purnama di kiri atas, tebing gelap di kanan.",
-        "alt": "Layar judul Midnight Offering: bulan purnama di kiri atas, tebing gelap di kanan."
+        "caption": "Layar judul Midnight Offering: bulan purnama, gubuk jerami, dan tombol Mulai.",
+        "alt": "Layar judul Midnight Offering."
+      },
+      {
+        "type": "h3",
+        "text": "Briefing Malam Rabu Pon"
       },
       {
         "type": "p",
-        "text": "Satu-satunya tombol yang kelihatan adalah \"Mulai\" di tengah bawah. Di capture gue, setelah klik tetap di layar yang sama, jadi belum ada cutscene atau gameplay yang terekam."
+        "text": "Klik Mulai memunculkan briefing: \"Malam Rabu Pon\", pesanan Nasi dan Gasing Kayu, panjang malam 2:30. Instruksinya: \"Malam pertama, latihan dulu. Drag kartu lalu lepas ke kartu lain.\" Pembantu di Sawah, Sumur, dan Hutan memanen bahan; bahan ditumpuk di Tungku atau Meja Ukir untuk dimasak atau diukir; lalu hasilnya diantar ke hantu (drag atau klik dua kali). Tombol \"Mulai Malam\" ada di bawah panel."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/midnight-offering/02-gameplay.png",
-        "caption": "Subjudul \"Place where the ghost enjoy their world\" dan tombol \"Mulai\".",
-        "alt": "Subjudul \"Place where the ghost enjoy their world\" dan tombol \"Mulai\"."
+        "src": "./assets/reviews/midnight-offering/02-briefing.png",
+        "caption": "Briefing Malam Rabu Pon: pesanan Nasi dan Gasing Kayu, timer 2:30, aturan drag kartu.",
+        "alt": "Briefing Midnight Offering."
+      },
+      {
+        "type": "h3",
+        "text": "Lilin, tuyul, dan kartu bahan"
       },
       {
         "type": "p",
-        "text": "Tapi dari judul dan subjudulnya, arahnya jelas: ritual atau sesajen tengah malam buat para hantu. Kalau suka horor santai yang mengandalkan suasana, layar awal ini sudah menjual mood-nya."
+        "text": "Setelah Mulai Malam ditekan, permainan dimulai. Lima lilin menyala di atas tengah, \"Malam Rabu Pon\" dengan timer 2:30 di kanan atas, tombol pause di kiri atas. Papan belanja di kanan: Besek Bahan 3 koin, Lesung 5, Tungku Kedua 7, Meja Ukir Kedua 7, Pembantu Baru 8, Celengan 10. Kartu di papan: Sawah, Sumur, Hutan, Tungku, Meja Ukir, Pembantu (ungu), dan bahan Beras, Air, Kayu, Kayu, plus Tempat Sampah di kanan bawah."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/midnight-offering/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; gameplay belum terekam di sesi ini.",
-        "alt": "Tampilan yang sama setelah klik; gameplay belum terekam di sesi ini."
+        "src": "./assets/reviews/midnight-offering/03-gameplay.png",
+        "caption": "Gameplay mulai: lima lilin, timer 2:30, tuyul, dan kartu bahan Beras/Air/Kayu.",
+        "alt": "Gameplay awal Midnight Offering."
+      },
+      {
+        "type": "p",
+        "text": "Setelah beberapa saat, muncul tuyul hijau bertanduk merah dengan bubble \"Tuyul ingin Gasing Kayu - Gasing Kayu = Meja Ukir + Kayu\" dan hadiah koin x3. Timer turun ke 2:22. Gue coba drag beberapa kartu bahan ke papan, tapi belum berhasil menggabungkannya di sesi ini."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/midnight-offering/04-gameplay2.png",
+        "caption": "Timer berjalan ke 2:22, bubble permintaan tuyul: koin x3.",
+        "alt": "Gameplay Midnight Offering dengan permintaan tuyul."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Artwork Midnight Offering paling kuat yang gue lihat di katalog ini: lukisan tangan bergaya folk dengan suasana mistis Jawa yang kental. Konsep game kartu merge mepet timer juga menarik dan gampang diikuti. Tapi drag-and-drop-nya belum lengkap gue coba, dan instruksi \"klik dua kali\" sempat bikin gue ragu apa itu double-click atau skip dua detik."
       }
     ]
   },
@@ -1258,149 +1376,191 @@
   },
   "rain-riot": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Rain Riot punya karakter anak berjas hujan kuning dan blaster air melawan badai. Pembukaannya lucu, dan setelah START keluar dialog \"WOW its raining!\" yang langsung masuk ke cerita.",
-    "summary": "Layar judul Rain Riot penuh warna: malam hujan dengan kilat di kanan atas, siluet mahluk besar bermata putih di belakang rumah beratap tosca, dan karakter kecil berjas hujan kuning sedang menembak blaster air ke arah logo. Tombol START-nya kuning dan gede.\n\nBegitu START ditekan, layarnya pindah ke intro: sebuah kamar dengan jendela basah, tanaman pot, rak buku, gambar dinosaurus, dan karakter yang sama dari belakang. Di kanan atas ada tombol SKIP, dan di bawah kotak dialog biru bertuliskan \"WOW its raining!\"",
-    "gameplayLoop": "Gue belum lihat ronde tembak-menembak setelah intro. Tapi gaya karikatur dan premisnya (bocah dengan blaster air di tengah badai) jelas membidik rasa santai, bukan horor.",
+    "verdict": "Rain Riot berhasil bikin gue main sampai Game Over: skor 200, combo 2, koin 20, dengan kontrol Jump dan Charge Shoot di layar. Intro komiknya lucu, tapi run pertama berakhir cepat.",
+    "summary": "Rain Riot dibuka dengan layar judul bergambar anak berjas hujan kuning dan blaster air hijau, lengkap dengan tombol START kuning besar dan latar badai bergaya kartun.\n\nSetelah START, muncul intro komik tiga panel bertuliskan CLICK, SHING, dan CHK dengan tombol SKIP di kanan atas. Lewat intro, langsung masuk gameplay side-scroller: HUD kiri atas berisi health bar merah dan energy bar biru, COMBO di tengah, SCORE dan koin di kanan atas, plus tombol sentuh Jump di kiri bawah dan Charge Shoot di kanan bawah.",
+    "gameplayLoop": "Di run pertama gue, skor dan combo mulai dari 0, health hampir penuh, energy penuh. Kontrolnya Jump dan Charge Shoot, dan gue lihat beberapa tetesan air biru serta rintik hujan di latar kota kartun.\n\nRun itu berakhir di layar GAME OVER: skor 200, best score 200, dan 20 koin terkumpul, dengan combo 2 sempat aktif. Health bar kosong total. Layar itu punya dua tombol: Menu dan Retry. Jadi loop-nya jelas: lari, lompat, tembak air pakai Charge Shoot, kumpulin combo dan koin, lalu coba lagi.",
     "pros": [
-      "Karakter dan suasana badai terasa hidup; warna kuning jas hujannya bikin fokus.",
-      "Ada tombol SKIP di intro, jadi yang nggak sabar cerita bisa langsung main.",
-      "Dialog bahasa Inggris santai, cocok buat anak-anak juga."
+      "Visual kartunnya rapi dan konsisten dari judul, intro, sampai Game Over.",
+      "Kontrol Jump + Charge Shoot jelas di layar, gampang dipahami dalam beberapa detik.",
+      "Intro komik bisa di-skip dengan tombol SKIP."
     ],
     "cons": [
-      "Belum sempat lihat gameplay setelah cutscene pembuka.",
-      "Logo dan tombol START menyatu dengan latar yang ramai; pertama kali agak susah dicari.",
-      "Belum ada informasi kontrol di layar judul."
+      "Run pertama gue berakhir cepat di skor 200.",
+      "Belum ada level atau boss yang kelihatan di run ini.",
+      "Tidak ada penjelasan singkat soal cara ngisi/nggunakan Charge Shoot."
     ],
-    "bestFor": "Cocok buat main ringan 5 menit, terutama kalau suka visual kartun dan cerita pendek yang manis.",
+    "bestFor": "Cocok buat main cepat 5 menitan, terutama buat yang suka side-scroller ringan dengan kontrol sentuh.",
     "deviceVerdict": {
-      "mobile": "Tombol START besar, kemungkinan enak di HP meski belum dicek langsung.",
-      "desktop": "Pas di laptop; animasi intro lebar 16:9.",
-      "notes": "Unity WebGL. Setelah START, ada cutscene singkat sebelum kelihatan gameplay-nya."
+      "mobile": "Kontrol Jump dan Charge Shoot memang tombol sentuh di layar.",
+      "desktop": "Bisa dimainkan pakai mouse; canvas 16:9 dengan tombol sentuh tetap tampil.",
+      "notes": "Unity WebGL. Klik START, lewati intro lewat SKIP atau tunggu selesai."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/rain-riot/01-title.png",
-        "caption": "Layar judul Rain Riot: anak berjas hujan kuning dan mahluk bermata putih di belakang rumah."
+        "caption": "Layar judul Rain Riot: anak berjas hujan kuning dengan blaster air dan tombol START."
       },
       {
-        "src": "./assets/reviews/rain-riot/02-gameplay.png",
-        "caption": "Intro setelah START: jendela basah dan dialog \"WOW its raining!\"."
+        "src": "./assets/reviews/rain-riot/02-intro.png",
+        "caption": "Intro komik tiga panel: CLICK, SHING, CHK, dengan tombol SKIP."
       },
       {
-        "src": "./assets/reviews/rain-riot/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; kamu bisa tekan SKIP buat lewati cerita."
+        "src": "./assets/reviews/rain-riot/03-gameplay.png",
+        "caption": "Awal gameplay: health penuh, energy penuh, COMBO 0, SCORE 0, koin 0."
+      },
+      {
+        "src": "./assets/reviews/rain-riot/04-gameover.png",
+        "caption": "Game Over: skor 200, best score 200, 20 koin, combo 2, tombol Menu dan Retry."
       }
     ],
-    "summaryTitle": "Rain Riot: badai, blaster air, dan bocah berjas kuning",
-    "gameplayTitle": "Setelah START, cerita dimulai",
+    "summaryTitle": "Rain Riot: blaster air, combo 2, skor 200",
+    "gameplayTitle": "Intro komik, gameplay, game over",
     "story": [
       {
         "type": "p",
-        "text": "Layar judul Rain Riot penuh warna: malam hujan dengan kilat di kanan atas, siluet mahluk besar bermata putih di belakang rumah beratap tosca, dan karakter kecil berjas hujan kuning sedang menembak blaster air ke arah logo. Tombol START-nya kuning dan gede."
-      },
-      {
-        "type": "h3",
-        "text": "Hujan badai dan blaster air"
+        "text": "Layar judul Rain Riot langsung menarik: anak berjas hujan kuning dengan goggles ungu memegang blaster air hijau, logo RAIN RIOT dengan huruf O bergambar goggles, dan tombol START kuning besar di kanan bawah."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/rain-riot/01-title.png",
-        "caption": "Layar judul Rain Riot: anak berjas hujan kuning dan mahluk bermata putih di belakang rumah.",
-        "alt": "Layar judul Rain Riot: anak berjas hujan kuning dan mahluk bermata putih di belakang rumah."
+        "caption": "Layar judul Rain Riot: anak berjas hujan kuning dengan blaster air dan tombol START.",
+        "alt": "Layar judul Rain Riot."
+      },
+      {
+        "type": "h3",
+        "text": "Intro komik tiga panel"
       },
       {
         "type": "p",
-        "text": "Begitu START ditekan, layarnya pindah ke intro: sebuah kamar dengan jendela basah, tanaman pot, rak buku, gambar dinosaurus, dan karakter yang sama dari belakang. Di kanan atas ada tombol SKIP, dan di bawah kotak dialog biru bertuliskan \"WOW its raining!\""
+        "text": "Begitu START diklik, muncul intro komik tiga panel: \"CLICK\" (tangan memencet orb ungu), \"SHING\" (goggles ungu berkilau), dan \"CHK\" (tangan memegang blaster air). Ada tombol SKIP di kanan atas kalau mau langsung main."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/rain-riot/02-gameplay.png",
-        "caption": "Intro setelah START: jendela basah dan dialog \"WOW its raining!\".",
-        "alt": "Intro setelah START: jendela basah dan dialog \"WOW its raining!\"."
+        "src": "./assets/reviews/rain-riot/02-intro.png",
+        "caption": "Intro komik tiga panel: CLICK, SHING, CHK, dengan tombol SKIP.",
+        "alt": "Intro komik Rain Riot."
+      },
+      {
+        "type": "h3",
+        "text": "Mulai main"
       },
       {
         "type": "p",
-        "text": "Gue belum lihat ronde tembak-menembak setelah intro. Tapi gaya karikatur dan premisnya (bocah dengan blaster air di tengah badai) jelas membidik rasa santai, bukan horor."
+        "text": "Gameplay-nya side-scroller 2D: HUD kiri atas punya health bar merah dan energy bar biru (ikon petir), COMBO di tengah, SCORE dan koin di kanan atas. Kontrol sentuh ada di bawah: Jump di kiri dan Charge Shoot di kanan. Di latar ada rumah beratap merah, pohon, hujan rintik, dan bebatuan."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/rain-riot/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; kamu bisa tekan SKIP buat lewati cerita.",
-        "alt": "Tampilan yang sama setelah klik; kamu bisa tekan SKIP buat lewati cerita."
+        "src": "./assets/reviews/rain-riot/03-gameplay.png",
+        "caption": "Awal gameplay: health penuh, energy penuh, COMBO 0, SCORE 0, koin 0.",
+        "alt": "Gameplay awal Rain Riot."
+      },
+      {
+        "type": "h3",
+        "text": "Run pertama berakhir di skor 200"
+      },
+      {
+        "type": "p",
+        "text": "Run pertama gue berakhir cepat: layar GAME OVER muncul dengan SCORE 200, BEST SCORE 200, dan 20 koin. Combo sempat 2, health bar kosong, dan energy masih penuh. Panel Game Over punya tombol Menu dan Retry."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/rain-riot/04-gameover.png",
+        "caption": "Game Over: skor 200, best score 200, 20 koin, combo 2, tombol Menu dan Retry.",
+        "alt": "Layar Game Over Rain Riot."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah satu run"
+      },
+      {
+        "type": "p",
+        "text": "Rain Riot rapi secara tampilan dan alurnya jelas: judul, intro singkat yang bisa di-skip, lalu langsung main. Kontrol Jump + Charge Shoot terasa cocok buat HP, dan HUD-nya gampang dibaca. Dalam satu run, gamenya kelihatan fokus ke combo dan koin, dengan skor 200 sebagai modal awal."
       }
     ]
   },
   "pakem-unbound": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Pakem: Unbound main di estetika wayang: layar judulnya emas, dan begitu masuk langsung disambut dalang yang menceritakan pengkhianatan Ra Kuti. Ambisius buat ukuran game jam.",
-    "summary": "Layar judul Pakem: Unbound pakai gunungan wayang di kiri-kanan, langit keemasan, dan panel menu coklat tua: BEGIN THE PLAY, CHOOSE A BABAK, OPTIONS, QUIT. Di bawah kiri ada ikon pengingat tombol navigasi.\n\nBegitu mulai, muncul dialog bernarasi: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne, and Gadjah Mada is written to die.\" Kotak dialognya krem dengan tombol NEXT dan SKIP di bawah.",
-    "gameplayLoop": "Gue nggak sempat masuk ke babak permainan, tapi keseriusan visualnya kerasa: bukan sekadar tempelan, gunungan-nya dipakai dari judul sampai dialog. Buat yang pengin cerita sejarah Nusantara dengan gaya wayang, ini layak dicoba.",
+    "verdict": "Pakem: Unbound adalah game pertarungan wayang berturner: Gadjah Mada (HP 65, MP 24, ATK 12, DEF 8) vs Ra Kuti (HP 180, DEF 24) di Babak I \"The Palace Coup\". Gue baru sampai layar battle pertamanya tanpa sempat menyerang.",
+    "summary": "Layar judul Pakem: Unbound penuh ornamen wayang: latar senja keemasan dengan siluet candi, gunungan berdaun di kiri-kanan, dan burung garuda kuning memegang api di atas tengah. Menu cokelat tua di kiri berisi BEGIN THE PLAY (disorot), CHOOSE A BABAK, OPTIONS, dan QUIT, dengan petunjuk panah atas-bawah dan Enter.\n\nSetelah BEGIN THE PLAY ditekan, The Dalang muncul sebagai narator: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne, and Gadjah Mada is written to die.\" Ada empat penanda berlian, tombol NEXT (Enter) dan SKIP (Esc).",
+    "gameplayLoop": "Dialog The Dalang maju dengan Enter sampai akhirnya masuk ke layar pertarungan Babak I: The Palace Coup. Di layar battle: kiri Gadjah Mada \"Bhayangkara\" dengan HP 65, MP 24, ATK 12, DEF 8; kanan Ra Kuti \"Dharmaputra\" dengan HP 180, DEF 24. Atas tengah: BP 2/3 dan tombol IGNITE (tombol E). Kanan atas ada kartu ancaman \"Traitor Ambush - 22 DMG · 2T\". Kiri bawah: TURN ORDER dengan NOW dan NEXT. Kanan bawah: ACTIONS berisi Strike, Guard, Mantra, dan Focus.\n\nGue belum berhasil melakukan aksi serangan di sesi ini; yang terekam hanya layar battle siap tempur.",
     "pros": [
-      "Estetika wayang kulit kuat dan konsisten dari judul sampai dialog.",
-      "Dialog pembuka langsung menyebut tokoh sejarah: Ra Kuti dan Gadjah Mada.",
-      "Ada pilihan babak (CHOOSE A BABAK) buat lompat ke cerita tertentu."
+      "Seni wayang kulit dengan candi, gunungan, dan garuda terasa autentik dan megah.",
+      "Narasi dalang membuka babak dengan cara yang unik.",
+      "Sistem battle kelihatan dalam: HP/MP/ATK/DEF, BP, kartu ancaman, dan turn order."
     ],
     "cons": [
-      "Belum sempat lihat mekanik gameplay setelah dialog pembuka.",
-      "Teks dialog pakai bahasa Inggris, padahal temanya sangat Nusantara.",
-      "Tombol \"BEGIN THE PLAY\" menyatu dengan panel, kurang kontras."
+      "Belum sempat mencoba aksi Strike/Guard/Mantra/Focus karena waktu.",
+      "Teks statistik dan efek di kartu aksi kecil-kecil.",
+      "Perlu menekan Enter beberapa kali untuk melewati dialog sebelum battle."
     ],
-    "bestFor": "Cocok buat yang suka cerita sejarah atau penggemar budaya wayang. Luangkan 15 menit buat satu babak.",
+    "bestFor": "Cocok buat penggemar RPG turn-based dan siapa pun yang tertarik budaya wayang.",
     "deviceVerdict": {
-      "mobile": "Ada icon pengingat kontrol di kiri bawah, tapi belum dicoba di layar sentuh.",
-      "desktop": "Pas di laptop; layout wayangnya lebar.",
-      "notes": "Unity WebGL. Ada dialog narasi sebelum permainan dimulai."
+      "mobile": "Tampilan landscape; tombolnya di layar, kemungkinan bisa disentuh.",
+      "desktop": "Di laptop nyaman: Enter buat lanjut, tombol E buat IGNITE.",
+      "notes": "Unity WebGL. Alur: Enter di BEGIN THE PLAY, Enter untuk NEXT, lalu masuk battle."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/pakem-unbound/01-title.png",
-        "caption": "Layar judul Pakem: Unbound dengan menu BEGIN THE PLAY dalam nuansa wayang."
+        "caption": "Layar judul Pakem: Unbound dengan menu BEGIN THE PLAY, CHOOSE A BABAK, OPTIONS, QUIT."
       },
       {
-        "src": "./assets/reviews/pakem-unbound/02-gameplay.png",
-        "caption": "Dialog pembuka: \"Tonight, Ra Kuti and his rebels storm the palace...\"."
+        "src": "./assets/reviews/pakem-unbound/02-dalang.png",
+        "caption": "Narasi The Dalang: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne...\""
       },
       {
-        "src": "./assets/reviews/pakem-unbound/03-action.png",
-        "caption": "Layar yang sama dengan kotak dialog dan tombol NEXT / SKIP."
+        "src": "./assets/reviews/pakem-unbound/03-battle.png",
+        "caption": "Battle Babak I: Gadjah Mada HP 65 vs Ra Kuti HP 180, BP 2/3, kartu ancaman Traitor Ambush 22 DMG."
       }
     ],
-    "summaryTitle": "Pakem: Unbound, wayang kulit yang hidup di browser",
-    "gameplayTitle": "Dalang mulai bercerita",
+    "summaryTitle": "Pakem: Unbound - wayang, dalang, dan Babak I The Palace Coup",
+    "gameplayTitle": "Dari menu BEGIN THE PLAY ke pertarungan babak pertama",
     "story": [
       {
         "type": "p",
-        "text": "Layar judul Pakem: Unbound pakai gunungan wayang di kiri-kanan, langit keemasan, dan panel menu coklat tua: BEGIN THE PLAY, CHOOSE A BABAK, OPTIONS, QUIT. Di bawah kiri ada ikon pengingat tombol navigasi."
-      },
-      {
-        "type": "h3",
-        "text": "Wayang kulit sebagai pembuka"
+        "text": "Layar judul Pakem: Unbound kental nuansa wayang: latar keemasan senja dengan siluet candi, gunungan berdaun ikal di kiri-kanan, dan burung garuda kuning memegang api di atas tengah. Menu cokelat tua di kiri berisi BEGIN THE PLAY, CHOOSE A BABAK, OPTIONS, dan QUIT, dengan petunjuk panah atas-bawah dan Enter."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/pakem-unbound/01-title.png",
-        "caption": "Layar judul Pakem: Unbound dengan menu BEGIN THE PLAY dalam nuansa wayang.",
-        "alt": "Layar judul Pakem: Unbound dengan menu BEGIN THE PLAY dalam nuansa wayang."
+        "caption": "Layar judul Pakem: Unbound dengan menu BEGIN THE PLAY, CHOOSE A BABAK, OPTIONS, QUIT.",
+        "alt": "Layar judul Pakem Unbound."
+      },
+      {
+        "type": "h3",
+        "text": "The Dalang membuka cerita"
       },
       {
         "type": "p",
-        "text": "Begitu mulai, muncul dialog bernarasi: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne, and Gadjah Mada is written to die.\" Kotak dialognya krem dengan tombol NEXT dan SKIP di bawah."
+        "text": "Tekan Enter, dan The Dalang muncul sebagai narator wayang: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne, and Gadjah Mada is written to die.\" Ada empat penanda berlian di atas, tombol NEXT (Enter) dan SKIP (Esc). Dialognya bergaya wayang kulit klasik."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/pakem-unbound/02-gameplay.png",
-        "caption": "Dialog pembuka: \"Tonight, Ra Kuti and his rebels storm the palace...\".",
-        "alt": "Dialog pembuka: \"Tonight, Ra Kuti and his rebels storm the palace...\"."
+        "src": "./assets/reviews/pakem-unbound/02-dalang.png",
+        "caption": "Narasi The Dalang: \"Tonight, Ra Kuti and his rebels storm the palace to seize the throne...\"",
+        "alt": "The Dalang bernarasi di Pakem Unbound."
+      },
+      {
+        "type": "h3",
+        "text": "Babak I: The Palace Coup"
       },
       {
         "type": "p",
-        "text": "Gue nggak sempat masuk ke babak permainan, tapi keseriusan visualnya kerasa: bukan sekadar tempelan, gunungan-nya dipakai dari judul sampai dialog. Buat yang pengin cerita sejarah Nusantara dengan gaya wayang, ini layak dicoba."
+        "text": "Setelah narasi, layar battle muncul. Kiri: Gadjah Mada \"Bhayangkara\" dengan HP 65, MP 24, ATK 12, DEF 8. Kanan: Ra Kuti \"Dharmaputra\" dengan HP 180, DEF 24. Atas tengah BP 2/3 dan tombol IGNITE. Kanan atas kartu ancaman \"Traitor Ambush - 22 DMG · 2T\". Kiri bawah TURN ORDER (NOW, NEXT), kanan bawah ACTIONS: Strike, Guard, Mantra, Focus."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/pakem-unbound/03-action.png",
-        "caption": "Layar yang sama dengan kotak dialog dan tombol NEXT / SKIP.",
-        "alt": "Layar yang sama dengan kotak dialog dan tombol NEXT / SKIP."
+        "src": "./assets/reviews/pakem-unbound/03-battle.png",
+        "caption": "Battle Babak I: Gadjah Mada HP 65 vs Ra Kuti HP 180, BP 2/3, kartu ancaman Traitor Ambush 22 DMG.",
+        "alt": "Battle Pakem Unbound Babak I."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Pakem: Unbound adalah salah satu yang paling ambisius di katalog: seni wayang yang rapi, narasi dalang, dan sistem battle kartu-turn yang kelihatan dalam. Gue belum sempat memilih aksi di sesi ini, tapi presentasinya sudah bikin penasaran."
       }
     ]
   },
@@ -1480,75 +1640,129 @@
   },
   "masbook-doom-scrolling": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Masbook: Doom Scrolling menyindir timeline media sosial jadi game: pilih postingan, kumpulin like sesuai target, dapat $5 per kartu. Satire-nya nendang karena kartunya relate.",
-    "summary": "Layar Masbook langsung padat: STATUS 1/6 POST, TARGET LIKES 0/120, banner DAY 1/4, lalu kartu-kartu timeline: TIMELINE PAGI (target 150 likes, +$5), TIMELINE SIANG (180, +$5), dan TRENDING TOPIC \"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\" (225, +$5).\n\nDi bawahnya ada kolom teks dengan ikon hati, jempol bawah, dan panah share; tombol ungu START SCROLL, badge angka 3, dan DECK 30/30. Di capture pertama ada tooltip: \"INI TIMELINE-MU. SALES POSTINGAN ORANG PAKAI MEME, KUMPULIN LIKE.\"",
-    "gameplayLoop": "Gue belum lihat satu ronde penuh, tapi mekaniknya kebaca: pilih kartu postingan, tekan START SCROLL, kejar target like sebelum hari habis, lalu lanjut ke DAY berikutnya. Konsepnya sederhana dan nyindir banget.",
+    "verdict": "Masbook: Doom Scrolling adalah game kartu meme yang nyindir media sosial. Gue sempat main dua post: satu meme cocok mood dapat 20 like, lalu post kedua muncul peringatan \"POSTINGAN INI BEDA MOOD\" dan gue nggak berhasil mencocokkan kartunya.",
+    "summary": "Layar pertama Masbook: Doom Scrolling adalah splash judul dengan tulisan disclaimer: \"KAMI TIDAK BERTANGGUNG JAWAB ... KERUSAKAN MENTAL, 'SHADOW BAN' ATAU HUJATAN NETIZEN\", plus tombol AGREE & CREATE ACCOUNT.\n\nSetelah setuju, masuk ke briefing \"DAY 1/4\": STATUS 1/5 POST, TARGET LIKE 0/120, uang $5, dan tiga target like untuk Timeline Pagi (150), Timeline Siang (180), dan Trending Topic (225), masing-masing hadiah +$5. DECK 30/30.\n\nSetelah START SCROLL, lo dibawa ke feed: ada postingan \"BARU SAJA\" dengan caption panjang dalam Bahasa Indonesia, dan lima kartu meme di tangan. Tugasnya: baca postingan, pilih meme yang cocok sama mood-nya, lalu KIRIM.",
+    "gameplayLoop": "Gue main lewat feed-nya. Beneran gameplay: feed menampilkan postingan bergaya Masbook dengan tombol like, comment, share. Di bawah ada tangan berisi kartu meme LV.1 dengan nilai 10 dan emoji mood (😂, 😍, 😂/sweat, 😮, 😡).\n\nPercobaan pertama: gue pilih kartu meme pertama lalu KIRIM - muncul \"TOTAL 15\", animasi hati pink bertebaran, dan kartu postingan dapat 20 like. STATUS masih 1/5 POST, DECK 25/30. Percobaan kedua: setelah pilih kartu lain dan KIRIM, STATUS naik ke 2/5 POST, TARGET LIKE 20/120, DECK 24/30, dan muncul banner \"MENYALA! MEME YANG NYAMBUNG SAMA MOOD POS\".\n\nPost kedua muncul peringatan \"POSTINGAN INI BEDA MOOD. BACA DULU.\" - mood-nya beda dan gue belum berhasil nyocokin kartu yang pas sebelum sesi selesai.",
     "pros": [
-      "Premis satire media sosial yang segar dan gampang dipahami.",
-      "Judul trending topic-nya lucu dan lokal (\"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\").",
-      "HUD rapi: status, target like, hari, dan deck semuanya terbaca."
+      "Konsep game kartu meme yang nyindir media sosial terasa segar dan lucu.",
+      "Setiap kartu punya nilai dan mood yang jelas; feedback sent langsung kelihatan.",
+      "Briefing hari + target like (150/180/225) memberi tujuan yang jelas."
     ],
     "cons": [
-      "Kartu dan teks kecil-kecil; di layar sempit bakal susah dibaca.",
-      "Belum sempat lihat apa yang terjadi setelah START SCROLL ditekan.",
-      "Mix bahasa Indonesia dan Inggris di UI (\"TARGET LIKES\", \"BASE REWARD\") agak campur aduk."
+      "Butuh dua layar pembuka (disclaimer lalu briefing) sebelum benar-benar main.",
+      "Post dengan mood berbeda sulit dinilai; kartu tangan jadi redup dan gue nyangkut di situ.",
+      "Teks di dalam kartu kecil-kecil dan agak susah dibaca di HP."
     ],
-    "bestFor": "Cocok buat mainan 5 menitan sambil istirahat, terutama buat yang aktif di media sosial.",
+    "bestFor": "Cocok buat yang suka game kartu ringan dengan humor media sosial, atau pengin main santai sambil ngumpulin like.",
     "deviceVerdict": {
-      "mobile": "Tata letaknya portrait, jadi jelas dibuat buat HP.",
-      "desktop": "Di laptop tampil sebagai panel sempit di tengah, masih kebaca.",
-      "notes": "Unity WebGL. Bisa dimainkan tanpa akun."
+      "mobile": "Tampilan portrait, kartu dan tombol pas di layar; jelas dibuat untuk HP.",
+      "desktop": "Di laptop tampil sebagai bingkai ponsel tinggi di tengah dengan bilah hitam.",
+      "notes": "Unity WebGL. Klik AGREE & CREATE ACCOUNT, lalu START SCROLL untuk mulai."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/masbook-doom-scrolling/01-title.png",
-        "caption": "Layar Masbook: STATUS 1/6 POST, TARGET LIKES 0/120, dan kartu TIMELINE PAGI."
+        "caption": "Splash Masbook: Doom Scrolling dengan disclaimer dan tombol AGREE & CREATE ACCOUNT."
       },
       {
-        "src": "./assets/reviews/masbook-doom-scrolling/02-gameplay.png",
-        "caption": "Kartu trending topic \"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\" muncul di daftar."
+        "src": "./assets/reviews/masbook-doom-scrolling/02-briefing.png",
+        "caption": "Briefing DAY 1/4: Timeline Pagi 150, Siang 180, Trending Topic 225, masing-masing +$5."
       },
       {
-        "src": "./assets/reviews/masbook-doom-scrolling/03-action.png",
-        "caption": "HUD lengkap dengan tombol START SCROLL, badge 3, dan DECK 30/30."
+        "src": "./assets/reviews/masbook-doom-scrolling/03-feed.png",
+        "caption": "Feed pertama: post \"BARU SAJA\", lima kartu meme LV.1 di tangan, DECK 25/30."
+      },
+      {
+        "src": "./assets/reviews/masbook-doom-scrolling/04-send.png",
+        "caption": "Setelah KIRIM: animasi hati pink, TOTAL 15, kartu meme dapat 20 like."
+      },
+      {
+        "src": "./assets/reviews/masbook-doom-scrolling/05-mood.png",
+        "caption": "Post kedua: banner \"MENYALA! MEME YANG NYAMBUNG SAMA MOOD POS\", TARGET LIKE 20/120."
+      },
+      {
+        "src": "./assets/reviews/masbook-doom-scrolling/06-post2.png",
+        "caption": "Post beda mood: peringatan \"POSTINGAN INI BEDA MOOD. BACA DULU.\" muncul, kartu tangan tampak redup."
       }
     ],
-    "summaryTitle": "Masbook: Doom Scrolling, sindiran jadi game",
-    "gameplayTitle": "Kartu timeline dan target likes",
+    "summaryTitle": "Masbook: Doom Scrolling, kartu meme dan target like",
+    "gameplayTitle": "Dari AGREE & CREATE ACCOUNT sampai dua post",
     "story": [
       {
         "type": "p",
-        "text": "Layar Masbook langsung padat: STATUS 1/6 POST, TARGET LIKES 0/120, banner DAY 1/4, lalu kartu-kartu timeline: TIMELINE PAGI (target 150 likes, +$5), TIMELINE SIANG (180, +$5), dan TRENDING TOPIC \"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\" (225, +$5)."
-      },
-      {
-        "type": "h3",
-        "text": "Timeline sebagai lapangan"
+        "text": "Masbook: Doom Scrolling dibuka dengan splash judul: logo MASBOOK DOOM SCROLLING, ikon hati, komentar, dan panah share. Ada disclaimer kecil Bahasa Indonesia: \"KAMI TIDAK BERTANGGUNG JAWAB ... KERUSAKAN MENTAL, 'SHADOW BAN' ATAU HUJATAN NETIZEN\", lalu tombol AGREE & CREATE ACCOUNT."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/masbook-doom-scrolling/01-title.png",
-        "caption": "Layar Masbook: STATUS 1/6 POST, TARGET LIKES 0/120, dan kartu TIMELINE PAGI.",
-        "alt": "Layar Masbook: STATUS 1/6 POST, TARGET LIKES 0/120, dan kartu TIMELINE PAGI."
+        "caption": "Splash Masbook: Doom Scrolling dengan disclaimer dan tombol AGREE & CREATE ACCOUNT.",
+        "alt": "Splash Masbook Doom Scrolling."
+      },
+      {
+        "type": "h3",
+        "text": "DAY 1/4: target like dan deck 30 kartu"
       },
       {
         "type": "p",
-        "text": "Di bawahnya ada kolom teks dengan ikon hati, jempol bawah, dan panah share; tombol ungu START SCROLL, badge angka 3, dan DECK 30/30. Di capture pertama ada tooltip: \"INI TIMELINE-MU. SALES POSTINGAN ORANG PAKAI MEME, KUMPULIN LIKE.\""
+        "text": "Setelah setuju, masuk briefing DAY 1/4. HUD-nya: STATUS 1/5 POST, TARGET LIKE 0/120, uang $5, DECK 30/30. Tiga target hari itu: TIMELINE PAGI 150 like, TIMELINE SIANG 180 like, dan TRENDING TOPIC 225 like - semua hadiah +$5. Di layar ini muncul juga tooltip \"INI TIMELINE-MU. BALES POSTINGAN ORANG PAKAI MEME, KUMPULIN LIKE.\" dan tombol START SCROLL."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/masbook-doom-scrolling/02-gameplay.png",
-        "caption": "Kartu trending topic \"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\" muncul di daftar.",
-        "alt": "Kartu trending topic \"PEMBALIHAN ISU TOMBOL DISCARD DIMATIKAN\" muncul di daftar."
+        "src": "./assets/reviews/masbook-doom-scrolling/02-briefing.png",
+        "caption": "Briefing DAY 1/4: Timeline Pagi 150, Siang 180, Trending Topic 225, masing-masing +$5.",
+        "alt": "Briefing hari pertama Masbook."
+      },
+      {
+        "type": "h3",
+        "text": "Feed pertama dan meme pertama"
       },
       {
         "type": "p",
-        "text": "Gue belum lihat satu ronde penuh, tapi mekaniknya kebaca: pilih kartu postingan, tekan START SCROLL, kejar target like sebelum hari habis, lalu lanjut ke DAY berikutnya. Konsepnya sederhana dan nyindir banget."
+        "text": "Setelah START SCROLL, layar berganti ke feed. Ada post \"BARU SAJA\" berisi curhatan \"Pengen banget jadi orang kaya yang misterius, masalahnya sekarang baru dapet misteriusnya doang\" dengan ikon like, komentar, share. Lima kartu meme LV.1 dengan nilai 10 ada di tangan; DECK 25/30. Gue pilih kartu pertama (meme anjing nyengir) lalu tekan KIRIM."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/masbook-doom-scrolling/03-action.png",
-        "caption": "HUD lengkap dengan tombol START SCROLL, badge 3, dan DECK 30/30.",
-        "alt": "HUD lengkap dengan tombol START SCROLL, badge 3, dan DECK 30/30."
+        "src": "./assets/reviews/masbook-doom-scrolling/03-feed.png",
+        "caption": "Feed pertama: post \"BARU SAJA\", lima kartu meme LV.1 di tangan, DECK 25/30.",
+        "alt": "Feed pertama Masbook."
+      },
+      {
+        "type": "p",
+        "text": "Hasilnya: muncul \"TOTAL 15\", animasi hati pink naik ke atas, dan postingan dapat 20 like. TARGET LIKE belum berubah di frame itu (0/120), STATUS masih 1/5 POST, uang tetap $5."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/masbook-doom-scrolling/04-send.png",
+        "caption": "Setelah KIRIM: animasi hati pink, TOTAL 15, kartu meme dapat 20 like.",
+        "alt": "Meme dikirim dan dapat like."
+      },
+      {
+        "type": "h3",
+        "text": "Post kedua: mood berbeda"
+      },
+      {
+        "type": "p",
+        "text": "Post berikutnya muncul dengan banner \"MENYALA! MEME YANG NYAMBUNG SAMA MOOD POS\" dan HUD naik: STATUS 2/5 POST, TARGET LIKE 20/120, DECK 24/30. Tapi post ketiga punya mood lain dan menampilkan peringatan \"POSTINGAN INI BEDA MOOD. BACA DULU.\" - di situ kartu tangan tampak redup dan gue belum berhasil mencocokkan meme yang pas."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/masbook-doom-scrolling/05-mood.png",
+        "caption": "Post kedua: banner \"MENYALA! MEME YANG NYAMBUNG SAMA MOOD POS\", TARGET LIKE 20/120.",
+        "alt": "Post kedua Masbook MENYALA."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/masbook-doom-scrolling/06-post2.png",
+        "caption": "Post beda mood: peringatan \"POSTINGAN INI BEDA MOOD. BACA DULU.\" muncul, kartu tangan tampak redup.",
+        "alt": "Post beda mood di Masbook."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah dua post"
+      },
+      {
+        "type": "p",
+        "text": "Masbook punya konsep yang tajam: baca postingan, cocokkan meme dengan mood, kumpulin like. Kartu meme-nya lucu, HUD-nya konsisten, dan feedback \"TOTAL 15\" plus animasi hatinya bikin terasa hidup. Tapi mecahin mood postingan butuh perhatian ekstra, dan setelah dua post gue mulai kehilangan ritme."
       }
     ]
   },
@@ -1924,298 +2138,351 @@
   },
   "marbleous": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Marbleous membuka dengan judul Unity lalu layar karakter anime yang memegang bola energi ungu. Tombol Start Game-nya kepotong di tepi bawah layar, dan gue belum sempat masuk ke permainan.",
-    "summary": "Layar pertama Marbleous sempat nampilin splash \"Made with Unity\" sebelum akhirnya pindah ke ilustrasi karakter berambut spiky memegang bola cahaya ungu. Di bawah ada tombol oranye \"Start Game\" yang kepotong separuh.\n\nDi capture gue, klik pada area tombol belum memindahkan layar. Bisa jadi tombolnya harus di-klik tepat di bagian yang kelihatan, atau ada animasi pembuka yang belum selesai.",
-    "gameplayLoop": "Judulnya sendiri (\"kelereng\") dan karakter dengan bola energi mengarah ke game puzzle atau arcade berbasis kelereng. Butuh satu kali coba lagi di laptop buat lihat permainannya.",
+    "verdict": "Marbleous punya alur Start Game -> pilih karakter (gadis berkacamata berambut cokelat, marmer api merah) -> Start Game lagi -> level melayang di langit: pulau batu dengan air terjun, rumah kayu, dan tanaman ungu berbola merah. Grafisnya cantik, tapi HUD dan bola pemainnya belum kelihatan jelas di frame gue.",
+    "summary": "Marbleous dimulai dengan layar judul berisi ilustrasi tangan bergaya anime: karakter berambut cokelat dengan syal kuning sedang memegang bola energi ungu, latar langit biru. Tombol oranye \"Start Game\" ada di bawah tengah layar.\n\nSetelah Start Game, muncul menu seleksi: kartu abu-abu berisi gadis berambut cokelat dengan kacamata bulat, syal oranye, kemeja krem, dan celana olive. Di bawahnya ada marmer api merah-oranye dalam lingkaran putih, dengan panah kiri-kanan untuk memilih opsi lain. Ada tombol Select dan Cancel, lalu Start Game lagi untuk masuk permainan.",
+    "gameplayLoop": "Gue ikuti alurnya: pilih karakter gadis berambut cokelat tadi, klik Select, lalu Start Game. Layarnya lalu berganti ke level di langit: beberapa pulau batu melayang dengan rumput hijau, rumah kayu kecil, air terjun tipis, pohon bulat gelap, dan tanaman ungu dengan bola merah menyala. Ada juga struktur kayu beroda di tepi pulau.\n\nDi frame gue, HUD tidak kelihatan dan bola pemainnya kecil gelap di dekat pulau kanan atas. Gue coba tekan panah kanan beberapa kali, tapi nivelnya belum menunjukkan perubahan yang jelas. Jadi kesimpulannya: sesi gue baru sampai masuk level pertama.",
     "pros": [
-      "Ilustrasi karakter dan bola energi ungu tampil bagus.",
-      "Tombol Start Game langsung ada di layar pertama yang kelihatan.",
-      "Tema kelereng jarang buat game lokal."
+      "Ilustrasi tangan untuk judul dan menu seleksi punya gaya anime yang khas.",
+      "Alur judul -> pilih karakter -> start rapi dan gampang diikuti.",
+      "Level langit dengan pulau melayang dan air terjun punya nuansa fantasi."
     ],
     "cons": [
-      "Loading Unity splash dulu sebelum masuk layar judul.",
-      "Tombol \"Start Game\" kepotong di tepi bawah; susah diklik.",
-      "Capture sesi ini belum menunjukkan gameplay setelah Start Game."
+      "Di level pertama HUD dan bola pemain belum kelihatan jelas.",
+      "Tombol Start Game di judul terpotong tepi canvas.",
+      "Input panah belum menunjukkan gerakan yang bisa dipastikan di frame gue."
     ],
-    "bestFor": "Cocok buat yang penasaran game puzzle kelereng dan suka visual anime.",
+    "bestFor": "Cocok buat yang suka game platform dengan artwork bergaya anime/sapuan cat.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; tampilannya 16:9.",
-      "desktop": "Di laptop layar cukup lega buat lihat ilustrasi.",
-      "notes": "Unity WebGL. Layar judul baru muncul setelah splash Unity selesai."
+      "mobile": "Tampilan landscape, cocok buat HP.",
+      "desktop": "Di laptop nyaman dimainkan.",
+      "notes": "Unity WebGL. Alur: Start Game -> Select -> Start Game."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/marbleous/01-title.png",
-        "caption": "Splash \"Made with Unity\" sebelum judul Marbleous."
+        "caption": "Layar judul Marbleous: ilustrasi anime dengan bola energi ungu dan tombol Start Game."
       },
       {
-        "src": "./assets/reviews/marbleous/02-gameplay.png",
-        "caption": "Layar judul: karakter memegang bola energi ungu dengan tombol Start Game."
+        "src": "./assets/reviews/marbleous/02-select.png",
+        "caption": "Menu seleksi: gadis berkacamata, marmer api merah, panah pilih, tombol Select dan Cancel."
       },
       {
-        "src": "./assets/reviews/marbleous/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; permainan belum terekam."
+        "src": "./assets/reviews/marbleous/03-after-select.png",
+        "caption": "Setelah karakter dipilih: tombol berubah menjadi Start Game dengan ikon marmer api."
+      },
+      {
+        "src": "./assets/reviews/marbleous/04-level.png",
+        "caption": "Level pertama: pulau melayang di langit dengan rumah kayu, air terjun, dan tanaman ungu berbola merah."
       }
     ],
-    "summaryTitle": "Marbleous: kelereng dan bola energi ungu",
-    "gameplayTitle": "Tombol Start Game belum sempat ditekan",
+    "summaryTitle": "Marbleous: gadis berambut cokelat dan level pulau melayang",
+    "gameplayTitle": "Start Game, pilih karakter, masuk ke pulau langit",
     "story": [
       {
         "type": "p",
-        "text": "Layar pertama Marbleous sempat nampilin splash \"Made with Unity\" sebelum akhirnya pindah ke ilustrasi karakter berambut spiky memegang bola cahaya ungu. Di bawah ada tombol oranye \"Start Game\" yang kepotong separuh."
-      },
-      {
-        "type": "h3",
-        "text": "Kelereng dan energi ungu"
+        "text": "Layar judul Marbleous bergaya gambar tangan anime: karakter berambut cokelat dengan syal kuning memegang bola energi ungu di antara dua tangan, langit biru dengan garis angin. Tombol oranye \"Start Game\" ada di bawah tengah layar (sebagian terpotong tepi canvas)."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/marbleous/01-title.png",
-        "caption": "Splash \"Made with Unity\" sebelum judul Marbleous.",
-        "alt": "Splash \"Made with Unity\" sebelum judul Marbleous."
+        "caption": "Layar judul Marbleous: ilustrasi anime dengan bola energi ungu dan tombol Start Game.",
+        "alt": "Layar judul Marbleous."
+      },
+      {
+        "type": "h3",
+        "text": "Menu seleksi karakter"
       },
       {
         "type": "p",
-        "text": "Di capture gue, klik pada area tombol belum memindahkan layar. Bisa jadi tombolnya harus di-klik tepat di bagian yang kelihatan, atau ada animasi pembuka yang belum selesai."
+        "text": "Setelah Start Game, muncul kartu seleksi abu-abu: gadis berambut cokelat dengan kacamata bulat, syal oranye, kemeja krem, dan celana olive. Di bawahnya ada marmer api merah-oranye dalam lingkaran putih. Panah oranye di kiri-kanan kartu buat ganti opsi, dengan tombol Select (oranye) dan Cancel (abu-abu)."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/marbleous/02-gameplay.png",
-        "caption": "Layar judul: karakter memegang bola energi ungu dengan tombol Start Game.",
-        "alt": "Layar judul: karakter memegang bola energi ungu dengan tombol Start Game."
+        "src": "./assets/reviews/marbleous/02-select.png",
+        "caption": "Menu seleksi: gadis berkacamata, marmer api merah, panah pilih, tombol Select dan Cancel.",
+        "alt": "Menu seleksi Marbleous."
       },
       {
         "type": "p",
-        "text": "Judulnya sendiri (\"kelereng\") dan karakter dengan bola energi mengarah ke game puzzle atau arcade berbasis kelereng. Butuh satu kali coba lagi di laptop buat lihat permainannya."
+        "text": "Setelah Select, tampil konfirmasi dengan karakter dan marmer yang sama, kali ini tombolnya \"Start Game\" dan Cancel."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/marbleous/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; permainan belum terekam.",
-        "alt": "Tampilan yang sama setelah klik; permainan belum terekam."
+        "src": "./assets/reviews/marbleous/03-after-select.png",
+        "caption": "Setelah karakter dipilih: tombol berubah menjadi Start Game dengan ikon marmer api.",
+        "alt": "Konfirmasi setelah pilih karakter Marbleous."
+      },
+      {
+        "type": "h3",
+        "text": "Level pulau melayang"
+      },
+      {
+        "type": "p",
+        "text": "Start Game membawa ke level yang jauh berbeda dari judulnya: langit biru dengan awan sapuan cat, beberapa pulau batu melayang, rumah kayu beratap gelap, air terjun tipis, pohon hijau bulat, dan tanaman ungu dengan bola merah menyala. Struktur kayu beroda tergantung di tepi pulau."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/marbleous/04-level.png",
+        "caption": "Level pertama: pulau melayang di langit dengan rumah kayu, air terjun, dan tanaman ungu berbola merah.",
+        "alt": "Level langit Marbleous."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Marbleous jelas ambisius buat game web: ilustrasi tangan untuk judul dan seleksi, lalu level 2D dengan seni sapuan cat. Alurnya juga rapi (judul -> seleksi -> start). Tapi di sesi gue, HUD dan bola pemainnya belum jelas, dan panah keyboard belum menggerakkan apa pun yang bisa gue pastikan."
       }
     ]
   },
   "lunaian-blind-date": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Lunaian Blind Date membuka dengan splash persentase lalu logo \"LUNAIAN blind date by ahmad syahadat\". Belum ada tombol yang kelihatan, jadi gue belum tahu bentuk permainannya.",
-    "summary": "Layar awal Lunaian Blind Date cuma teks \"98%\" di tengah layar hitam, lalu pindah ke latar putih dengan logo LUNAIAN (pink-biru) dan tulisan tangan \"blind date\" di bawahnya. Ada hati pink-biru kecil di tengah dan kredit \"by ahmad syahadat\" di kanan bawah.\n\nSetelah beberapa saat, layarnya memudar tapi belum ada menu atau tombol yang muncul di capture gue.",
-    "gameplayLoop": "Dari judulnya, ini kemungkinan visual novel atau game kencan bertema blind date. Buat yang penasaran, tunggu beberapa detik setelah logo muncul.",
+    "verdict": "Lunaian Blind Date ternyata visual novel kencan: host Alif nyapa, nyindir \"aura jomblo\" pemain, lalu ngasih formulir pendaftaran CPNS dengan kolom nama, umur, dan jenis kelamin.",
+    "summary": "Lunaian Blind Date dibuka dengan splash persentase lalu logo \"LUNAIAN blind date by ahmad syahadat\". Setelah masuk, yang muncul adalah layar dialog putih polos dengan karakter Alif: pria bersuit putih, fedora putih, kacamata bulat kuning, dan dasi kupu-kupu. Di bawahnya ada kotak teks abu-abu bertuliskan nama pembicara dan dialog bergaya tulisan tangan.\n\nDialognya berbahasa Indonesia santai: Alif menyambut dengan \"selamat datang di lunaian blind date, acara pencarian jodoh terkece abad ini\", lalu mengomentari muka pemain: \"terlihat gundah, linglung, merana, tidak berseri\" dan \"aura jomblonya kuat banget, kak\".",
+    "gameplayLoop": "Klik di layar buat maju per baris dialog. Setelah belasan baris, kotak dialog hilang dan muncul FORMULIR PERDAFTARAN di kiri layar dalam kartu kertas. Isinya: \"Nama :\" dengan placeholder \"nama player\", \"Umur :\" dengan nilai 18 dan panah kiri-kanan, serta \"Jenis kelamin :\" dengan ikon ♀ pink dan ♂ biru. Alif berdiri di kanan dengan tangan bersedekap.\n\nGue belum sempat melihat layar setelah formulir diisi; sesi berhenti di tahap pendaftaran. Tapi alur yang kelihatan jelas: perkenalan singkat, lalu main masuk ke pendaftaran karakter.",
     "pros": [
-      "Logo dan tipografinya manis, konsisten pink-biru.",
-      "Kredit pembuat jelas: \"by ahmad syahadat\".",
-      "Premis blind date langsung kebaca dari judul."
+      "Dialog pembuka berbahasa Indonesia yang lucu dan cepat bikin karakter Alif terasa hidup.",
+      "Formulir pendaftaran jelas: nama, umur, dan jenis kelamin gampang diisi.",
+      "Tampilan visual novel bersih, nggak ada elemen yang bikin bingung."
     ],
     "cons": [
-      "Capture sesi ini berhenti di splash/logo; menu belum muncul.",
-      "Tidak ada tombol atau instruksi sebelum layar menunggu.",
-      "Butuh waktu loading yang lumayan buat ukuran splash."
+      "Belum sampai ke gameplay kencannya; sesi berhenti di formulir.",
+      "Tidak ada tombol lanjut yang kelihatan; dialog cuma maju dengan klik.",
+      "Splash loading sempat lama sebelum masuk ke dialog."
     ],
-    "bestFor": "Cocok buat penyuka visual novel dan cerita ringan tentang kencan.",
+    "bestFor": "Cocok buat yang suka visual novel ringan dengan humor Indonesia, atau pengin coba game kencan santai.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; desainnya kemungkinan besar portrait.",
-      "desktop": "Di laptop tampil di tengah dengan latar putih.",
-      "notes": "Unity WebGL. Loading text \"98%\" muncul sebelum logo."
+      "mobile": "Tampilan vertikal sederhana, cocok buat HP.",
+      "desktop": "Di laptop nyaman karena dialog cuma butuh klik.",
+      "notes": "Web build. Klik layar buat maju dialog sampai formulir muncul."
     },
     "screenshots": [
       {
-        "src": "./assets/reviews/lunaian-blind-date/01-title.png",
-        "caption": "Splash \"98%\" di layar hitam sebelum judul muncul."
+        "src": "./assets/reviews/lunaian-blind-date/01-dialog.png",
+        "caption": "Dialog pembuka Alif: \"aku panggil kakak aja ya\" di layar putih bergaya visual novel."
       },
       {
-        "src": "./assets/reviews/lunaian-blind-date/02-gameplay.png",
-        "caption": "Logo LUNAIAN blind date with credit \"by ahmad syahadat\"."
+        "src": "./assets/reviews/lunaian-blind-date/02-dialog2.png",
+        "caption": "Alif membacakan muka pemain: \"terlihat gundah, linglung, merana, tidak berseri\"."
       },
       {
-        "src": "./assets/reviews/lunaian-blind-date/03-action.png",
-        "caption": "Layar memudar setelah logo; belum ada menu."
+        "src": "./assets/reviews/lunaian-blind-date/03-form.png",
+        "caption": "FORMULIR PERDAFTARAN: Nama, Umur 18 dengan panah, dan Jenis kelamin ♀/♂."
+      },
+      {
+        "src": "./assets/reviews/lunaian-blind-date/04-form2.png",
+        "caption": "Formulir pendaftaran lengkap dengan Alif bersedekap di kanan."
       }
     ],
-    "summaryTitle": "Lunaian Blind Date: kencan yang belum ketemu tombolnya",
-    "gameplayTitle": "Splash dan logo",
+    "summaryTitle": "Lunaian Blind Date: dialog Alif dan formulir pendaftaran",
+    "gameplayTitle": "Dari perkenalan ke formulir CPNS",
     "story": [
       {
         "type": "p",
-        "text": "Layar awal Lunaian Blind Date cuma teks \"98%\" di tengah layar hitam, lalu pindah ke latar putih dengan logo LUNAIAN (pink-biru) dan tulisan tangan \"blind date\" di bawahnya. Ada hati pink-biru kecil di tengah dan kredit \"by ahmad syahadat\" di kanan bawah."
+        "text": "Lunaian Blind Date masuk lewat layar putih dengan karakter Alif: pria muda berfedora putih, kacamata bulat kuning, jas putih, dan dasi kupu-kupu. Kotak dialog abu-abu di bawah berisi nama pembicara \"ALIF\" dan teks bergaya tulisan tangan."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/lunaian-blind-date/01-dialog.png",
+        "caption": "Dialog pembuka Alif: \"aku panggil kakak aja ya\" di layar putih bergaya visual novel.",
+        "alt": "Dialog pembuka Lunaian Blind Date."
       },
       {
         "type": "h3",
-        "text": "Splash dulu, lalu logo"
-      },
-      {
-        "type": "figure",
-        "src": "./assets/reviews/lunaian-blind-date/01-title.png",
-        "caption": "Splash \"98%\" di layar hitam sebelum judul muncul.",
-        "alt": "Splash \"98%\" di layar hitam sebelum judul muncul."
+        "text": "Alif dan aura jomblo"
       },
       {
         "type": "p",
-        "text": "Setelah beberapa saat, layarnya memudar tapi belum ada menu atau tombol yang muncul di capture gue."
+        "text": "Alif memperkenalkan acara: \"selamat datang di lunaian blind date, acara pencarian jodoh terkece abad ini\". Lalu dia mengamati muka pemain: \"hmm... kalau dilihat dari muka kakak sekarang, sepertinya kakak terlihat gundah, linglung, merana, tidak berseri\", disusul \"aura jomblo nya kuat banget, kak\". Ia menawarkan formulir pendaftaran."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/lunaian-blind-date/02-gameplay.png",
-        "caption": "Logo LUNAIAN blind date with credit \"by ahmad syahadat\".",
-        "alt": "Logo LUNAIAN blind date with credit \"by ahmad syahadat\"."
+        "src": "./assets/reviews/lunaian-blind-date/02-dialog2.png",
+        "caption": "Alif membacakan muka pemain: \"terlihat gundah, linglung, merana, tidak berseri\".",
+        "alt": "Dialog Alif soal muka pemain."
+      },
+      {
+        "type": "h3",
+        "text": "FORMULIR PERDAFTARAN CPNS"
       },
       {
         "type": "p",
-        "text": "Dari judulnya, ini kemungkinan visual novel atau game kencan bertema blind date. Buat yang penasaran, tunggu beberapa detik setelah logo muncul."
+        "text": "Setelah dialog selesai, muncul kartu \"FORMULIR PERDAFTARAN\" dengan label kecil \"CPNS\". Kolomnya: \"Nama :\" dengan placeholder \"nama player\", \"Umur :\" di angka 18 dengan panah kiri-kanan, dan \"Jenis kelamin :\" dengan simbol ♀ pink dan ♂ biru. Alif berdiri di sebelah kanan formulir dengan tangan bersedekap."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/lunaian-blind-date/03-action.png",
-        "caption": "Layar memudar setelah logo; belum ada menu.",
-        "alt": "Layar memudar setelah logo; belum ada menu."
+        "src": "./assets/reviews/lunaian-blind-date/03-form.png",
+        "caption": "FORMULIR PERDAFTARAN: Nama, Umur 18 dengan panah, dan Jenis kelamin ♀/♂.",
+        "alt": "Formulir pendaftaran Lunaian Blind Date."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/lunaian-blind-date/04-form2.png",
+        "caption": "Formulir pendaftaran lengkap dengan Alif bersedekap di kanan.",
+        "alt": "Formulir dengan karakter Alif."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah pendaftaran"
+      },
+      {
+        "type": "p",
+        "text": "Lunaian Blind Date punya gaya visual novel yang bersih dan lucu: latar putih, karakter sederhana, dan dialog Indonesia yang ngeselinnya pas. Formulirnya juga gampang dipahami. Yang belum kelihatan adalah layar kencannya sendiri - sesi gue berhenti di formulir."
       }
     ]
   },
   "dame-of-distress": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Dame of Distress membuka dengan splash Godot lalu layar judul yang artistik: perempuan berkipas, kastil di bawah, tombol play segitiga. Sayangnya gue belum masuk ke babak berikutnya.",
-    "summary": "Setelah splash robot Godot, layar judul Dame of Distress muncul: logo \"Dame of Distress\" di banner putih, karakter perempuan berambut oranye dengan kipas terbuka, latar sinar tosca-hijau-ungu dengan bintang berkilau, dan siluet kastil di bawah. Ada tombol play segitiga dan ikon gear plus ikon \"C\" di kanan atas.\n\nKlik pada tombol play belum memindahkan layar di capture gue. Jadi gameplay-nya belum terekam.",
-    "gameplayLoop": "Nuansa visualnya bercerita: dongeng, kastil, dan tokoh perempuan. Ini bukan proyek yang asal jadi.",
+    "verdict": "Dame of Distress ternyata visual novel: setelah tombol play ditekan, muncul adegan istana dengan Jon yang berkata \"Deeply sorry that it had to come to this, Your Highness.\" Grafisnyabagus, tapi gue baru sampai dialog pembuka.",
+    "summary": "Layar judul Dame of Distress sangat mencolok: ilustrasi komik pop-art dengan warna biru, ungu, kuning, dan oranye. Di kiri ada perempuan berambut pirang keemasan memegang payung biru, di atasnya logo \"Dame of Distress\" dengan huruf gothic, dan di tengah tombol play segitiga oranye. Di kanan atas ada tombol gear dan tombol \"C\".\n\nBegitu tombol play ditekan, masuk ke adegan visual novel: interior istana bergaya gotik yang redup dengan jendela rusak. Di kiri berdiri perempuan berambut pirang bermahkota emas dengan kipas, dan di kanan seorang pria berjas merah dengan dasi putih. Nama pembicara muncul di kotak merah: \"Jon\".",
+    "gameplayLoop": "Dialognya: Jon berkata \"Deeply sorry that it had to come to this, Your Highness.\" Ada tombol panah ganda » di kanan bawah untuk lanjut, dan tombol pause biru di kiri atas. Gue belum sempat melewati dialog pembuka ini; sesi berhenti di situ.\n\nJadi ra ngeliatnya: game ini visual novel interaktif. Setelah play, lo baca dialog dan klik buat lanjut. Belum ada mekanik lain yang kelihatan setelah satu adegan ini.",
     "pros": [
-      "Seni judulnya megah untuk ukuran game jam.",
-      "Ada ikon gear buat pengaturan dan tombol play yang jelas.",
-      "Splash Godot berarti proyek ini dibuat di mesin game gratis.",
-      "Judulnya bermain kata: \"damsel in distress\" -> \"dame of distress\"."
+      "Gaya ilustrasi komik pop-art yang mencolok dan konsisten.",
+      "Dialog visual novel jelas: nama pembicara dan tombol lanjut » terbaca.",
+      "Tombol play besar dan langsung masuk ke adegan cerita."
     ],
     "cons": [
-      "Klik play belum masuk ke gameplay di sesi ini.",
-      "Ikon \"C\" di kanan atas belum ada penjelasan fungsinya.",
-      "Tidak ada teks deskripsi di layar judul."
+      "Belum ada gameplay selain baca dialog dalam sesi gue.",
+      "Teks dialognya bahasa Inggris formal; bisa lebih ramah buat pemain Indonesia.",
+      "Tombol \"C\" tanpa label membingungkan fungsinya."
     ],
-    "bestFor": "Cocok buat penggemar game cerita bergaya dongeng dan visual anime.",
+    "bestFor": "Cocok buat yang suka visual novel bergaya dongeng dengan artwork mencolok.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP.",
-      "desktop": "Pas di laptop; layar judulnya 16:9.",
-      "notes": "Dibuat dengan Godot; setelah splash engine, layar judul muncul."
+      "mobile": "Tombol play besar; dialog cukup nyaman dibaca di layar sentuh.",
+      "desktop": "Di laptop nyaman dimainkan dengan klik.",
+      "notes": "Build web. Tombol play langsung membuka adegan cerita pertama."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/dame-of-distress/01-title.png",
-        "caption": "Splash Godot sebelum layar judul."
+        "caption": "Layar judul Dame of Distress dengan ilustrasi komik pop-art dan tombol play oranye."
       },
       {
-        "src": "./assets/reviews/dame-of-distress/02-gameplay.png",
-        "caption": "Layar judul Dame of Distress: logo, karakter berkipas, ikon play."
-      },
-      {
-        "src": "./assets/reviews/dame-of-distress/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; gameplay belum terekam."
+        "src": "./assets/reviews/dame-of-distress/02-dialogue.png",
+        "caption": "Dialog istana: Jon berkata \"Deeply sorry that it had to come to this, Your Highness.\""
       }
     ],
-    "summaryTitle": "Dame of Distress: dongeng bergaya anime",
-    "gameplayTitle": "Layar judul sebelum babak pertama",
+    "summaryTitle": "Dame of Distress: putri dan bangsawan di istana",
+    "gameplayTitle": "Dari layar judul ke dialog istana",
     "story": [
       {
         "type": "p",
-        "text": "Setelah splash robot Godot, layar judul Dame of Distress muncul: logo \"Dame of Distress\" di banner putih, karakter perempuan berambut oranye dengan kipas terbuka, latar sinar tosca-hijau-ungu dengan bintang berkilau, dan siluet kastil di bawah. Ada tombol play segitiga dan ikon gear plus ikon \"C\" di kanan atas."
-      },
-      {
-        "type": "h3",
-        "text": "Judul berkilau dalam gaya anime"
+        "text": "Layar judul Dame of Distress penuh warna: ilustrasi komik pop-art dengan payung biru di kiri, logo gothic \"Dame of Distress\" di tengah atas, tombol play segitiga oranye di tengah, dan gear pengaturan di kanan atas. Di bawah ada siluet kastil ungu dan buku terbuka bertanda bintang."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/dame-of-distress/01-title.png",
-        "caption": "Splash Godot sebelum layar judul.",
-        "alt": "Splash Godot sebelum layar judul."
+        "caption": "Layar judul Dame of Distress dengan ilustrasi komik pop-art dan tombol play oranye.",
+        "alt": "Layar judul Dame of Distress."
+      },
+      {
+        "type": "h3",
+        "text": "Dialog pembuka di istana"
       },
       {
         "type": "p",
-        "text": "Klik pada tombol play belum memindahkan layar di capture gue. Jadi gameplay-nya belum terekam."
+        "text": "Setelah play ditekan, masuk ke adegan visual novel: interior istana gotik yang redup dengan jendela pecah. Perempuan berambut pirang bermahkota emas berdiri di kiri memegang kipas; pria berjas merah dengan dasi putih berdiri di kanan. Pria itu memperkenalkan diri sebagai Jon dan berkata: \"Deeply sorry that it had to come to this, Your Highness.\""
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/dame-of-distress/02-gameplay.png",
-        "caption": "Layar judul Dame of Distress: logo, karakter berkipas, ikon play.",
-        "alt": "Layar judul Dame of Distress: logo, karakter berkipas, ikon play."
+        "src": "./assets/reviews/dame-of-distress/02-dialogue.png",
+        "caption": "Dialog istana: Jon berkata \"Deeply sorry that it had to come to this, Your Highness.\"",
+        "alt": "Dialog istana Dame of Distress."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah pembukaan"
       },
       {
         "type": "p",
-        "text": "Nuansa visualnya bercerita: dongeng, kastil, dan tokoh perempuan. Ini bukan proyek yang asal jadi."
-      },
-      {
-        "type": "figure",
-        "src": "./assets/reviews/dame-of-distress/03-action.png",
-        "caption": "Tampilan yang sama setelah klik; gameplay belum terekam.",
-        "alt": "Tampilan yang sama setelah klik; gameplay belum terekam."
+        "text": "Gaya gambarnya mewah untuk ukuran game web: garis komik tebal, halftone, dan warna yang berani. Dialognya berbahasa Inggris formal dengan tokoh bangsawan. Tapi sesi gue berhenti di dialog pembuka, jadi mekanik atau alur cerita setelahnya belum kelihatan."
       }
     ]
   },
   "critter-corps": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Critter Corps langsung menampilkan intro cerita: karakter mahluk laut berkepala mahkota menyambut \"our newest strategist\" dari Animal Alliance. Gaya kartunnya gemas, dan itu bukan sesi yang gue mau lewatin.",
-    "summary": "Layar judul Critter Corps menampilkan logo oranye \"CRITTER CORPS\" dengan mahluk hijau-oranye di atas piring merah. Begitu masuk, layarnya pindah ke ruang cerita: gorden merah, jendela dengan siluet kota, telepon hijau, dan kotak dialog krem: \"Ah, our newest strategist has arrived! The Animal Alliance has been waiting f...\"\n\nDi kanan kotak dialog ada potret karakter mahluknya dan tombol panah oranye buat lanjut. Di bawah ada tombol \"Play\" yang sudah kepotong layar.",
-    "gameplayLoop": "Gue belum lihat mekanik utama strateginya. Tapi pembukaannya jelas: lo pemain baru di Animal Alliance, dan cerita disampaikan lewat dialog bergambar.",
+    "verdict": "Critter Corps membuka dengan cutscene bergaya dongeng: komandan berambut merah menyambut \"strategist\" baru di Animal Alliance, lalu ngasih briefing \"Tap Play and let's begin our first operation.\" Sejauh sesi gue, isinya masih dialog panjang sebelum masuk misi pertama.",
+    "summary": "Critter Corps dimulai dengan layar dialog bergaya komik: ruangan dengan tirai merah, jendela memperlihatkan kota kelabu, telepon hijau, dan lampu lantai. Di tengah ada pod biru tempat komandan critter - makhluk oranye berambut merah keriting dan mahkota kecil - duduk.\n\nDialog pembukanya: \"Ah, our newest strategist has arrived! The Animal Alliance has been waiting for you.\" Dialog maju lewat tombol panah oranye kecil di sisi kanan kotak dialog, dan di bawah layar ada tombol Play emas yang muncul setelah narasi selesai.",
+    "gameplayLoop": "Gue klik tombol panah dialog berulang kali. Setelah beberapa baris, layarnya berganti ke latar kota kecil (jalan kerikil dengan rumah-rumah beratap warna-warni) dan dialognya lanjut: \"Humans have had thousands of years to run the planet... and frankly, we're not impressed.\"\n\nBeberapa klik kemudian, komandan menyampaikan briefing terakhir: \"We don't have much time. Tap Play and let's begin our first operation.\" Tombol Play emas ada di bawah tengah layar. Sesi gue berhenti di titik ini, jadi misi pertamanya belum kelihatan.",
     "pros": [
-      "Karakter mahluknya ekspresif dan punya identitas kuat.",
-      "Intro cerita langsung menjelaskan peran pemain: strategist baru.",
-      "Kotak dialog dengan potret dan tombol panah nyaman dibaca."
+      "Kelompok karakter critter punya desain lucu dan ekspresif.",
+      "Dialog ringan dengan humor satire: \"Humans... the Animal Alliance...\".",
+      "Tombol panah untuk lanjut jelas dan mudah diklik."
     ],
     "cons": [
-      "Belum sempat lihat gameplay strategi setelah intro.",
-      "Tombol Play kepotong di bagian bawah layar.",
-      "Dialognya berbahasa Inggris walau gaya kartunnya sangat Indonesia."
+      "Pembukaannya panjang (belasan dialog) sebelum tombol Play muncul.",
+      "Belum sampai gameplay strategi; sesi berhenti di briefing.",
+      "Tidak ada tombol skip untuk melewati cerita pembuka."
     ],
-    "bestFor": "Cocok buat penyuka game strategi bergaya kartun dan cerita ringan.",
+    "bestFor": "Cocok buat penyuka narasi satire sci-fi ringan dengan art kartun terang.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; dialognya lebar.",
-      "desktop": "Pas di laptop dengan tombol panah yang gampang diklik.",
-      "notes": "Unity WebGL. Ada intro dialog sebelum Main."
+      "mobile": "Tampilan landscape dengan dialog besar, cocok untuk layar sentuh.",
+      "desktop": "Di laptop nyaman dengan klik di tombol panah.",
+      "notes": "Web build. Klik panah konfirmasi dialog sampai tombol Play muncul."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/critter-corps/01-title.png",
-        "caption": "Logo Critter Corps dengan mahluk laut berkepala mahkota."
+        "caption": "Dialog pembuka di ruang komando: \"Ah, our newest strategist has arrived!\"."
       },
       {
-        "src": "./assets/reviews/critter-corps/02-gameplay.png",
-        "caption": "Dialog pembuka: \"Ah, our newest strategist has arrived!\"."
+        "src": "./assets/reviews/critter-corps/02-briefing.png",
+        "caption": "Akhir briefing: \"We don't have much time. Tap Play and let's begin our first operation.\""
       },
       {
-        "src": "./assets/reviews/critter-corps/03-action.png",
-        "caption": "Lanjutan dialog: \"The Animal Alliance has been waiting f…\""
+        "src": "./assets/reviews/critter-corps/03-humans.png",
+        "caption": "Dialog di latar kota kecil: \"Humans have had thousands of years to run the planet... and frankly, we're not impressed.\""
       }
     ],
-    "summaryTitle": "Critter Corps: strategist baru Animal Alliance",
-    "gameplayTitle": "Intro cerita sebelum main",
+    "summaryTitle": "Critter Corps: komandan critter dan briefing misi pertama",
+    "gameplayTitle": "Dari dialog penyambutan ke briefing",
     "story": [
       {
         "type": "p",
-        "text": "Layar judul Critter Corps menampilkan logo oranye \"CRITTER CORPS\" dengan mahluk hijau-oranye di atas piring merah. Begitu masuk, layarnya pindah ke ruang cerita: gorden merah, jendela dengan siluet kota, telepon hijau, dan kotak dialog krem: \"Ah, our newest strategist has arrived! The Animal Alliance has been waiting f...\""
-      },
-      {
-        "type": "h3",
-        "text": "Strategist baru Animal Alliance"
+        "text": "Critter Corps dibuka dengan layar dialog: ruangan dengan tirai merah, jendela membingkai kota kelabu, telepon hijau di lantai, dan lampu lantai kuning. Di tengah ada pod biru dengan komandan critter oranye berambut merah dan mahkota kecil. Kotak dialog krem berisi \"Ah, our newest strategist has arrived! The Animal Alliance has been waiting for you.\" dengan tombol panah oranye di kanan."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/critter-corps/01-title.png",
-        "caption": "Logo Critter Corps dengan mahluk laut berkepala mahkota.",
-        "alt": "Logo Critter Corps dengan mahluk laut berkepala mahkota."
+        "caption": "Dialog pembuka di ruang komando: \"Ah, our newest strategist has arrived!\".",
+        "alt": "Dialog pembuka Critter Corps."
+      },
+      {
+        "type": "h3",
+        "text": "Latar kota dan dialog \"Humans\""
       },
       {
         "type": "p",
-        "text": "Di kanan kotak dialog ada potret karakter mahluknya dan tombol panah oranye buat lanjut. Di bawah ada tombol \"Play\" yang sudah kepotong layar."
+        "text": "Setelah klik panah beberapa kali, latar berganti ke kota kecil di pinggiran: jalan berbatu dengan rumah-rumah beratap warna-warni dan pohon pinus. Komandannya lalu berkata: \"Humans have had thousands of years to run the planet... and frankly, we're not impressed.\""
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/critter-corps/02-gameplay.png",
-        "caption": "Dialog pembuka: \"Ah, our newest strategist has arrived!\".",
-        "alt": "Dialog pembuka: \"Ah, our newest strategist has arrived!\"."
+        "src": "./assets/reviews/critter-corps/03-humans.png",
+        "caption": "Dialog di latar kota kecil: \"Humans have had thousands of years to run the planet... and frankly, we're not impressed.\"",
+        "alt": "Dialog Humans Critter Corps."
+      },
+      {
+        "type": "h3",
+        "text": "Briefing dan tombol Play"
       },
       {
         "type": "p",
-        "text": "Gue belum lihat mekanik utama strateginya. Tapi pembukaannya jelas: lo pemain baru di Animal Alliance, dan cerita disampaikan lewat dialog bergambar."
+        "text": "Setelah beberapa dialog lagi, komandan menutup briefing: \"We don't have much time. Tap Play and let's begin our first operation.\" Tombol Play emas besar ada di bawah tengah layar, sudah menunggu untuk memulai misi pertama."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/critter-corps/03-action.png",
-        "caption": "Lanjutan dialog: \"The Animal Alliance has been waiting f…\"",
-        "alt": "Lanjutan dialog: \"The Animal Alliance has been waiting f…\""
+        "src": "./assets/reviews/critter-corps/02-briefing.png",
+        "caption": "Akhir briefing: \"We don't have much time. Tap Play and let's begin our first operation.\"",
+        "alt": "Briefing akhir Critter Corps."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan setelah pembukaan"
+      },
+      {
+        "type": "p",
+        "text": "Seni kartun Critter Corps rapi dan penuh karakter; komandan critternya ekspresif dan dialognya lucu. Tapi pembukaannya panjang: gue butuh belasan klik dialog sebelum bisa menekan Play, dan misi pertamanya belum kelihatan di sesi gue."
       }
     ]
   },
@@ -3154,75 +3421,87 @@
   },
   "dark-expedition": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Dark Expedition: The Unaired (Prototype) membuka dengan sosok panjang pucat di bawah bulan, lalu cutscene TV CRT yang berdesis. Susah mencari horor pixel yang lebih Indonesia dari perkembangan ini.",
-    "summary": "Layar pertama Dark Expedition cuma ilustrasi: bulan purnama di kiri atas, awan gelap, dan sosok tinggi berpakaian panjang dengan wajah bercahaya oranye berdiri di belakang gedung berkubah dengan jam di tengah. Belum ada teks.\n\nBegitu lanjut, muncul judul \"DARK EXPEDITION -THE UNAIRED-\" dengan menu New Game (tersorot), Settings, How to Play, Credits. Lalu cutscene: TV CRT abu-abu menampilkan salju, dengan subtitle \"The old TV flickers on. Only snow and hiss.\" Tombol Skip, pause, dan panah ada di pojok.",
-    "gameplayLoop": "Ini baru prototipe unpublish-an. Tapi suasananya kuat: bukan jumpscare, melainkan horor yang dibangun pelan lewat gambar dan teks.",
+    "verdict": "Dark Expedition: The Unaired punya judul pixel-art horor yang kuat: muka tengkorak raksasa bermata oranye di langit malam dan gedung berkubah di bawahnya. Tapi sesi gue baru sampai cutscene TV production office November 2010; gameplay-nya belum kelihatan.",
+    "summary": "Layar judul Dark Expedition: The Unaired adalah pixel-art horor yang atmosferik: langit malam hijau-kelabu dengan bulan purnama pucat di kiri atas, awan bertumpuk, dan muka tengkorak raksasa bermata oranye menyala di kanan. Di bawah ada gedung bergaya katedral dengan menara kubah dan deretan bendera oranye. Menu di kiri: New Game (disorot), Settings, How to Play, Credits.\n\nNew Game memulai cutscene. Judulnya \"DARK EXPEDITION - THE UNAIRED\" gelap, lalu muncul bingkai TV CRT dengan salju dan hiss, judul \"DARK EXPEDITION / Purnama TV\", dan kartu \"ACT 01 - The Challenge\".",
+    "gameplayLoop": "Dari cutscene: kantor produksi TV, November 2010. Narasi menjelaskan acara yang mengunjungi tempat-tempat yang dianggap angker dan menggali cerita-cerita di baliknya. Dion, produser sekaligus host, membawa rencana lama: tantangan eksplorasi solo di Lawang Sewu, Semarang. Brian dan Sarra mengingat bahwa semua percobaan sebelumnya berakhir aneh - peserta keluar kebingungan dan panik.\n\nAda tombol \"Skip\" dan ikon pause di kanan atas. Gue maju terus dengan klik, tapi belum sampai ke gameplay eksplorasinya; yang terekam sampai akhir sesi masih dialog Visual novel/pixel cutscene.",
     "pros": [
-      "Seni pixel horornya kuat: sosok pucat, bulan, gedung berkubah.",
-      "Cutscene TV CRT ditulis dengan bagus: \"Only snow and hiss.\"",
-      "Ada tombol Skip buat yang nggak sabar."
+      "Art pixel-art horor yang khas: muka tengkorak oranye, bulan purnama, gedung katedral.",
+      "Premis cerita Indonesia kuat: acara TV eksplorasi Lawang Sewu 2010.",
+      "Tulisan \"Skip\" dan pause jelas di kanan atas cutscene."
     ],
     "cons": [
-      "Belum sampai ke gameplay intinya di sesi ini.",
-      "Menu All-English padahal temanya lokal.",
-      "Label \"Prototype\" jujur, tapi ekspektasi perlu disesuaikan."
+      "Belum sampai gameplay; sesi berhenti di cutscene.",
+      "Skip button kecil dan hanya ada di kanan atas.",
+      "Cutscene awal panjang sebelum ada interaksi."
     ],
-    "bestFor": "Cocok buat penyuka horor atmosferik dan cerita misteri.",
+    "bestFor": "Cocok buat penggemar game horor naratif dengan latar Indonesia, terutama yang sabar dengan cutscene.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; teks cutscene kecil.",
-      "desktop": "Di laptop suasananya lebih kena.",
-      "notes": "Unity WebGL. UI cutscene: Skip, pause, panah lanjut."
+      "mobile": "Tampilan landscape berbingkai hitam; dialog bisa di-klik.",
+      "desktop": "Di laptop nyaman dengan klik.",
+      "notes": "Web build. New Game -> Skip/klik -> cutscene."
     },
     "screenshots": [
       {
         "src": "./assets/reviews/dark-expedition/01-title.png",
-        "caption": "Layar pembuka Dark Expedition: sosok pucat di bawah bulan purnama."
+        "caption": "Layar judul: muka tengkorak oranye dan menu New Game, Settings, How to Play, Credits."
       },
       {
-        "src": "./assets/reviews/dark-expedition/02-gameplay.png",
-        "caption": "Menu utama dengan judul DARK EXPEDITION -THE UNAIRED-."
+        "src": "./assets/reviews/dark-expedition/02-cutscene.png",
+        "caption": "Cutscene pixel-art redup dengan tombol Skip dan pause di kanan atas."
       },
       {
-        "src": "./assets/reviews/dark-expedition/03-action.png",
-        "caption": "Cutscene TV CRT: \"The old TV flickers on. Only snow and hiss.\""
+        "src": "./assets/reviews/dark-expedition/03-office.png",
+        "caption": "Cutscene kantor produksi TV, November 2010: tiga orang di meja dengan naskah bertaburan."
       }
     ],
-    "summaryTitle": "Dark Expedition: horor dari TV berdesis",
-    "gameplayTitle": "Cutscene dan menu",
+    "summaryTitle": "Dark Expedition: cutscene horor TV dan kantor produksi 2010",
+    "gameplayTitle": "Menu New Game, Skip, dan cutscene kantor TV",
     "story": [
       {
         "type": "p",
-        "text": "Layar pertama Dark Expedition cuma ilustrasi: bulan purnama di kiri atas, awan gelap, dan sosok tinggi berpakaian panjang dengan wajah bercahaya oranye berdiri di belakang gedung berkubah dengan jam di tengah. Belum ada teks."
-      },
-      {
-        "type": "h3",
-        "text": "Sosok pucat di bawah bulan"
+        "text": "Layar judul Dark Expedition: The Unaired kuat banget nuansa horornya: langit malam kelabu-hijau dengan bulan purnama di kiri atas, awan bergugus, dan wajah tengkorak raksasa bermata oranye menyala di sebelah kanan. Di bawahnya, gedung bergaya katedral dengan kubah kecil dan bendera oranye. Menu di kiri: New Game, Settings, How to Play, Credits."
       },
       {
         "type": "figure",
         "src": "./assets/reviews/dark-expedition/01-title.png",
-        "caption": "Layar pembuka Dark Expedition: sosok pucat di bawah bulan purnama.",
-        "alt": "Layar pembuka Dark Expedition: sosok pucat di bawah bulan purnama."
+        "caption": "Layar judul: muka tengkorak oranye dan menu New Game, Settings, How to Play, Credits.",
+        "alt": "Layar judul Dark Expedition."
+      },
+      {
+        "type": "h3",
+        "text": "Cutscene pembuka: Purnama TV"
       },
       {
         "type": "p",
-        "text": "Begitu lanjut, muncul judul \"DARK EXPEDITION -THE UNAIRED-\" dengan menu New Game (tersorot), Settings, How to Play, Credits. Lalu cutscene: TV CRT abu-abu menampilkan salju, dengan subtitle \"The old TV flickers on. Only snow and hiss.\" Tombol Skip, pause, dan panah ada di pojok."
+        "text": "New Game memulai cutscene bergaya TV CRT dengan salju dan hiss, lalu kartu judul \"Dark Expedition. A special episode. Raw footage\" dan \"ACT 01 - The Challenge\". Di kanan atas ada tombol \"Skip\" (x≈1151, y≈81) dan ikon pause."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/dark-expedition/02-gameplay.png",
-        "caption": "Menu utama dengan judul DARK EXPEDITION -THE UNAIRED-.",
-        "alt": "Menu utama dengan judul DARK EXPEDITION -THE UNAIRED-."
+        "src": "./assets/reviews/dark-expedition/02-cutscene.png",
+        "caption": "Cutscene pixel-art redup dengan tombol Skip dan pause di kanan atas.",
+        "alt": "Cutscene pembuka Dark Expedition."
+      },
+      {
+        "type": "h3",
+        "text": "Kantor produksi TV, November 2010"
       },
       {
         "type": "p",
-        "text": "Ini baru prototipe unpublish-an. Tapi suasananya kuat: bukan jumpscare, melainkan horor yang dibangun pelan lewat gambar dan teks."
+        "text": "Cutscene lanjut ke ruang TV production office November 2010: tiga orang duduk di meja dengan naskah bertaburan. Narasi: acara TV itu mengunjungi tempat-tempat yang dianggap angker. Dion, produser dan host, mengusulkan tantangan eksplorasi solo di Lawang Sewu, Semarang. Brian dan Sarra mengingatkan bahwa semua percobaan sebelumnya berakhir buruk: peserta keluar dalam keadaan panik dan tak mau bicara."
       },
       {
         "type": "figure",
-        "src": "./assets/reviews/dark-expedition/03-action.png",
-        "caption": "Cutscene TV CRT: \"The old TV flickers on. Only snow and hiss.\"",
-        "alt": "Cutscene TV CRT: \"The old TV flickers on. Only snow and hiss.\""
+        "src": "./assets/reviews/dark-expedition/03-office.png",
+        "caption": "Cutscene kantor produksi TV, November 2010: tiga orang di meja dengan naskah bertaburan.",
+        "alt": "Cutscene kantor produksi Dark Expedition."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Dark Expedition jelas game horor naratif yang serius membangun suasana: palet warna dibatasi tapi efektif, dan cerita tentang acara TV yang merekam tempat angker di Indonesia langsung menarik. Kelemahan sesi gue: blom sampai gameplay eksplorasinya, dan skip saja butuh beberapa langkah."
       }
     ]
   },
