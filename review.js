@@ -554,7 +554,7 @@ function renderSalarymanReview(game, review) {
   const story = make("div", "salaryman-story");
   const sections = [
     [renderVibe(review), "Empat hari pertama"],
-    [renderProsCons(review), "Yang berhasil dan yang bikin seret"],
+    [renderProsCons(review), "Catatan tambahan"],
     [renderDevice(review), "Main di HP atau laptop"],
     [renderBestFor(review), "Cocok buat siapa"]
   ];
