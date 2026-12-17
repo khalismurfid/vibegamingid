@@ -1,15 +1,15 @@
 {
   "life-of-salaryman": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Kamis, jam sembilan pagi. Ada presentasi untuk bos, revisi untuk Finance, dan 200 baris data titipan divisi lain. Tiga tugas itu pas menghabiskan delapan jam kerja. Di situ Life of Salaryman mulai terasa seperti kantor sungguhan.",
-    "summary": "Senin, sambutan tim menambah dua poin Meaning. Kamis pagi, satu poin hilang. Saldo masih Rp700.000 dan gajian baru dijadwalkan pada minggu keempat. Penghitung Meaning memberi bobot pada hal kecil seperti disapa rekan kerja, bahkan saat daftar tugas terus bertambah.\n\nPembukanya memakai panel komik cat air. Setelah tokoh utama duduk di meja kerja, kantor tampil dalam pixel art dan perhatian beralih ke Inbox. Peralihan itu pas: suasana hari pertama pelan-pelan tenggelam oleh tenggat.\n\nSesi main untuk ulasan ini berhenti pada Kamis di minggu pertama, sebelum gajian.",
-    "gameplayLoop": "Setiap pagi, buka Inbox untuk melihat durasi tugas, tenggat, dan siapa yang memberi tugas. Membaca SOP makan satu jam. Rekap penjualan mingguan butuh tiga jam. Dari situ kamu bisa menyusun jadwal sebelum menekan Go home.\n\nPada hari Kamis, presentasi dua jam dapat tanda BOSS SEES. Entri data dari divisi lain makan empat jam, separuh dari waktu kerja hari itu. Ketika tenggatnya sama, tanda itu memberi alasan untuk mengerjakan presentasi lebih dulu. Soal variasi, beberapa tugas hanya dibedakan oleh deskripsi dan durasinya. Kalau sedang malas membaca, memilah Inbox bisa terasa seperti kerja lagi.",
+    "verdict": "Laptop kantor baru tersedia jam sebelas. Sambil menunggu, baca SOP dulu. Life of Salaryman menangkap kecanggungan jadi anak baru di kantor, lalu memberi kamu satu persoalan yang lebih susah: memilih kerjaan siapa yang pantas didahulukan.",
+    "summary": "Senin, jam sepuluh. Inbox menyuruhmu baca SOP sambil menunggu laptop. Tenggat SOP masih Jumat, sementara rekap penjualan dari bos dan formulir dari HR sudah ditunggu besok. Hari pertama belum habis, tapi kamu sudah bisa membayangkan kenapa orang kantor sering bilang, “Nanti aku cek, ya.”\n\nAda detail yang lebih hangat. Tim menyapa dan angka Meaning naik dua poin. Sambutan sesingkat itu diberi tempat di layar yang sama dengan saldo Rp700.000 dan hitung mundur menuju gajian. Pembuka bergaya komik sempat memperlihatkan anak baru itu duduk di tepi kasur dengan kemeja tergantung di lemari. Di kantor, saat separuh layar mulai dipenuhi daftar tugas, sapaan tadi jadi salah satu dari sedikit hal yang masih terasa pribadi.",
+    "gameplayLoop": "Kamis pagi, Inbox memberi delapan jam untuk tiga tugas: presentasi dua jam, revisi Finance dua jam, dan memasukkan 200 baris data selama empat jam. Semuanya bertanda TODAY. Cuma presentasi yang diberi label biru BOSS SEES. Empat jam kerja dari divisi lain kelihatan biasa saja di daftar, padahal itu separuh hari. Di situlah sindirannya kena. Daftar yang sama menunjukkan berapa lama pekerjaanmu dan mana yang bakal kelihatan oleh orang yang punya kuasa.\n\nSayangnya, beberapa tugas terasa terlalu mirip di layar. Rekap penjualan dan entri data sama-sama muncul sebagai kartu berisi deskripsi dan durasi. Tekanannya terasa ketika jadwal mulai penuh, tapi tugas-tugas itu sendiri mudah tercampur di kepala. Yang tertinggal justru tulisan merah di Kamis pagi: game mengurangi satu poin Meaning dan bilang tak ada yang bisa dibanggakan.\n\nCatatan ini berasal dari sesi main sampai Kamis di minggu pertama. Gajian baru dijadwalkan pada minggu keempat, jadi masih ada pertanyaan yang belum terjawab: setelah hafal rutinitasnya, apakah pekerjaan di kantor ini tetap bisa bikin penasaran?",
     "pros": [],
     "cons": [],
-    "bestFor": "Cocok kalau kamu suka simulasi yang mengandalkan keputusan kecil. Main satu hari kerja dulu, lalu lanjutkan kapan saja.",
+    "bestFor": "",
     "deviceVerdict": {
-      "mobile": "Layar vertikal pas di HP. Inbox, Done, Phone, dan Go home ada di bagian bawah dan mudah dijangkau.",
-      "desktop": "Tampilan vertikal yang sama berada di tengah layar dengan ruang kosong di kiri dan kanan.",
+      "mobile": "Tampilan vertikal enak dipakai di HP. Inbox, Done, Phone, dan Go home bisa dijangkau dari bawah layar.",
+      "desktop": "Di laptop, tampilan tetap vertikal dengan ruang kosong di kiri dan kanan.",
       "notes": "Progres tersimpan otomatis setiap pagi. Pilihan Bahasa Indonesia tersedia di menu awal."
     },
     "screenshots": [
@@ -19,16 +19,18 @@
       },
       {
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Panel komik cat air mengantar cerita sebelum hari kerja dimulai."
+        "caption": "Di panel pembuka, kemeja kerja sudah tergantung di lemari."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/03-desk.png",
-        "caption": "Senin, jam 10.00. Saldo Rp700.000 dan sambutan tim memberi Meaning +2."
+        "caption": "Senin, jam 10.00. Sambil menunggu laptop tersedia, game menyarankan baca SOP dulu."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/04-midweek.png",
-        "caption": "Kamis pagi. Presentasi, revisi, dan entri data jatuh tempo pada hari yang sama."
+        "caption": "Kamis pagi. Ketiga tugas jatuh tempo hari itu, tapi hanya presentasi yang ditandai BOSS SEES."
       }
-    ]
+    ],
+    "summaryTitle": "Hari pertama masih ramah",
+    "gameplayTitle": "Kerjaan yang dilihat bos"
   }
 }

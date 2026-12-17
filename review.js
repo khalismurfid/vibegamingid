@@ -399,7 +399,7 @@ function renderVibe(review) {
   const loop = textOf(review.gameplayLoop ?? review.gameplay_loop ?? review.loop);
   if (!summary && !loop) return null;
   const section = make("section", "review-section review-vibe");
-  section.append(sectionHeading("Pengalaman bermain"));
+  section.append(sectionHeading(textOf(review.summaryTitle) || "Pengalaman bermain"));
   if (summary) {
     for (const para of summary.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)) {
       section.append(make("p", "review-summary", para));
@@ -407,7 +407,7 @@ function renderVibe(review) {
   }
   if (loop) {
     const card = make("div", "review-loop");
-    card.append(make("h3", "", "Cara main"));
+    card.append(make("h3", "", textOf(review.gameplayTitle) || "Cara main"));
     for (const para of loop.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)) {
       card.append(make("p", "", para));
     }
