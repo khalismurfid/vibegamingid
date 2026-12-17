@@ -1,8 +1,8 @@
 {
   "life-of-salaryman": {
     "reviewedAt": "2026-12-17",
-    "verdict": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja WNI.",
-    "summary": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja WNI.\n\nGame ini simulasi hari kerja kantoran di Jakarta: kamu jadi pegawai baru di kantor, dan salah satu hal yang paling ditunggu cuma gajian pertama. Yang bikin ketawa sekaligus sedih, banyak detailnya relatable banget sama kehidupan pekerja WNI.\n\nBegitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Di menu itu juga tertulis default bahasanya Inggris, dengan tombol buat ganti ke Bahasa Indonesia, dan game menyimpan progres otomatis setiap pagi.",
+    "verdict": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja Indonesia.",
+    "summary": "Perjalanan ke kantornya sejam, terus pas sampai, kerjaan sudah nunggu. Bikin ketawa sekaligus sedih, karena Life of Salaryman ini relatable banget sama kehidupan pekerja Indonesia.\n\nGame ini simulasi hari kerja kantoran di Jakarta. Kamu masuk sebagai pegawai baru yang tiap pagi ngitung sisa jam kerja dan cuma nunggu satu tanggal: gajian pertama. Suaranya enak didengar, dan banyak detail kecilnya yang langsung bikin ngerasa 'ini sih kantor gue banget'.\n\nBegitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Bahasa default-nya Inggris dan bisa diganti ke Bahasa Indonesia lewat menu awal. Progres tersimpan otomatis setiap pagi.",
     "gameplayLoop": "Kamis pagi ada tiga tugas yang sama-sama jatuh tempo hari itu. Presentasi makan dua jam, revisi untuk Finance dua jam, dan masukin 200 baris data titipan divisi lain empat jam. Pas delapan jam. Cuma presentasi yang dikasih label biru BOSS SEES. Mata gue langsung ke situ, padahal titipan data makan separuh hari. Itu sindiran kantor yang paling kena buat gue. Ada kerjaan yang menyita waktu, dan ada kerjaan yang bikin atasan tahu lo lagi kerja.\n\nPas daftar makin panjang, gue mesti baca deskripsi, durasi, dan tenggat di tiap kartu. Di HP, mencari tugas yang penting di antara tumpukan teks lama-lama bikin capek. Rutinitas yang berulang awalnya membantu membangun suasana kantor. Begitu beberapa tugas mulai terasa sama, capeknya pindah ke kegiatan gulir dan baca daftar. Di situ rasa penasaran gue mulai turun.\n\nGue masih pengin lanjut karena pilihan seperti di Kamis itu punya potensi. Gue penasaran apakah mendahulukan presentasi hari ini bakal mengubah cara bos memperlakukan lo besok, atau apakah menunda titipan bikin divisi lain datang nagih. Kalau keputusan kecil bisa kebawa ke hari berikutnya, buka Inbox lagi bakal terasa punya alasan.",
     "pros": [
       "Suasana kantor Indonesia-nya kerasa: jam kerja yang dihitung, saldo yang belum ketemu gajian, rekap penjualan bos, formulir HR, dan titipan data divisi lain.",
@@ -27,7 +27,7 @@
       },
       {
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Panel komik cat air di awal hari kerja: pegawai baru nerima setumpuk kertas dari atasan berwajah datar, sementara manajer lain ngintip dari balik pintu."
+        "caption": "Panel komik cat air sebelum berangkat kerja: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala."
       },
       {
         "src": "./assets/reviews/life-of-salaryman/03-desk.png",
@@ -47,7 +47,7 @@
       },
       {
         "type": "p",
-        "text": "Begitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Di menu itu juga tertulis default bahasanya Inggris, dengan tombol buat ganti ke Bahasa Indonesia, dan game menyimpan progres otomatis setiap pagi."
+        "text": "Begitu dibuka, menu awal sudah nawarin beberapa cara masuk. Ada \"New game\" yang mulai dari job hunt, ada juga pilihan langsung lompat ke meja kerja dengan dua tawaran kerja: Pak Bayu dengan gaji lebih tinggi tapi perannya kabur, atau Bu Sinta dengan gaji lebih rendah tapi kerjaannya jelas. Bahasa default-nya Inggris dan bisa diganti ke Bahasa Indonesia lewat menu awal. Progres tersimpan otomatis setiap pagi."
       },
       {
         "type": "figure",
@@ -58,8 +58,8 @@
       {
         "type": "figure",
         "src": "./assets/reviews/life-of-salaryman/02-comic.png",
-        "caption": "Panel komik cat air di awal hari kerja: pegawai baru nerima setumpuk kertas dari atasan berwajah datar, sementara manajer lain ngintip dari balik pintu.",
-        "alt": "Panel komik cat air: pegawai baru menerima berkas dari atasan berwajah datar di lorong kantor."
+        "caption": "Panel komik cat air sebelum berangkat kerja: tokoh utama duduk di tepi kasur, kemeja kerja sudah tergantung di lemari, dan lampu meja masih nyala.",
+        "alt": "Panel komik cat air: tokoh utama duduk di tepi kasur dengan kemeja kerja tergantung di lemari."
       },
       {
         "type": "p",

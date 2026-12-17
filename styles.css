@@ -1493,7 +1493,7 @@ body.lightbox-open { overflow: hidden; }
 }
 .review-layout:has(.review-story) {
   width: min(100%, 760px);
-  margin-inline: 0;
+  margin-inline: auto;
 }
 .review-layout:has(.review-story) > .review-notes { margin-top: clamp(8px, 2vw, 18px); }
 
@@ -1559,21 +1559,26 @@ body.lightbox-open { overflow: hidden; }
   text-align: left;
   text-wrap: pretty;
 }
-.review-page .review-hero,
-.review-page .review-story,
-.review-page .review-section,
-.review-page .review-back {
-  max-width: 760px;
+.review-article .review-hero,
+.review-article .review-story,
+.review-article .review-notes {
+  width: min(100%, 760px);
   margin-inline: auto;
 }
-.review-page .review-verdict,
-.review-hero .review-lead {
+.review-article .review-verdict {
   padding: 14px 18px;
   border-left: 3.5px solid var(--accent-fill);
   border-radius: 0 6px 6px 0;
   background: var(--kraft);
+  max-width: none;
 }
 @media (max-width: 580px) {
   .review-figure { width: 100%; margin: 1.3em 0 1.5em; }
   .review-figure-image { max-height: 440px; }
+}
+
+/* Single-game catalog: hide filter controls that add noise with one card */
+.catalog-single .catalog-options,
+.catalog-single .genres {
+  display: none;
 }

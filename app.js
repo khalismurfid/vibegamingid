@@ -119,7 +119,7 @@ function createCard(game) {
     const reviewLink = document.createElement("a");
     reviewLink.className = "review-link";
     reviewLink.href = `./review.html?game=${encodeURIComponent(game.slug)}`;
-    reviewLink.textContent = "Ulasan";
+    reviewLink.textContent = "Baca ulasan";
     reviewLink.setAttribute("aria-label", `Baca ulasan ${game.title}`);
     card.querySelector(".card-actions").prepend(reviewLink);
   }
@@ -398,6 +398,8 @@ async function loadCatalog() {
       .sort(compareRank);
     shuffled = shuffle(games);
     controls.random.hidden = games.length < 2;
+    const compact = games.length < 2;
+    document.body.classList.toggle("catalog-single", compact);
     const featured = games.find((game) => game.featured && !game.inHouse);
     if (featured) showFeatured(featured);
     setupListeners();
