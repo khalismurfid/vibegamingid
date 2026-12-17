@@ -7,7 +7,6 @@ const lightboxClose = document.querySelector("#lightbox-close");
 const requestedSlug = new URLSearchParams(location.search).get("game")?.trim() || "";
 
 const mobileLabels = {
-  true: ["Bisa di HP", "tag-mobile"],
   false: ["Enaknya di laptop", "tag-desktop"],
   null: ["Belum dicek di HP", "tag-unknown"]
 };
@@ -221,9 +220,12 @@ function buildTags(game) {
   for (const label of Array.isArray(game.genres) ? game.genres : []) {
     if (label) tag(tags, label);
   }
-  const [mobileLabel, mobileClass] = mobileLabels[game.mobileReady ?? null];
-  tag(tags, game.needsSharedScreen ? "Perlu layar bersama" : mobileLabel,
-    game.needsSharedScreen ? "tag-shared-screen" : mobileClass);
+  if (game.needsSharedScreen) {
+    tag(tags, "Perlu layar bersama", "tag-shared-screen");
+  } else if (game.mobileReady !== true) {
+    const [mobileLabel, mobileClass] = mobileLabels[game.mobileReady ?? null];
+    tag(tags, mobileLabel, mobileClass);
+  }
   if (game.inHouse) tag(tags, "Buatan Vibe Gaming ID", "tag-inhouse");
   return tags;
 }
