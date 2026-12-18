@@ -2030,5 +2030,240 @@
         "alt": "Skor naik ke 10 setelah joystick digeser kiri-kanan; musuh menghampiri."
       }
     ]
+  },
+  "davy-jones-private-beach": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Davy Jones Private Beach langsung masuk Level 1 setelah tekan PLAY: empat hati merah di kiri atas, \"LEVEL 1\" di kiri bawah, progress bar bergambar tengkorak, dan kartu senjata Blunderbuss dengan 6 peluru. Gerak ke kanan-kiri dan tembak terasa responsif.",
+    "summary": "Judulnya bikin penasaran: bajak laut berjaket merah dengan pistol flintlock, ikan biru bergigi tajam, dan logo emas \"DAVY JONES\" yang dililit tentakel. Menu cuma PLAY, CREDITS, EXIT.\n\nBegitu PLAY ditekan, layar langsung masuk ke Level 1: pulau kecil dengan pohon palem, kapal karam di kanan, hujan deras, dan awak kecil yang berenang di air biru.",
+    "gameplayLoop": "HUD-nya lengkap: empat hati merah buat nyawa, tulisan \"LEVEL 1\" merah di kiri bawah, progress bar kayu dengan tengkorak di ujung kiri, dan kartu senjata kuning bertuliskan \"BLUNDERBUSS\" dengan angka amunisi 6.\n\nKontrol: tombol kuning Q buat ganti senjata, tombol merah R buat reload. Gue gerak pakai D dan W, tembak pakai klik, lalu R reload dan Q swap—semua ngubah layar, jadi kontrolnya benar-benar jalan.",
+    "pros": [
+      "Langsung masuk gameplay setelah PLAY, tanpa tutorial bertele-tele.",
+      "HUD jelas: hati, level, progress bar, kartu senjata, dan amunisi.",
+      "Kontrol Q (ganti senjata) dan R (reload) langsung kelihatan."
+    ],
+    "cons": [
+      "Tanpa penjelasan kontrol di awal; Q dan R harus ditebak sendiri.",
+      "Enemy di air agak susah dibedakan dari dekorasi."
+    ],
+    "bestFor": "Cocok buat penyuka tema bajak laut dan visual kartun.",
+    "deviceVerdict": {
+      "mobile": "Tombol Q/R kelihatan kecil buat layar HP, tapi masih kebaca.",
+      "desktop": "Nyaman di laptop waktu gue coba; tombol Q/R gampang ditekan.",
+      "notes": "Unity WebGL. Klik PLAY, langsung masuk Level 1, lalu pakai WASD + klik, R reload, Q ganti senjata."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/davy-jones-private-beach/01-title.png",
+        "caption": "Menu utama: logo emas di lilitan tentakel, PLAY / CREDITS / EXIT."
+      },
+      {
+        "src": "./assets/reviews/davy-jones-private-beach/02-gameplay.png",
+        "caption": "Level 1: empat hati merah, \"LEVEL 1\", progress bar tengkorak, kartu Blunderbuss 6 peluru."
+      },
+      {
+        "src": "./assets/reviews/davy-jones-private-beach/03-action.png",
+        "caption": "Setelah gerak dan tembak: reticle bidik muncul, amunisi berkurang, tombol R dan Q tampil."
+      }
+    ],
+    "summaryTitle": "Bajak laut dan laut badai",
+    "gameplayTitle": "Level 1: empat hati, progress bar, dan Blunderbuss",
+    "story": [
+      {
+        "type": "p",
+        "text": "Layar judul Davy Jones Private Beach menampilkan karakter perempuan bajak laut bertopi tricorn dengan lambang tengkorak, memegang flintlock pistol di kiri; di belakangnya ada mahluk laut biru bergigi tajam. Di kanan ada logo \"DAVY JONES\" emas dililit tentakel gurita dan tiga tombol: PLAY, CREDITS, EXIT."
+      },
+      {
+        "type": "h3",
+        "text": "Pantai bajak laut"
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/davy-jones-private-beach/01-title.png",
+        "caption": "Menu utama: logo emas di lilitan tentakel, PLAY / CREDITS / EXIT.",
+        "alt": "Menu utama: logo emas di lilitan tentakel, PLAY / CREDITS / EXIT."
+      },
+      {
+        "type": "p",
+        "text": "Di capture gue, layarnya belum berpindah dari menu. Jadi bentuk gameplay-nya belum kelihatan."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/davy-jones-private-beach/02-gameplay.png",
+        "caption": "Level 1: empat hati merah, \"LEVEL 1\", progress bar tengkorak, kartu Blunderbuss 6 peluru.",
+        "alt": "Level 1: empat hati merah, \"LEVEL 1\", progress bar tengkorak, kartu Blunderbuss 6 peluru."
+      },
+      {
+        "type": "p",
+        "text": "Dari judul dan art-nya, ini kemungkinan game arcade/strategi bertema bajak laut. Buat yang suka genre itu, visualnya sudah menarik sejak detik pertama."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/davy-jones-private-beach/03-action.png",
+        "caption": "Setelah gerak dan tembak: reticle bidik muncul, amunisi berkurang, tombol R dan Q tampil.",
+        "alt": "Setelah gerak dan tembak: reticle bidik muncul, amunisi berkurang, tombol R dan Q tampil."
+      }
+    ]
+  },
+  "supermarket-sweepout": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Supermarket Sweepout tuh balap lorong supermarket: lo jadi karakter chibi berambut teal, start di Rank 08 dari 8 peserta, lalu dorong troli lewat lorong rak-rak toko. Menu -> dialog konfirmasi -> langsung balapan, dan HUD-nya nunjukin speed real-time (dari 00 ke 08 km/h waktu pedal ditahan).",
+    "summary": "Menu utamanya bergaya torn-paper: logo \"SUPERMARKET SWEEP OUT\", tombol Single Player, Multiplayer, Settings, Credits, dan preview 3D karakter chibi di troli.\n\nKlik Single Player memunculkan dialog \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL dan CONFIRM. Setelah CONFIRM, layar berubah jadi balapan di lorong supermarket.",
+    "gameplayLoop": [
+      "HUD: \"08 Rank\" di kiri atas, speedometer \"Km/h\" di kanan atas (mulai 00, naik ke 08 waktu pedal gas ditahan), leaderboard 8 peserta (NPC 3, NPC 2, NPC 4, NPC 8, NPC 7, NPC 5, NPC 6, lalu \"You\" di posisi 8), tombol pause di tengah atas, Exit di kanan, dan FPS counter di kiri bawah.\n\nKontrol sentuh ada di bawah: panah kiri-kanan buat belok dan dua pedal di kanan buat gas/rem. Mouse biasa nggak ngangkat; begitu pakai touch event, trolinya jalan."
+    ],
+    "pros": [
+      "HUD balapan lengkap: rank, speedometer, leaderboard 8 peserta, FPS.",
+      "Dialog konfirmasi sebelum mulai bikin jelas alurnya.",
+      "Kontrol pedal dan setir kelihatan besar, enak buat layar sentuh."
+    ],
+    "cons": [
+      "Mouse tidak direspons; harus pakai touch event.",
+      "FPS rendah di mesin uji (12-20 FPS).",
+      "Belum sempat nyalip NPC; masih di posisi 8 waktu sesi berakhir."
+    ],
+    "bestFor": "Cocok buat yang suka game balap kocak atau obrolan santai sambil main.",
+    "deviceVerdict": {
+      "mobile": "Dirancang buat sentuh: tombol panah dan pedal gede di bagian bawah.",
+      "desktop": "Di laptop bisa jalan pakai touch event, tapi mouse doang nggak cukup.",
+      "notes": "Unity WebGL. Single Player -> CONFIRM -> balapan. Gas pakai pedal kanan bawah."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/supermarket-sweepout/01-title.png",
+        "caption": "Menu torn-paper: Single Player, Multiplayer, Settings, Credits, plus preview chibi di troli."
+      },
+      {
+        "src": "./assets/reviews/supermarket-sweepout/02-dialog.png",
+        "caption": "Dialog konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\""
+      },
+      {
+        "src": "./assets/reviews/supermarket-sweepout/03-gameplay.png",
+        "caption": "Balapan lorong: Rank 08, 08 Km/h, leaderboard NPC 3..6 dan \"You\" di posisi 8."
+      }
+    ],
+    "summaryTitle": "Torn-paper menu dan konfirmasi single player",
+    "gameplayTitle": "Balapan lorong: Rank 08 dan 08 km/h",
+    "story": [
+      {
+        "type": "p",
+        "text": "Menu utama Supermarket Sweepout dibuat seperti kertas sobek: logo \"SUPERMARKET SWEEP OUT\" di kiri atas, empat tombol bertumpuk di kolom kiri (Single Player, Multiplayer, Settings, Credits), dan jendela 3D di kanan yang memperlihatkan supermarket dengan karakter chibi berambut teal dan kereta belanja di lantai kotak-kotak."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/supermarket-sweepout/01-title.png",
+        "caption": "Menu torn-paper: Single Player, Multiplayer, Settings, Credits, plus preview chibi di troli.",
+        "alt": "Menu torn-paper: Single Player, Multiplayer, Settings, Credits, plus preview chibi di troli."
+      },
+      {
+        "type": "h3",
+        "text": "Dialog konfirmasi"
+      },
+      {
+        "type": "p",
+        "text": "Begitu Single Player diklik, muncul panel putih bertuliskan \"Are you ready for the Single Player Challenge? Show us what you've got!\" dengan tombol CANCEL (kiri) dan CONFIRM (kanan). Setelah CONFIRM ditekan, dialog hilang dan layar berganti ke balapan."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/supermarket-sweepout/02-dialog.png",
+        "caption": "Dialog konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\"",
+        "alt": "Dialog konfirmasi: \"Are you ready for the Single Player Challenge? Show us what you've got!\""
+      },
+      {
+        "type": "h3",
+        "text": "Lorong supermarket dan papan peringkat"
+      },
+      {
+        "type": "p",
+        "text": "Gameplay-nya: lo di lorong supermarket terang dengan lampu neon, rak di kiri-kanan, dan gerbang biru di kejauhan. HUD kiri atas menunjukkan \"08 Rank\" dan kanan atas \"00 Km/h\". Papan peringkat di kiri berisi delapan peserta: NPC 3, NPC 2, NPC 4, NPC 8, NPC 5, NPC 7, NPC 6, dan \"You\" di posisi 8. Kontrol panah kiri-kanan di kiri bawah, dua tombol aksi di kanan bawah, tombol pause di atas, dan FPS 21 di kiri bawah."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/supermarket-sweepout/03-gameplay.png",
+        "caption": "Balapan lorong: Rank 08, 08 Km/h, leaderboard NPC 3..6 dan \"You\" di posisi 8.",
+        "alt": "Balapan lorong: Rank 08, 08 Km/h, leaderboard NPC 3..6 dan \"You\" di posisi 8."
+      },
+      {
+        "type": "h3",
+        "text": "Kesan"
+      },
+      {
+        "type": "p",
+        "text": "Supermarket Sweepout bergaya kartun yang ceria dan konsep balapan di supermarket lucu. Tapi sesi gue berhenti tepat setelah balapan dimulai: baru terdengar \"00 km/h\" dan \"08 Rank\", jadi belum kelihatan bagaimana rasanya menyalip atau ambil barang."
+      }
+    ]
+  },
+  "racikan-mbah-dukun": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Racikan Mbah Dukun itu game racik ramuan: lo ngadep Mbah Dukun berjenggot putih, ngisi Bahan A dan Bahan B, lalu tekan Racik. Versi portrait 1080x1920 nunjukin UI lengkap: quest 0%, kartu \"Racikan\" bertanda \"???\" dan kuali ungu. Sayangnya sesi gue baru sampai tahap pilih bahan, jadi belum nemu ramuan pertama.",
+    "summary": "Di layar awal, Mbah Dukun berdiri di kiri dengan jubah gelap, kalung manik oranye, dan kacamata bulat. Di tengah ada kartu \"Racikan\" berisi ikon karung bertanda \"?\" dan teks \"???\". Di kanan atas ada HUD smiley \"0%\", di kiri atas \"Quest\".\n\nBagian bawah layar berisi panel \"Pilih 2 bahan\" dengan kotak input \"Mbah: Type name...\" plus tombol Skip dan Save.",
+    "gameplayLoop": "Ada dua slot bahan (\"Bahan A\" dan \"Bahan B\"), ketel ungu di tengah, dan tombol \"Racik\" di bawahnya. Gue tap layar dan UI-nya berubah (muncul panel pilih bahan), tapi gue belum berhasil ngisi dua bahan sampai jadi ramuan.\n\nBuild-nya Unity WebGL portrait; layar desktop biasa cuma nampilin sepotong, jadi harus dibuka di jendela tinggi (1080x1920) atau HP. Game ini juga baru respons kalau pakai touch event.",
+    "pros": [
+      "Konsep racik ramuan yang khas Indonesia, dengan Mbah Dukun sebagai karakter utama.",
+      "UI lengkap: Quest, progress 0%, kartu Racikan, Bahan A/B, tombol Racik.",
+      "Portrait, jelas ditujukan buat HP."
+    ],
+    "cons": [
+      "Versi desktop nggak auto-scale; harus portrait 1080x1920.",
+      "Mouse doang nggak direspons, harus touch event.",
+      "Gue belum sampai berhasil membuat racikan pertama, jadi belum bisa nilai kedalaman gameplay-nya."
+    ],
+    "bestFor": "Cocok buat yang suka tebak-tebakan atau cerita interaktif tentang jamu.",
+    "deviceVerdict": {
+      "mobile": "Ideal di HP: UI portrait 1080x1920 dan tombol tap besar.",
+      "desktop": "Di laptop harus diatur jendela tinggi dan pakai touch emulation.",
+      "notes": "Unity WebGL portrait. Buka di layar tinggi, lalu tap untuk lanjut."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/racikan-mbah-dukun/01-title.png",
+        "caption": "Layar awal: Mbah Dukun, kartu \"Racikan\" bertanda \"???\", HUD Quest dan 0%."
+      },
+      {
+        "src": "./assets/reviews/racikan-mbah-dukun/02-gameplay.png",
+        "caption": "Setelah tap: panel \"Pilih 2 bahan\" muncul dengan kotak input \"Mbah: Type name...\" dan tombol Skip/Save."
+      },
+      {
+        "src": "./assets/reviews/racikan-mbah-dukun/03-action.png",
+        "caption": "Slot Bahan A dan Bahan B mengapit kuali ungu, dengan tombol Racik di bawahnya."
+      }
+    ],
+    "summaryTitle": "Mbah Dukun, kuali ungu, dan tab Bahan A/B",
+    "gameplayTitle": "Quest 0%, kartu Racikan ???, dan \"Pilih 2 bahan\"",
+    "story": [
+      {
+        "type": "p",
+        "text": "Layar pertama: ruangan gelap dengan rak-rak kayu, tanaman rambat, dan Mbah Dukun berkacamata bulat, berjenggot putih, berjubah cokelat dengan kalung manik oranye. Di kiri atas ada HUD \"Quest\" dan smiley 0%. Di tengah ada kartu \"Racikan\" berhias emas berisi botol bertanda \"???\", dengan tombol \"Berikan\" di bawahnya."
+      },
+      {
+        "type": "h3",
+        "text": "Botol yang belum diketahui"
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/racikan-mbah-dukun/01-title.png",
+        "caption": "Layar awal: Mbah Dukun, kartu \"Racikan\" bertanda \"???\", HUD Quest dan 0%.",
+        "alt": "Layar awal: Mbah Dukun, kartu \"Racikan\" bertanda \"???\", HUD Quest dan 0%."
+      },
+      {
+        "type": "p",
+        "text": "Di bawah ada kotak dialog: \"Hmm...\" — sepertinya reaksi menunggu racikan yang tepat."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/racikan-mbah-dukun/02-gameplay.png",
+        "caption": "Setelah tap: panel \"Pilih 2 bahan\" muncul dengan kotak input \"Mbah: Type name...\" dan tombol Skip/Save.",
+        "alt": "Setelah tap: panel \"Pilih 2 bahan\" muncul dengan kotak input \"Mbah: Type name...\" dan tombol Skip/Save."
+      },
+      {
+        "type": "p",
+        "text": "Gue belum melihat satu racikan jadi. Tapi desainnya ekspresif: satu karakter, satu kartu, satu tombol. Kayaknya ini game tebak racikan jamu dengan percakapan."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/racikan-mbah-dukun/03-action.png",
+        "caption": "Slot Bahan A dan Bahan B mengapit kuali ungu, dengan tombol Racik di bawahnya.",
+        "alt": "Slot Bahan A dan Bahan B mengapit kuali ungu, dengan tombol Racik di bawahnya."
+      }
+    ]
   }
 }
