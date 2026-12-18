@@ -3022,7 +3022,7 @@
     ],
     "bestFor": "Cocok buat yang suka cerita pendek bertema kantor atau horor ringan.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP.",
+      "mobile": "Belum dicek di HP: di emulasi 390×844 build-nya belum selesai memuat (layar kosong).",
       "desktop": "Di laptop koridornya terlihat utuh.",
       "notes": "Unity WebGL. Build oleh Tengok Studio."
     },
@@ -3096,7 +3096,7 @@
     ],
     "bestFor": "Cocok buat pencinta puzzle ruang/escape room ringan.",
     "deviceVerdict": {
-      "mobile": "Tampilannya first-person dengan swipe, kemungkinan enak di HP.",
+      "mobile": "Belum dicek di HP: puzzle first-person yang tampaknya butuh mouse/Navigasi kamera, belum diuji sentuh.",
       "desktop": "Di laptop bisa pakai mouse.",
       "notes": "Unity WebGL. Halaman oleh Game2Day."
     },
@@ -4139,7 +4139,7 @@
     ],
     "bestFor": "Cocok buat penggemar visual novel dan cerita kencan anime.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP.",
+      "mobile": "Belum dicek di HP: visual novel klik, tapi di emulasi 390×844 build-nya masih tertahan di splash Unity.",
       "desktop": "Di laptop tampil 16:9.",
       "notes": "Unity WebGL. Cerita kemungkinan bercabang."
     },

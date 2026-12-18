@@ -647,7 +647,7 @@
       "Horor",
       "Puzzle"
     ],
-    "mobileReady": false,
+    "mobileReady": null,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4NTk3ODExLnBuZw==/original/cBrDCU.png",
     "featured": false,
@@ -670,7 +670,7 @@
       "Puzzle",
       "Petualangan"
     ],
-    "mobileReady": false,
+    "mobileReady": null,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4NjAzMjkxLnBuZw==/original/YWbqC%2B.png",
     "featured": false,
@@ -1006,7 +1006,7 @@
     "genres": [
       "Cerita"
     ],
-    "mobileReady": false,
+    "mobileReady": null,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMyMzE3ODQwLnBuZw==/original/wCEPWA.png",
     "featured": false,
