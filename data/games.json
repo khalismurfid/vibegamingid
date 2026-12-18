@@ -104,7 +104,7 @@
       "Balapan",
       "Arcade"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4MTgxNjk5LnBuZw==/original/3Qqdoz.png",
     "featured": false,
@@ -127,7 +127,7 @@
       "Simulasi",
       "Santai"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4Mjg2NDI5LnBuZw==/original/4y7hNt.png",
     "featured": false,
@@ -217,7 +217,7 @@
       "RPG",
       "Puzzle"
     ],
-    "mobileReady": false,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMyMzczOTg2LnBuZw==/original/1fEzzT.png",
     "featured": false,
@@ -239,7 +239,7 @@
     "genres": [
       "Simulasi"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4MjcwNTUyLnBuZw==/original/fiFPkK.png",
     "featured": false,
@@ -284,7 +284,7 @@
     "genres": [
       "Strategi"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMwMTU5Nzk3LnBuZw==/original/K%2FO6Ca.png",
     "featured": false,
@@ -329,7 +329,7 @@
       "Petualangan",
       "Meme"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4MjE2Mzk4LnBuZw==/original/7sgMUW.png",
     "featured": false,
@@ -374,7 +374,7 @@
     "genres": [
       "Arcade"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4MjQxNTQ1LmpwZWc=/original/we8dHk.jpeg",
     "featured": false,
@@ -397,7 +397,7 @@
       "RPG",
       "Petualangan"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4Mjc3NzkwLnBuZw==/original/U4sD7k.png",
     "featured": false,
@@ -419,7 +419,7 @@
     "genres": [
       "Cerita"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4MjAxNzE4LnBuZw==/original/OpINqp.png",
     "featured": false,
@@ -510,7 +510,7 @@
       "RPG",
       "Petualangan"
     ],
-    "mobileReady": null,
+    "mobileReady": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMyMzE3NDk0LnBuZw==/original/KE3YeO.png",
     "featured": false,
@@ -533,7 +533,7 @@
       "Horor",
       "Arcade"
     ],
-    "mobileReady": null,
+    "mobileReady": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMzMTY2MTU3LnBuZw==/original/SjSkNJ.png",
     "featured": false,
@@ -601,7 +601,7 @@
       "RPG",
       "Strategi"
     ],
-    "mobileReady": null,
+    "mobileReady": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI0Mjg2OTA0LnBuZw==/original/FwBzqK.png",
     "featured": false,
@@ -737,7 +737,7 @@
     "genres": [
       "Arcade"
     ],
-    "mobileReady": null,
+    "mobileReady": false,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI4NTkyMDM4LnBuZw==/original/vsLcC%2B.png",
     "featured": false,
@@ -893,7 +893,7 @@
     "genres": [
       "Cerita"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzMxMTE2NTU0LnBuZw==/original/q6%2BzSN.png",
     "featured": false,
@@ -915,7 +915,7 @@
     "genres": [
       "Simulasi"
     ],
-    "mobileReady": null,
+    "mobileReady": true,
     "tipUrl": null,
     "thumbnail": "https://img.itch.zone/aW1nLzI2MzYyODU5LnBuZw==/original/m25EGj.png",
     "featured": false,

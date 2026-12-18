@@ -1057,7 +1057,7 @@
     ],
     "bestFor": "Cocok buat yang suka game balap kocak atau obrolan santai sambil main.",
     "deviceVerdict": {
-      "mobile": "Tombol panah kiri-kanan besar, jelas dibuat untuk layar sentuh.",
+      "mobile": "Bisa di HP: submisi GameSeed 2026 Mobile, tombol panah kiri-kanan besar di layar, jelas buat jempol.",
       "desktop": "Di laptop bisa pakai klik; FPS 21 terhitung di rendering software saya, di GPU asli semoga lebih lancar.",
       "notes": "Unity WebGL. Alur: Single Player -> CONFIRM."
     },
@@ -1143,7 +1143,7 @@
     ],
     "bestFor": "Cocok buat yang suka game manajemen santai dan penyuka kucing. Luangkan 5-10 menit buat satu sesi.",
     "deviceVerdict": {
-      "mobile": "Tampilan top-down dengan tombol Shop dan gear gede, enak di sentuh.",
+      "mobile": "Bisa di HP: submisi GameSeed 2026 Mobile dan ada build Android; dialog pembuka Brun tampil utuh di layar portrait.",
       "desktop": "Nyaman juga di laptop karena semua kontrol cuma klik dan drag.",
       "notes": "Unity WebGL. Dialog pembuka Brun tampil dulu sebelum permainan bebas."
     },
@@ -1217,7 +1217,7 @@
     ],
     "bestFor": "Cocok buat yang suka game kartu santai dengan tema horor rakyat Indonesia dan visual artistik.",
     "deviceVerdict": {
-      "mobile": "Tampilan landscape; kontrol drag cocok untuk layar sentuh.",
+      "mobile": "Belum dicek di HP: di emulasi 390×844 game masih tertahan di splash Unity, jadi dukungan sentuh belum terbukti.",
       "desktop": "Di laptop bisa dimainkan dengan mouse.",
       "notes": "Unity WebGL. Alur: Mulai -> briefing -> Mulai Malam."
     },
@@ -1317,7 +1317,7 @@
     ],
     "bestFor": "Cocok buat penyuka catur yang pengin variasi kartu. Main di laptop biar bidaknya jelas.",
     "deviceVerdict": {
-      "mobile": "Tidak dicek langsung di HP; tombolnya terlihat kecil buat layar sentuh.",
+      "mobile": "Belum dicek di HP: tombol dan bidaknya kelihatan kecil buat layar sentuh.",
       "desktop": "Pas di laptop, bidak pixel dan kartu jelas kelihatan.",
       "notes": "Unity WebGL. Judul build-nya masih \"Chess-Project\"."
     },
@@ -1495,7 +1495,7 @@
     ],
     "bestFor": "Cocok buat penggemar RPG turn-based dan siapa pun yang tertarik budaya wayang.",
     "deviceVerdict": {
-      "mobile": "Tampilan landscape; tombolnya di layar, kemungkinan bisa disentuh.",
+      "mobile": "Bisa di HP: penulis menyebut drag-and-drop, click, dan touch semuanya jalan; keyboard tetap lebih cepat buat navigasi panggung.",
       "desktop": "Di laptop nyaman: Enter buat lanjut, tombol E buat IGNITE.",
       "notes": "Unity WebGL. Alur: Enter di BEGIN THE PLAY, Enter untuk NEXT, lalu masuk battle."
     },
@@ -1581,7 +1581,7 @@
     ],
     "bestFor": "Cocok buat yang suka simulasi kasir/kafe santai dan pengin game low-stakes buat ngisi waktu.",
     "deviceVerdict": {
-      "mobile": "Kontrol D-pad dan tombol tangan dirancang buat HP.",
+      "mobile": "Bisa di HP: submisi GameSeed 2026 Mobile dengan build Android, D-pad dan tombol aksi di layar.",
       "desktop": "Bisa pakai keyboard, tapi D-pad di layar tetap kelihatan.",
       "notes": "Unity WebGL. Ada DAY counter yang naik tiap hari."
     },
@@ -1783,7 +1783,7 @@
     ],
     "bestFor": "Cocok buat penyuka tower defense atau game bertema sekolah/kantor yang baru mau coba.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; cocoknya sepertinya di desktop.",
+      "mobile": "Bisa di HP: judulnya masuk kategori Mobile di GameSeed 2026, UI 16:9 yang sama seperti versi laptop.",
       "desktop": "Di laptop layarnya 16:9 penuh.",
       "notes": "Unity WebGL. Splash judul tampil lebih dulu sebelum menu."
     },
@@ -1931,7 +1931,7 @@
     ],
     "bestFor": "Cocok buat yang suka game meme absurd dan pengin cepat lihat hasilnya. Coba 2 menit pertama.",
     "deviceVerdict": {
-      "mobile": "Tombol di bawah besar semua, pas buat jempol.",
+      "mobile": "Bisa di HP: submisi GameSeed 2026 Mobile dan ada build Android; di emulasi portrait tombol panah bawah tetap besar.",
       "desktop": "Bisa dimainkan di laptop dengan klik; tampilannya portrait di tengah.",
       "notes": "Unity WebGL. Langsung mulai tanpa layar menu."
     },
@@ -2079,7 +2079,7 @@
     ],
     "bestFor": "Cocok buat pencinta game arcade ringan yang unik. Coba dulu di laptop.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; tampilannya 16:9 dan tombolnya cukup besar.",
+      "mobile": "Bisa di HP: judul Mobile dengan build Android dan iOS, joystick kiri bawah plus swipe kamera.",
       "desktop": "Pas di laptop.",
       "notes": "Unity WebGL. Footer menampilkan \"trolleymania\"."
     },
@@ -2153,7 +2153,7 @@
     ],
     "bestFor": "Cocok buat yang suka game platform dengan artwork bergaya anime/sapuan cat.",
     "deviceVerdict": {
-      "mobile": "Tampilan landscape, cocok buat HP.",
+      "mobile": "Bisa di HP: judul Mobile di GameSeed 2026; layout landscape, jadi paling enak diputer.",
       "desktop": "Di laptop nyaman dimainkan.",
       "notes": "Unity WebGL. Alur: Start Game -> Select -> Start Game."
     },
@@ -2253,7 +2253,7 @@
     ],
     "bestFor": "Cocok buat yang suka visual novel ringan dengan humor Indonesia, atau pengin coba game kencan santai.",
     "deviceVerdict": {
-      "mobile": "Tampilan vertikal sederhana, cocok buat HP.",
+      "mobile": "Bisa di HP: submisi GameSeed 2026 Mobile; di emulasi 390×844 dialog Alif dan formulir CPNS tampil penuh vertikal dan maju pakai tap.",
       "desktop": "Di laptop nyaman karena dialog cuma butuh klik.",
       "notes": "Web build. Klik layar buat maju dialog sampai formulir muncul."
     },
@@ -2503,7 +2503,7 @@
     ],
     "bestFor": "Cocok buat yang suka visual novel satire dan cerita pendek yang aneh.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; teks dialognya kecil.",
+      "mobile": "Belum dicek di HP: mainnya klik kombinasi kata, teks dialognya kecil.",
       "desktop": "Di laptop teks dialognya masih kebaca.",
       "notes": "Unity WebGL. Fokusnya dialog bercabang."
     },
@@ -2577,7 +2577,7 @@
     ],
     "bestFor": "Cocok buat penggemar RPG atau petualangan bertema klasik.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP.",
+      "mobile": "Kurang cocok di HP: penulis sendiri menyarankan unduh build-nya buat pengalaman lebih mulus, dan beberapa aksi butuh hover mouse.",
       "desktop": "Di laptop layar 16:9 penuh.",
       "notes": "Unity WebGL. Build masih berlabel \"magnum_opus (DEBUG)\"."
     },
@@ -2651,7 +2651,7 @@
     ],
     "bestFor": "Cocok buat penggemar FPS retro dengan sentuhan horor/survival. Main di laptop pakai mouse.",
     "deviceVerdict": {
-      "mobile": "Tidak disarankan di HP; kontrolnya WASD + mouse.",
+      "mobile": "Kurang cocok di HP: FPS first-person dengan kontrol WASD + mouse.",
       "desktop": "Dirancang buat laptop/PC.",
       "notes": "Unity WebGL. Tutorial bisa di-skip dengan Tab."
     },
@@ -2874,7 +2874,7 @@
     ],
     "bestFor": "Cocok buat yang suka puzzle pendek dan cerita dungeon.",
     "deviceVerdict": {
-      "mobile": "Keypad angkanya ramah disentuh, tapi teksnya kecil.",
+      "mobile": "Kurang cocok di HP: kontrol utamanya keyboard (Spacebar buat lanjut, numpad buat angka), teksnya juga kecil.",
       "desktop": "Bisa pakai Spacebar buat konfirmasi.",
       "notes": "Unity WebGL. Ada tombol Input Counter angka 1-9, 0, dan +."
     },
@@ -3318,7 +3318,7 @@
     ],
     "bestFor": "Cocok buat isi waktu 5 menitan di laptop, atau buat yang penasaran sama game arena ber-HUD Indonesia yang nggak biasa.",
     "deviceVerdict": {
-      "mobile": "Belum dicek langsung di HP; kontrol terlihat mengandalkan keyboard (spasi untuk ulang).",
+      "mobile": "Kurang cocok di HP: gerak pakai WASD/tombol panah dan ulang pakai spasi, jadi butuh keyboard.",
       "desktop": "Enak dimainkan di laptop pakai keyboard; layar lebar bikin arena kelihatan lega.",
       "notes": "Unity WebGL. Tekan tombol apa saja untuk masuk, lalu spasi untuk ulang setelah game over."
     },
@@ -3523,7 +3523,7 @@
     ],
     "bestFor": "Cocok buat yang suka word puzzle atau penggemar cerita wayang. Main di laptop biar teksnya kebaca.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; teks panduannya panjang.",
+      "mobile": "Belum dicek di HP: kontrol drag-and-drop keping kata dan teks panduannya panjang.",
       "desktop": "Di laptop panduannya lebih nyaman dibaca.",
       "notes": "Unity WebGL. Ada menu PANDUAN, PENGATURAN, KELUAR."
     },
@@ -3683,7 +3683,7 @@
     ],
     "bestFor": "Cocok buat penggemar horor lokal dan cerita mistis.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP.",
+      "mobile": "Belum dicek di HP: point-and-click first-person, disarankan fullscreen di layar lebar.",
       "desktop": "Di laptop suasananya lebih terasa.",
       "notes": "Unity WebGL. Ada tombol Play dan Settings di judul."
     },
@@ -3757,7 +3757,7 @@
     ],
     "bestFor": "Cocok buat yang suka cerita interaktif pendek dan penggemar kuliner.",
     "deviceVerdict": {
-      "mobile": "Teks di layar hitam kemungkinan nyaman di HP.",
+      "mobile": "Bisa di HP: cerita Twine-nya pas di layar portrait; di emulasi 390×844 tautan \"makan siang\" bisa di-tap dan lanjut ke adegan berikutnya.",
       "desktop": "Di laptop teksnya lebar.",
       "notes": "Judul oleh daisannokagi di itch.io."
     },
@@ -3831,7 +3831,7 @@
     ],
     "bestFor": "Cocok buat main santai sambil ngobrol atau buat yang suka clicker dengan tema kuliner Indonesia.",
     "deviceVerdict": {
-      "mobile": "Tata letak portrait, jelas dibuat untuk HP.",
+      "mobile": "Bisa di HP: portrait penuh; di emulasi sentuh, tap gorengan bikin koin naik (0→1→2) tanpa masalah.",
       "desktop": "Di laptop tampil sebagai bingkai tinggi di tengah layar.",
       "notes": "Unity WebGL. Langsung masuk gameplay tanpa menu."
     },
@@ -4065,7 +4065,7 @@
     ],
     "bestFor": "Cocok buat yang suka simulasi kerja satir, kalau nanti UInya sempurna.",
     "deviceVerdict": {
-      "mobile": "Belum dicek.",
+      "mobile": "Belum dicek: di sesi uji UI belum selesai dimuat di emulasi HP maupun laptop.",
       "desktop": "Belum kelihatan penuh di capture.",
       "notes": "Unity WebGL. Di sesi uji, UI belum selesai dimuat."
     },
@@ -4213,7 +4213,7 @@
     ],
     "bestFor": "Cocok buat yang suka tebak-tebakan atau cerita interaktif tentang jamu.",
     "deviceVerdict": {
-      "mobile": "Belum dicek di HP; UI-nya bersih.",
+      "mobile": "Belum dicek di HP: di emulasi 390×844 game masih di splash Unity; UI-nya bersih tapi belum terbukti sentuh.",
       "desktop": "Di laptop enak dilihat.",
       "notes": "Unity WebGL. Quest progress 0% di awal."
     },
