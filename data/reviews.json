@@ -1809,5 +1809,226 @@
         "text": "Pak Raden punya karakter dan latar yang hangat, dan syarat upgrade-nya ditulis jelas. Tapi beberapa menit nge-tap baru dapat 10 koin, sementara target pertama 1.0K — jadi ini murni clicker sabar, bukan game yang bisa diselesaikan cepat. Cocok kalau lo memang mau main santai sambil ngobrol."
       }
     ]
+  },
+  "numera-castle": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Numera Castle adalah dungeon crawler teks berbasis angka: lo masuk Room 1, baca narasi, lalu masukkan angka di keypad buat menyerang atau bertahan. Gue berhasil masuk ke Room 1 dan lihat sistem Input Counter-nya.",
+    "summary": "Setelah klik play di layar judul, gue masuk ke antarmuka utama: HUD atas menunjukkan HP 10/10 (ikon hati), Attack 1 (ikon pedang), dan Gold 0G (ikon koin). Panel kiri berjudul \"Room 1\" berisi narasi: \"A colossal castle dungeon stood before you.\" lalu \"You arrived inside the 1st room of Numera Castle.\" dan \"Various winding hallways stretch far and wide...\".\n\nDi bawah panel ada tombol \"CONTINUE\" dengan hint \"Spacebar\". Di kanan ada panel \"Input Counter\" berisi keypad angka 0-9 dengan multiplier (4, 5, 6 = ×2; sisanya ×1), tombol Back dan Enter.",
+    "gameplayLoop": "Di Room 1 gue lihat alur dasarnya: baca narasi, tekan Spacebar buat lanjut, lalu kalau ada angka yang perlu dimasukkan, pakai keypad \"Input Counter\" di kanan. Waktu gue coba masuk lebih dalam dari Room 1, layar sempat hitam dan balik ke judul — jadi gue belum lihat pertarungan atau teka-teki angka yang sebenarnya. Tapi HUD, Room 1, narasi, dan keypad-nya sudah nyata.",
+    "pros": [
+      "Gaya terminal amber CRT-nya konsisten dan enak dilihat.",
+      "Sistem Input Counter dengan multiplier ×1/×2 itu unik.",
+      "HUD jelas: HP, Attack, Gold, dan nomor Room."
+    ],
+    "cons": [
+      "Gue belum berhasil melewati Room 1; layar sempat balik ke judul.",
+      "Teks narasi cukup kecil di resolusi ini.",
+      "Belum lihat apakah angka itu jawaban teka-teki atau aksi serangan."
+    ],
+    "bestFor": "Cocok buat yang suka puzzle pendek dan cerita dungeon.",
+    "deviceVerdict": {
+      "mobile": "Keypad angkanya ramah disentuh, tapi teksnya kecil.",
+      "desktop": "Bisa pakai Spacebar buat konfirmasi.",
+      "notes": "Unity WebGL. Alur: klik play -> Room 1 -> tekan Spacebar buat CONTINUE; keypad Input Counter di sisi kanan."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/numera-castle/01-title.png",
+        "caption": "Layar judul Numera Castle: judul pixel amber, tombol play, dan kredit."
+      },
+      {
+        "src": "./assets/reviews/numera-castle/02-room0.png",
+        "caption": "HUD dungeon: HP 10/10, Attack 1, Gold 0, panel Room 0, dan Input Counter di kanan."
+      },
+      {
+        "src": "./assets/reviews/numera-castle/03-room1.png",
+        "caption": "Room 1: narasi \"You arrived inside the 1st room of Numera Castle\" dan tombol CONTINUE (Spacebar)."
+      }
+    ],
+    "summaryTitle": "Numera Castle: kastil angka dan teks",
+    "gameplayTitle": "Room 0 dan keypad angka",
+    "story": [
+      {
+        "type": "p",
+        "text": "Layar judul Numera Castle bergaya pixel gelap-oranye: tulisan \"NUMERA CASTLE\" besar di atas, tombol play segitiga, dan \"Highest Score: Room 0\". Ada kredit kecil di bawah: art oleh Setsugoblin & Kenney Assets, musik Alkonrob & JMwasobi, desain Victor Bedi."
+      },
+      {
+        "type": "h3",
+        "text": "Kastil yang dihitung"
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/numera-castle/01-title.png",
+        "caption": "Layar judul Numera Castle: judul pixel amber, tombol play, dan kredit.",
+        "alt": "Layar judul Numera Castle: judul pixel amber, tombol play, dan kredit."
+      },
+      {
+        "type": "p",
+        "text": "Begitu masuk, HUD di atas nunjukin health 10/10, attack 1, gold 0. Di kiri ada jendela \"Room 0\" kosong dan tombol \"INTO THE CASTLE\" dengan hint \"Spacebar\". Di kanan ada panel \"Input Counter\" dengan tombol angka 1-9, 0, plus, dan panah."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/numera-castle/02-room0.png",
+        "caption": "HUD dungeon: HP 10/10, Attack 1, Gold 0, panel Room 0, dan Input Counter di kanan.",
+        "alt": "HUD dungeon: HP 10/10, Attack 1, Gold 0, panel Room 0, dan Input Counter di kanan."
+      },
+      {
+        "type": "p",
+        "text": "Setelah beberapa saat muncul narasi: \"> A colossal castle dungeon stood before you.\" Di situ tombol INTO THE CASTLE menyala. Mekaniknya sepertinya teka-teki angka: masuk ruangan, lihat teks, lalu masukkan angka ke Input Counter."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/numera-castle/03-room1.png",
+        "caption": "Room 1: narasi \"You arrived inside the 1st room of Numera Castle\" dan tombol CONTINUE (Spacebar).",
+        "alt": "Room 1: narasi \"You arrived inside the 1st room of Numera Castle\" dan tombol CONTINUE (Spacebar)."
+      }
+    ]
+  },
+  "catpond": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Catpond ngajak lo ngurus kolam pancing buat kucing-kucing. Setelah dialog pembuka Brun dan tutorial selesai, gue buka Shop: ada Unlock Fish (50x random, lagi INV FULL) dan Unlock Visitor seharga 1.6K koin. Koin gue masih 0, spawn timer 10.0s.",
+    "summary": "Setelah klik, Brun (kucing putih-oranye) nyapa lewat speech bubble: \"Hey! Welcome to Catpond! We're super excited to have you here. First things first, I'm Brun! Nice to meet you!\" lalu \"Here, you'll manage a Fishing Pond for...\" — dialog maju dengan klik.\n\nHUD kiri atas: koin 0, timer \"10.0s / Spawn\" dengan progress bar, dan ikon cluster ikan. Di kanan atas ada gear settings. Arena-nya padang rumput berpagar dengan delapan plot batu dan satu kolam kecil di kanan.",
+    "gameplayLoop": "Tutorial Brun selesai setelah beberapa klik; lalu gue bisa buka panel Shop di kiri bawah. Isinya dua item: \"Unlock Fish — Get Random Fish 50x\" (harganya INV FULL, tombol Open abu-abu) dan \"Unlock Visitor — Get Random Visitor\" seharga 1.6K koin (Open abu-abu karena koin 0). Di panel ada tab kucing hitam \"?\" dan tab kucing kuning panah hijau, dengan teks toko \"What can i help you today ?\".\n\nKoin naik dari 0 dan timer spawn 10 detik terus jalan; gue belum sempat ngumpulin koin sampai 1.6K buat unlock visitor.",
+    "pros": [
+      "Dialog tutorial Brun yang ramah dan jelas.",
+      "Panel Shop langsung nunjukin target berikutnya: 1.6K buat Unlock Visitor.",
+      "Tampilan rapi dan nyaman di layar lebar."
+    ],
+    "cons": [
+      "Belum sempat menangkap ikan atau naik koin di sesi ini.",
+      "Unlock Fish terkunci INV FULL.",
+      "Loading Unity-nya lama (sekitar 70-90 detik di mesin uji)."
+    ],
+    "bestFor": "Cocok buat yang suka game manajemen santai dan penyuka kucing. Luangkan 5-10 menit buat satu sesi.",
+    "deviceVerdict": {
+      "mobile": "Tampilan top-down dengan tombol Shop dan gear gede, enak di sentuh.",
+      "desktop": "Nyaman juga di laptop karena semua kontrol cuma klik dan drag.",
+      "notes": "Unity WebGL. Dialog pembuka Brun tampil dulu; klik buat maju sampai tutorial selesai, lalu Shop bisa dibuka."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/catpond/01-title.png",
+        "caption": "Catpond: arena padang rumput dengan delapan plot dan kolam, Brun, timer \"10.0s / Spawn\"."
+      },
+      {
+        "src": "./assets/reviews/catpond/02-gameplay.png",
+        "caption": "Dialog pembuka Brun: \"Hey! Welcome to Catpond! ... First things first, I'm Brun!\""
+      },
+      {
+        "src": "./assets/reviews/catpond/03-action.png",
+        "caption": "Panel Shop: Unlock Fish 50x (INV FULL) dan Unlock Visitor (1.6K), dengan teks \"What can i help you today ?\"."
+      }
+    ],
+    "summaryTitle": "Brun, tutorial, dan padang rumput",
+    "gameplayTitle": "Dialog Brun lalu Shop: Unlock Fish dan Unlock Visitor",
+    "story": [
+      {
+        "type": "p",
+        "text": "Begitu dibuka, layar Catpond langsung nampilin kolam batu di tengah lapangan rumput berpagar kayu, dengan toko kecil di kiri bawah (tombol Shop) dan gear pengaturan di kanan atas. Di kiri atas ada penghitung koin 0 dan timer \"10.0s / Spawn\"."
+      },
+      {
+        "type": "h3",
+        "text": "Brun menyapa lebih dulu"
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/catpond/01-title.png",
+        "caption": "Catpond: arena padang rumput dengan delapan plot dan kolam, Brun, timer \"10.0s / Spawn\".",
+        "alt": "Catpond: arena padang rumput dengan delapan plot dan kolam, Brun, timer \"10.0s / Spawn\"."
+      },
+      {
+        "type": "p",
+        "text": "Tutorialnya disampaikan lewat tiga gelembung dialog dari Brun, kucing calico: \"Hey! Welcome to Catpond! We're super excited to have you here. First things first, I'm Brun! Nice to meet you!\", \"Here, you'll manage a Fishing Pond for all the Cats!\", dan \"Quick Tip: Ring the bell to attract more cats!\""
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/catpond/02-gameplay.png",
+        "caption": "Dialog pembuka Brun: \"Hey! Welcome to Catpond! ... First things first, I'm Brun!\"",
+        "alt": "Dialog pembuka Brun: \"Hey! Welcome to Catpond! ... First things first, I'm Brun!\""
+      },
+      {
+        "type": "p",
+        "text": "Dialog Brun maju dengan klik. Setelah beberapa klik, tutorial pindah ke tahap yang nandain pie di tengah bawah; klik pie itu dan tutorial selesai, lalu panel Shop bisa dibuka."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/catpond/03-action.png",
+        "caption": "Panel Shop: Unlock Fish 50x (INV FULL) dan Unlock Visitor (1.6K), dengan teks \"What can i help you today ?\".",
+        "alt": "Panel Shop: Unlock Fish 50x (INV FULL) dan Unlock Visitor (1.6K), dengan teks \"What can i help you today ?\"."
+      }
+    ]
+  },
+  "slap-it": {
+    "reviewedAt": "2026-12-18",
+    "verdict": "Slap It itu arcade 3D simpel: geser joystick, hindari musuh, kumpulin point. Gue main sampai skor 10 dalam beberapa detik, dan kontrolnya responsif.",
+    "summary": "Menu utama nampilin profil \"Budi\" dengan tombol Play oranye gede dan slider biru-oranye di kanan. Habis tekan Play, langsung masuk arena 3D: lantai kotak-kotak krem-abu, jalur blok oranye di tengah, peti kayu, dan pintu merah di kanan atas.\n\nHUD di kiri atas: skor besar putih berpinggir oranye, label \"Highscore:\" di bawahnya, dan bar kesehatan teal-kuning di atas kepala karakter.",
+    "gameplayLoop": "Karakter pakai headband merah dan baju putih-abu, digerakkan dengan joystick transparan di tengah bawah. Gue tarik joystick ke kanan lalu ke kiri: skornya naik dari 0 ke 10. Musuh berambut pink datang menghampiri dari kanan atas; ada juga pickup hati merah di sisi kanan arena.\n\nSkor 10, Highscore masih 0 waktu sesi gue—kemungkinan highscore baru kesimpen setelah sesi selesai.",
+    "pros": [
+      "Kontrol joystick responsif, skor langsung naik.",
+      "Visual 3D rapi dengan HUD jelas (skor, highscore, health bar).",
+      "Langsung masuk gameplay tanpa tutorial bertele-tele."
+    ],
+    "cons": [
+      "Highscore belum ke-update saat skor 10.",
+      "Arena kecil dan cepat penuh musuh."
+    ],
+    "bestFor": "Cocok buat yang suka game kasual berbasis misi harian dan pengin lihat game bergaya live-service lokal.",
+    "deviceVerdict": {
+      "mobile": "Tombol Play dan joystick besar, jelas dijual buat layar sentuh.",
+      "desktop": "Bisa main di laptop pakai mouse drag, tapi nyamannya di HP.",
+      "notes": "Godot/WebGL build; klik Play di menu Budi lalu geser joystick tengah bawah."
+    },
+    "screenshots": [
+      {
+        "src": "./assets/reviews/slap-it/01-title.png",
+        "caption": "Menu utama Slap It: profil Budi, tombol Play oranye, dan slider di kanan."
+      },
+      {
+        "src": "./assets/reviews/slap-it/02-gameplay.png",
+        "caption": "Arena 3D kotak-kotak setelah tekan Play; HUD skor 0 dan Highscore 0."
+      },
+      {
+        "src": "./assets/reviews/slap-it/03-action.png",
+        "caption": "Skor naik ke 10 setelah joystick digeser kiri-kanan; musuh menghampiri."
+      }
+    ],
+    "summaryTitle": "Menu Budi dan arena kotak-kotak",
+    "gameplayTitle": "Geser joystick, skor naik ke 10",
+    "story": [
+      {
+        "type": "p",
+        "text": "Layar pembuka SLAP IT! menampilkan kartu profil di kiri atas: avatar default, angka level 1, dan nama \"Budi\" dengan label \"Pejuang UMR\". Di kanan atas ada empat tombol oranye: menu hamburger, Daily Task, Missions, dan Event."
+      },
+      {
+        "type": "h3",
+        "text": "Menu dengan profil Budi"
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/slap-it/01-title.png",
+        "caption": "Menu utama Slap It: profil Budi, tombol Play oranye, dan slider di kanan.",
+        "alt": "Menu utama Slap It: profil Budi, tombol Play oranye, dan slider di kanan."
+      },
+      {
+        "type": "p",
+        "text": "Tengahnya ada karakter low-poly dengan ikon spiral di lantai; di bawah ada tombol Play oranye bulat dengan teks pixel, plus slider vertikal di kanan bawah yang nggak ada labelnya. Belum ada logo judul di layar ini."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/slap-it/02-gameplay.png",
+        "caption": "Arena 3D kotak-kotak setelah tekan Play; HUD skor 0 dan Highscore 0.",
+        "alt": "Arena 3D kotak-kotak setelah tekan Play; HUD skor 0 dan Highscore 0."
+      },
+      {
+        "type": "p",
+        "text": "Menu awal yang penuh ikon dan metode monetisasi/live-service mengesankan SLAP IT! dirancang sebagai game kasual jangka panjang, bukan cuma game jam sekali main. Tapi gue belum sempat lihat ronde gameplay-nya."
+      },
+      {
+        "type": "figure",
+        "src": "./assets/reviews/slap-it/03-action.png",
+        "caption": "Skor naik ke 10 setelah joystick digeser kiri-kanan; musuh menghampiri.",
+        "alt": "Skor naik ke 10 setelah joystick digeser kiri-kanan; musuh menghampiri."
+      }
+    ]
   }
 }
