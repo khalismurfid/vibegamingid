@@ -6,7 +6,9 @@ const controls = {
   mobile: find("#mobile-only"),
   sort: find("#sort"),
   genres: find("#genres"),
-  random: find("#random-play")
+  random: find("#random-play"),
+  vibes: find("#vibes"),
+  picks: find("#picks")
 };
 const empty = find("#empty");
 const emptyMessage = find("#empty-message");
@@ -227,29 +229,245 @@ function compareRank(a, b) {
   return 0;
 }
 
+// "Mau main yang gimana?" collection algorithm.
+// Each mood (curated per game in data/games.json as `vibes`) is scored against the catalog.
+// Creator-written reviews feed the relevance, so the ranking reflects how the game actually
+// plays instead of click counts. Ties fall back to phone-friendly games first, then editorial order.
+const VIBES = [
+  { id: "cerita", label: "Cerita", note: "Ikut alur dan pilihan ceritanya.",
+    genres: ["Cerita"], w: { cerita: 6, lokal: 1.5, horor: 1 },
+    kw: ["cerita", "naratif", "visual novel", "dialog", "alur", "pilihan", "cutscene", "interaktif"] },
+  { id: "santai", label: "Santai", note: "Main pelan, tanpa tekanan waktu.", phone: true,
+    genres: ["Santai", "Simulasi"], w: { santai: 6, cerita: 1.5, puzzle: 1 },
+    kw: ["santai", "cozy", "casual", "tanpa tekanan", "relaks", "pelan", "ngobrol", "nyantai", "sesi"] },
+  { id: "cepat", label: "Cepat", note: "Sesi pendek, langsung masuk.", phone: true,
+    genres: ["Arcade"], w: { cepat: 6, kompetisi: 1 },
+    kw: ["5 menit", "5 menitan", "cepat", "sesi pendek", "isi waktu", "2 menit", "langsung", "main cepat", "menitan"] },
+  { id: "puzzle", label: "Puzzle", note: "Akal-akalan dan teka-teki.", phone: true,
+    genres: ["Puzzle"], w: { puzzle: 6, strategi: 1 },
+    kw: ["puzzle", "teka-teki", "nonogram", "logika", "misteri", "catur", "hitung"] },
+  { id: "strategi", label: "Strategi", note: "Ngatur langkah dan sumber daya.",
+    genres: ["Strategi"], w: { strategi: 6, puzzle: 1 },
+    kw: ["strategi", "kartu", "deck", "tower defense", "manajemen", "taktik", "turn-based", "ngatur", "roguelike"] },
+  { id: "kompetisi", label: "Kompetisi", note: "Kejar skor dan rekor.", phone: true,
+    genres: ["Balapan", "Multiplayer", "Arcade"], w: { kompetisi: 6, cepat: 1.5 },
+    kw: ["skor", "rekor", "leaderboard", "kompetisi", "personal best", "balap", "skor tinggi"] },
+  { id: "horor", label: "Horor", note: "Suasana seram dan cerita mistis.",
+    genres: ["Horor"], w: { horor: 6, cerita: 1 },
+    kw: ["horor", "seram", "mistis", "hantu", "angker", "spooky", "menakutkan", "teror"] },
+  { id: "lucu", label: "Lucu", note: "Humor lokal, meme, absurd.", phone: true,
+    genres: ["Meme"], w: { lucu: 6, santai: 1 },
+    kw: ["lucu", "komedi", "absurd", "humor", "meme", "kocak", "lawak", "lucunya"] },
+  { id: "lokal", label: "Nusantara", note: "Tema rakyat, budaya, dan latar Indonesia.",
+    genres: [], w: { lokal: 6, cerita: 1 },
+    kw: ["wayang", "cerita rakyat", "nusantara", "tradisional", "jamu", "warung", "kampung", "folklore", "lokal"] },
+  { id: "kerja", label: "Kerjaan", note: "Simulasi kerja, gaji, dan rutinitas kantor.",
+    genres: ["Simulasi"], w: { kerja: 6 },
+    kw: ["kantor", "gaji", "lembur", "phk", "interview", "karier", "anak rantau", "kerja kantoran", "pekerja", "kasir"] },
+  { id: "kuliner", label: "Kuliner", note: "Jajanan, masak, dan warung.", phone: true,
+    genres: [], w: { kuliner: 6 },
+    kw: ["makan", "kuliner", "warung", "masak", "gorengan", "jajanan", "lapar", "makanan", "resep"] },
+  { id: "bareng", label: "Bareng", note: "Main rame-rame di satu ruangan.",
+    genres: ["Multiplayer", "Party"], w: { bareng: 6 },
+    kw: ["bareng", "rame-rame", "multiplayer", "keluarga", "teman", "party", "nongkrong"] }
+];
+let activeVibe = "";
+
+function vibeGameText(game) {
+  return searchText([
+    game.title, game.tagline, ...(game.genres || []),
+    reviews[game.slug]?.bestFor || "", reviews[game.slug]?.verdict || ""
+  ].join(" "));
+}
+
+function hasVibe(game, vibe) {
+  if (!vibe) return true;
+  if ((game.vibes || []).includes(vibe.id)) return true;
+  return (game.genres || []).some((label) => vibe.genres.includes(label));
+}
+
+function vibeScore(game, vibe) {
+  if (!vibe) return 0;
+  let score = 0;
+  for (const value of game.vibes || []) {
+    if (value === vibe.id) score += 6;
+    else if (vibe.w?.[value]) score += vibe.w[value];
+  }
+  for (const label of game.genres || []) if (vibe.genres.includes(label)) score += 2;
+  const text = game.vibeText || "";
+  let hits = 0;
+  for (const word of vibe.kw) if (text.includes(searchText(word))) hits += 1;
+  score += Math.min(hits, 3);
+  if (vibe.phone && game.mobileReady === true && !game.needsSharedScreen) score += 0.5;
+  return score;
+}
+
+function rankForVibe(list, vibe) {
+  return [...list]
+    .filter((game) => hasVibe(game, vibe))
+    .map((game) => ({ game, score: vibeScore(game, vibe) }))
+    .sort((a, b) => (
+      b.score - a.score ||
+      compareRank(a.game, b.game)
+    ))
+    .map((entry) => entry.game);
+}
+
+function vibePickCard(game, rank) {
+  const card = document.createElement("article");
+  card.className = "pick";
+  card.dataset.gameId = game.id;
+
+  const label = document.createElement("p");
+  label.className = "pick-rank";
+  label.textContent = rank === 1 ? "Paling cocok" : `Pilihan ${rank}`;
+
+  const title = document.createElement("h4");
+  title.className = "pick-title";
+  const link = document.createElement("a");
+  link.href = game.playUrl;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.dataset.game = game.id;
+  link.dataset.trackSource = "vibe-pick";
+  link.textContent = game.title;
+  title.append(link);
+
+  const why = document.createElement("p");
+  why.className = "pick-why";
+  why.textContent = game.tagline;
+
+  const meta = document.createElement("p");
+  meta.className = "pick-meta";
+  meta.textContent = game.creatorName || "";
+  if (reviews[game.slug]) {
+    const reviewLink = document.createElement("a");
+    reviewLink.className = "pick-review";
+    reviewLink.href = `./review.html?game=${encodeURIComponent(game.slug)}`;
+    reviewLink.textContent = "Baca ulasan";
+    meta.append(" · ", reviewLink);
+  }
+
+  card.append(label, title, why, meta);
+  return card;
+}
+
+function makeText(tagName, className, text) {
+  const node = document.createElement(tagName);
+  node.className = className;
+  node.textContent = text;
+  return node;
+}
+
+function renderPicks() {
+  if (!controls.picks) return;
+  const vibe = VIBES.find((entry) => entry.id === activeVibe);
+  controls.picks.replaceChildren();
+  if (!vibe) {
+    controls.picks.append(makeText("p", "picks-hint",
+      "Pilih satu suasana buat lihat tiga pilihan paling cocok, atau langsung pakai pencarian dan filter genre."));
+    return;
+  }
+  const ranked = rankForVibe(visibleGames, vibe);
+  const top = ranked.slice(0, 3);
+  controls.picks.append(makeText("p", "picks-summary",
+    `${ranked.length} game cocok buat suasana "${vibe.label}". ${vibe.note}`));
+  if (top.length) {
+    const grid = document.createElement("div");
+    grid.className = "pick-grid";
+    top.forEach((game, index) => grid.append(vibePickCard(game, index + 1)));
+    controls.picks.append(grid);
+  } else {
+    controls.picks.append(makeText("p", "picks-empty",
+      "Belum ada yang pas di suasana ini dengan filter sekarang. Coba lepas filter atau pilih suasana lain."));
+  }
+  controls.picks.append(makeText("p", "picks-how",
+    "Urutan dihitung dari kategori suasana tiap game, genre, dan kata kunci yang ditulis di ulasan."));
+}
+
+function updateVibeUrl() {
+  try {
+    const url = new URL(location.href);
+    if (activeVibe) url.searchParams.set("vibe", activeVibe);
+    else url.searchParams.delete("vibe");
+    history.replaceState(null, "", url);
+  } catch {
+    // History API can be unavailable on file:// previews; the filter still works.
+  }
+}
+
+function setVibe(value) {
+  activeVibe = activeVibe === value ? "" : value;
+  for (const button of controls.vibes?.querySelectorAll("button") || []) {
+    button.setAttribute("aria-pressed", String(button.dataset.vibe === activeVibe));
+  }
+  updateVibeUrl();
+  render();
+}
+
+function setupVibes() {
+  if (!controls.vibes) return;
+  const buttons = VIBES.map((vibe) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "genre";
+    button.dataset.vibe = vibe.id;
+    button.textContent = vibe.label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => setVibe(vibe.id));
+    return button;
+  });
+  controls.vibes.replaceChildren(...buttons);
+  const fromUrl = new URLSearchParams(location.search).get("vibe") || "";
+  if (VIBES.some((vibe) => vibe.id === fromUrl)) {
+    activeVibe = fromUrl;
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button.dataset.vibe === activeVibe));
+    }
+    render();
+    return;
+  }
+  renderPicks();
+}
+
 function render() {
   const query = searchText(controls.search.value.trim());
   const sort = controls.sort.value;
   const entries = sort === "random" ? shuffled : games;
+  const vibe = VIBES.find((entry) => entry.id === activeVibe);
   visibleGames = entries.filter((game) => (
     (!genre || game.genres.includes(genre)) &&
     (!controls.mobile.checked || (game.mobileReady === true && !game.needsSharedScreen)) &&
+    hasVibe(game, vibe) &&
     (!query || game.searchIndex.includes(query))
   ));
   if (sort === "favorites") {
     visibleGames.sort((a, b) => Number(favorites.has(b.id)) - Number(favorites.has(a.id)));
+  } else if (vibe && sort !== "random") {
+    visibleGames.sort((a, b) => (
+      vibeScore(b, vibe) - vibeScore(a, vibe) ||
+      Number(b.mobileReady === true) - Number(a.mobileReady === true) ||
+      compareRank(a, b)
+    ));
   }
 
   catalog.replaceChildren(...visibleGames.map(createCard));
-  status.textContent = `${visibleGames.length} game`;
+  status.textContent = vibe
+    ? `${visibleGames.length} game · suasana ${vibe.label.toLowerCase()}`
+    : `${visibleGames.length} game`;
+  renderPicks();
   controls.random.disabled = !visibleGames.length;
   empty.hidden = visibleGames.length > 0;
-  emptyMessage.textContent = games.length ? "Tidak ada game yang cocok dengan pencarianmu." : "Belum ada game di katalog.";
+  emptyMessage.textContent = games.length
+    ? (vibe ? "Belum ada game yang cocok dengan suasana dan filter itu. Coba suasana lain." : "Tidak ada game yang cocok dengan pencarianmu.")
+    : "Belum ada game di katalog.";
   emptyAction.textContent = "Hapus filter";
   emptyAction.hidden = !games.length;
   emptyAction.onclick = () => {
     controls.search.value = "";
     controls.mobile.checked = false;
+    activeVibe = "";
+    for (const button of controls.vibes?.querySelectorAll("button") || []) button.setAttribute("aria-pressed", "false");
     setGenre("");
     controls.search.focus();
   };
@@ -392,7 +610,11 @@ async function loadCatalog() {
         playUrl: webUrl(game.playUrl),
         searchIndex: searchText([
           game.title, game.tagline, game.creatorName, game.creatorThreads,
-          ...game.genres
+          ...game.genres, ...(game.vibes || [])
+        ].join(" ")),
+        vibeText: searchText([
+          game.title, game.tagline, ...game.genres,
+          reviews[game.slug]?.bestFor || "", reviews[game.slug]?.verdict || ""
         ].join(" "))
       }))
       .sort(compareRank);
@@ -404,6 +626,7 @@ async function loadCatalog() {
     if (featured) showFeatured(featured);
     setupListeners();
     setupGenres();
+    setupVibes();
     showEdition();
     showSpotlight();
   } catch {

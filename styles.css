@@ -1579,6 +1579,82 @@ body.lightbox-open { overflow: hidden; }
 
 /* Single-game catalog: hide filter controls that add noise with one card */
 .catalog-single .catalog-options,
-.catalog-single .genres {
+.catalog-single .genres,
+.catalog-single .finder {
   display: none;
+}
+
+/* "Mau main yang gimana?" mood finder */
+.finder {
+  margin-block: 6px 26px;
+  padding: clamp(14px, 2.4vw, 22px);
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: var(--card);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.finder-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 10px;
+}
+.finder-head h3 {
+  margin: 0;
+  font-size: clamp(1.12rem, 2.2vw, 1.4rem);
+  letter-spacing: -0.02em;
+}
+.finder-head p {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+.finder .genres { margin: 0; }
+.picks { margin-top: 14px; }
+.picks-hint, .picks-how, .picks-summary, .picks-empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.5;
+}
+.picks-hint { font-family: var(--font-mono); font-size: 0.76rem; }
+.picks-summary { color: var(--ink); margin-bottom: 10px; }
+.picks-how { margin-top: 10px; padding-top: 8px; border-top: 1px dashed rgba(23, 22, 20, 0.28); font-family: var(--font-mono); font-size: 0.72rem; }
+.pick-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.pick {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid #aeb7ad;
+  border-radius: 3px;
+  background: var(--paper);
+}
+.pick-rank {
+  margin: 0;
+  color: var(--accent-fill);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.pick-title { margin: 0; font-size: 1.04rem; letter-spacing: -0.015em; line-height: 1.2; overflow-wrap: anywhere; }
+.pick-title a { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.pick-title a:hover { background: var(--mustard); }
+.pick-why { margin: 0; color: var(--muted); font-size: 0.84rem; line-height: 1.45; overflow-wrap: anywhere; }
+.pick-meta { margin: auto 0 0; padding-top: 6px; color: var(--muted); font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.4; overflow-wrap: anywhere; }
+.pick-meta a { display: inline-flex; align-items: center; min-height: 32px; color: var(--accent-fill); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.pick-meta a:hover { background: var(--mustard); }
+@media (min-width: 640px) {
+  .pick-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

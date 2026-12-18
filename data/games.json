@@ -19,7 +19,12 @@
     "thumbnail": "https://lifeofsalaryman.com/icons/og-image.png",
     "featured": true,
     "addedAt": "2026-12-16",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "kerja",
+      "cerita",
+      "santai"
+    ]
   },
   {
     "id": "pesangon",
@@ -42,7 +47,11 @@
     "thumbnail": "./games/pesangon/assets/backgrounds/bg-kampung-night.jpg",
     "featured": false,
     "addedAt": "2026-12-16",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "kerja",
+      "cerita"
+    ]
   },
   {
     "id": "finger-beat",
@@ -65,7 +74,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "kompetisi"
+    ]
   },
   {
     "id": "otok-otok-survivor",
@@ -87,7 +100,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "santai"
+    ]
   },
   {
     "id": "supermarket-sweepout",
@@ -110,7 +127,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "kompetisi",
+      "lucu"
+    ]
   },
   {
     "id": "catpond",
@@ -133,7 +155,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai"
+    ]
   },
   {
     "id": "midnight-offering",
@@ -156,7 +181,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "horor"
+    ]
   },
   {
     "id": "pawn-and-draw",
@@ -178,7 +207,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "strategi",
+      "puzzle"
+    ]
   },
   {
     "id": "rain-riot",
@@ -200,7 +233,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat"
+    ]
   },
   {
     "id": "pakem-unbound",
@@ -223,7 +259,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "strategi",
+      "lokal"
+    ]
   },
   {
     "id": "friendly-cashier",
@@ -245,7 +286,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "kerja",
+      "lucu"
+    ]
   },
   {
     "id": "masbook-doom-scrolling",
@@ -268,7 +314,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "lucu"
+    ]
   },
   {
     "id": "stationery-defender",
@@ -290,7 +340,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "strategi",
+      "santai"
+    ]
   },
   {
     "id": "slap-it",
@@ -312,7 +366,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "santai"
+    ]
   },
   {
     "id": "mister-bigchainsaw-goblin",
@@ -335,7 +393,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "lucu"
+    ]
   },
   {
     "id": "scrolling-it",
@@ -358,7 +420,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita"
+    ]
   },
   {
     "id": "trolley-mania",
@@ -380,7 +445,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat"
+    ]
   },
   {
     "id": "marbleous",
@@ -403,7 +471,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai"
+    ]
   },
   {
     "id": "lunaian-blind-date",
@@ -425,7 +496,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "santai",
+      "lucu"
+    ]
   },
   {
     "id": "dame-of-distress",
@@ -448,7 +524,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita"
+    ]
   },
   {
     "id": "critter-corps",
@@ -470,7 +549,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "strategi"
+    ]
   },
   {
     "id": "galactic-clowncil",
@@ -493,7 +576,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "lucu"
+    ]
   },
   {
     "id": "magnum-opus",
@@ -516,7 +603,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "strategi"
+    ]
   },
   {
     "id": "sleeper-agent",
@@ -539,7 +630,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "kompetisi"
+    ]
   },
   {
     "id": "roll-a-dillo",
@@ -561,7 +656,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "puzzle"
+    ]
   },
   {
     "id": "marble-rumble",
@@ -584,7 +683,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "cepat"
+    ]
   },
   {
     "id": "numera-castle",
@@ -607,7 +710,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "puzzle",
+      "cerita"
+    ]
   },
   {
     "id": "davy-jones-private-beach",
@@ -630,7 +737,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "strategi"
+    ]
   },
   {
     "id": "pulang-lembur-korporat",
@@ -653,7 +764,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "kerja"
+    ]
   },
   {
     "id": "misplaced",
@@ -676,7 +791,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "puzzle",
+      "santai"
+    ]
   },
   {
     "id": "toss-dungeon",
@@ -699,7 +818,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "puzzle",
+      "strategi"
+    ]
   },
   {
     "id": "kaiju-key-tastrophe",
@@ -721,7 +844,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "kompetisi"
+    ]
   },
   {
     "id": "untukmu",
@@ -743,7 +870,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "kompetisi",
+      "lucu"
+    ]
   },
   {
     "id": "larirun",
@@ -765,7 +897,11 @@
     "thumbnail": "https://img.itch.zone/aW1nLzI5ODc3Mjg1LnBuZw==/original/XEJA5D.png",
     "featured": false,
     "addedAt": "2026-12-16",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "cepat",
+      "kompetisi"
+    ]
   },
   {
     "id": "nonoindo",
@@ -787,7 +923,12 @@
     "thumbnail": "https://img.itch.zone/aW1nLzMyMTMzMjY4LnBuZw==/original/iQAADh.png",
     "featured": false,
     "addedAt": "2026-12-16",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "puzzle",
+      "santai",
+      "lokal"
+    ]
   },
   {
     "id": "dark-expedition",
@@ -810,7 +951,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "cerita",
+      "lokal"
+    ]
   },
   {
     "id": "broken-lontar",
@@ -832,7 +978,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "puzzle",
+      "lokal",
+      "cerita"
+    ]
   },
   {
     "id": "fission-punch",
@@ -854,7 +1005,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cepat",
+      "kompetisi",
+      "lucu"
+    ]
   },
   {
     "id": "jelangkung",
@@ -877,7 +1033,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "cerita",
+      "lokal"
+    ]
   },
   {
     "id": "makan-apa-hari-ini",
@@ -899,7 +1060,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita",
+      "kuliner"
+    ]
   },
   {
     "id": "pak-raden",
@@ -921,7 +1086,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "santai",
+      "kuliner"
+    ]
   },
   {
     "id": "pesugihan-directors-cut",
@@ -944,7 +1113,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "lokal"
+    ]
   },
   {
     "id": "bawang-merah-bawang-putih",
@@ -967,7 +1140,12 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "horor",
+      "lokal",
+      "puzzle"
+    ]
   },
   {
     "id": "jobsucker",
@@ -990,7 +1168,11 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "kerja",
+      "cerita"
+    ]
   },
   {
     "id": "not-my-type",
@@ -1012,7 +1194,10 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "cerita"
+    ]
   },
   {
     "id": "racikan-mbah-dukun",
@@ -1035,7 +1220,13 @@
     "featured": false,
     "addedAt": "2026-12-16",
     "status": "listed",
-    "inHouse": false
+    "inHouse": false,
+    "vibes": [
+      "puzzle",
+      "lokal",
+      "santai",
+      "lucu"
+    ]
   },
   {
     "id": "deck-of-prosperity",
@@ -1057,7 +1248,11 @@
     "thumbnail": "https://img.itch.zone/aW1nLzI4NjkzODc3LnBuZw==/original/yX31Nm.png",
     "featured": false,
     "addedAt": "2026-12-16",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "strategi",
+      "santai"
+    ]
   },
   {
     "id": "gambreng-royale",
@@ -1080,7 +1275,11 @@
     "thumbnail": "https://gambreng-royale.pages.dev/icons/og.png?v=2",
     "featured": false,
     "addedAt": "2026-12-17",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "cepat",
+      "kompetisi"
+    ]
   },
   {
     "id": "seandainya",
@@ -1103,7 +1302,11 @@
     "thumbnail": "https://seandainya.obscur4.online/og.png",
     "featured": false,
     "addedAt": "2026-12-17",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "cerita",
+      "santai"
+    ]
   },
   {
     "id": "buset-games",
@@ -1127,6 +1330,10 @@
     "thumbnail": "https://www.busetgames.com/og-default.png",
     "featured": false,
     "addedAt": "2026-12-17",
-    "status": "listed"
+    "status": "listed",
+    "vibes": [
+      "bareng",
+      "lucu"
+    ]
   }
 ]
